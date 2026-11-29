@@ -1,7 +1,65 @@
 {
-  "actualizado": "2026-11-29T09:43:03.860Z",
+  "actualizado": "2026-11-29T18:26:10.544Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Fedegán responde a las críticas por la presencia de Iván Cepeda en el Congreso Ganadero de Valledupar",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTS1RRkFQeE1USkMzUkJDcVBPX3c0UVM5MVIzTGoydEJQUnB2VDI4RXdJMWgxZzVyQl9peEhWcU85ZFNzOWhQS1FPckdVSzF4N29xd1RnRXdrVVIzT012VzZMZ2N3cjVmekpBTGpTSzBPQ1ZLbVY4SlRiQXZGRFpxTmRrUDJRdHJNTFJhMC1TRGhEYWtNLUg1T3plZjU3OFMxeTgxY0ZOWVktWjNnWk1kdXhpdDVzSmRFMEt3Zk1Qbm45aVE?oc=5",
+      "medio": "LaVibrante.Com",
+      "fecha": "2026-11-29T15:06:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Repuntará exportación ganadera a 100 mil reses con reapertura de frontera de Nogales",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUFodHl6RFFfaGdTN2FsTWtRRWJjVXdHZmVqcWNPZ09tcGU3YjNjTlByTEQ2TlVNS2ZEN3RYWElwNGprNnY4VDUwa3QtaFFqNVFjVHZFR2ZZN3Jqd0R5NEwwWnNyUVVhT1Nlck5tb0swdWRIUHVjU1FxMm8yRVhvSFVNdmttVWFoc0E2Sk9NUzdtZTl5QWJ1YXNuUHZrZDc4b3RYM1JQejMybWt5UUVXMG9xRDI2UzlCN0Uwa18tWWNxNmUyWTQtSEhGWW1IMU5EcVE2R01R0gHwAUFVX3lxTE5ialhscFJ1Y3NvZlp1ejAtR2hZRzZrNi1FV3hjVWRMdjRLaS04NVpyWGdvVG1BZzJvX1NMR2RDU09pQ0pXZHFPSnYzRTY2UDRiRjVuZ2g0QTJUV1ZPVWdrOFRqZ0Vzb2FDZXFOZ2lNOEI3YWQ5NldZMWE0dzB2UjJkTF9seXk5YlVWWGFGeFlVRXpMQzZtT19PUThpWFVvemNOOVlkWjc4MHE5UjVGTHVPZTM5cmtoYmhOSTYwY2taX09sTkV0dnFGN1pJV0RVelJOR25zZG5fWmM4a1YtWnlQY08xSWlMeGlHU1RFZHFLSA?oc=5",
+      "medio": "El Imparcial",
+      "fecha": "2026-11-29T12:38:08.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "De la Espriella anuncia que prescindirá de Lafaurie tras foto con Cepeda",
+      "resumen": "Una fotografía de José Félix Lafaurie con Iván Cepeda desató una nueva confrontación entre el Gobierno de Abelardo de la Espriella y Fedegán.",
+      "link": "https://analisisurbano.org/noticia/de-la-espriella-anuncia-que-prescindira-de-lafaurie-tras-foto-con-cepeda",
+      "medio": "analisisurbano",
+      "fecha": "2026-11-29T09:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.D0fMUpmONClJRnUglap09g&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "José Félix Lafaurie habla de su pelea con el ministro de Agricultura, de Iván Cepeda y del presidente De la Espriella",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVZKUkd2eUFjRnlQV2NvX2IxUnRKRkY1ZGMwWXZ5Yld3bS00RkYzVUV0YmNpWDA0OC1VeUh1Z01oWm82c19ONFNTY2VMWjJNMFd3S3hTR2Q1M3RsYzZqci1ubHRvc2htemFublluRzNiOHZBcnpHQ2s1ZDJCSUdNOS1pMDJsZ3N4TDFQUXhNd21odl9iOHlMOWdEY3V0SmtqYnNBSjVVZXFqcllicTJ0UXhfb3k3SkNSR1NnbjB4OVA?oc=5",
+      "medio": "CAMBIO Colombia",
+      "fecha": "2026-11-29T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Nuevo choque político por presencia de Iván Cepeda en Congreso de Fedegán: Jorge Rodrigo Tovar y Ariel Ávila",
+      "resumen": "La publicación del representante a la Cámara Jorge Rodrigo Tovar Vélez, conocido como ‘Yoyo’ Tovar, sobre la presencia del senador Iván Cepeda en el Congreso Nacional de Ganaderos de Fedegán, realizad ...",
+      "link": "https://radioguatapuri.com/noticias/choque-politico-ariel-avila-yoy-tovar",
+      "medio": "radioguatapuri",
+      "fecha": "2026-11-29T06:36:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.nQ7ZsUyhgJTv0j4nIVcNbQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "“El florero de Fedegán”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YYUFIVFVUZjVGRjltbjBBd3htNXo2Ni1weDg5UWRsbHozVkxtTFIyVjBVNThUMXFVNmdHY1Q3NE9LU2xGVjBka1NVQkRSN1lCSVNHRkd3R1p0UktfZVRB?oc=5",
+      "medio": "La Nación.com.co",
+      "fecha": "2026-11-29T05:30:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
     {
       "titulo": "Ciencia agropecuaria: el conocimiento que aún no llega a los ganaderos",
       "resumen": "",
@@ -33,6 +91,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Fedegán pide incluir a gremios en diálogos del Gobierno con productores tras controversia por visita de Iván Cepeda",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV3Y1aHdGUTF6MlhycTlaZktsQXY0OHVMa0FGQWNmejE1Z3YyZUpEeWZZTFRGQ3UzWjMzZGp2VGZxX2NVR096YkpIYWdyMS11RFBrMFlMSHJ1ZUlWNEg0VmhGZUVMclVTMjJwV2Q2QlhSSUhBdXVJZFYtd0xQZDdLcndJMjBHQlI5OVRhVkZNUkxCVE9tM1Nqc3ZfMng4LUJIWEZNcUlDcy0xLU5jV2liczBEQ0xqUEl4UzV5R21odURKTzZicUowRnVsbVlLRU0xWkxpTVhHTmgzdk1UQnlwOERBZkZ4ZUR6bzNN?oc=5",
+      "medio": "Agencia de Periodismo Investigativo",
+      "fecha": "2026-11-28T20:28:33.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
       "titulo": "José Félix Lafaurie analiza relación con Iván Cepeda y previene violencia en Colombia",
       "resumen": "José Félix Lafaurie advierte sobre la polarización política en Colombia y sugiere diálogo para evitar repetir episodios de violencia del pasado.",
       "link": "https://uruguayaldia.com.uy/jose-felix-lafaurie-analiza-relacion-con-ivan-cepeda-y-previene-violencia-en-colombia/",
@@ -40,16 +108,6 @@
       "fecha": "2026-11-28T20:05:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Jar12AmQ8j4B6cvndFRZjQ&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán pide incluir a gremios en diálogos del Gobierno con productores tras controversia por visita de Iván Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV3Y1aHdGUTF6MlhycTlaZktsQXY0OHVMa0FGQWNmejE1Z3YyZUpEeWZZTFRGQ3UzWjMzZGp2VGZxX2NVR096YkpIYWdyMS11RFBrMFlMSHJ1ZUlWNEg0VmhGZUVMclVTMjJwV2Q2QlhSSUhBdXVJZFYtd0xQZDdLcndJMjBHQlI5OVRhVkZNUkxCVE9tM1Nqc3ZfMng4LUJIWEZNcUlDcy0xLU5jV2liczBEQ0xqUEl4UzV5R21odURKTzZicUowRnVsbVlLRU0xWkxpTVhHTmgzdk1UQnlwOERBZkZ4ZUR6bzNN?oc=5",
-      "medio": "Agencia de Periodismo Investigativo",
-      "fecha": "2026-11-28T20:03:20.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
     },
     {
       "titulo": "Pasto y Cumbal serán epicentro de la innovación y la ciencia ganadera",
@@ -129,15 +187,6 @@
       "tema": "Clima"
     },
     {
-      "titulo": "¿Viaja este fin de semana? IDEAM revela qué regiones tendrán lluvias fuertes este 28 y 29 de noviembre",
-      "resumen": "En el caso de Bogotá, se espera un clima estable, pero el Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER) entrega recomiendaciones a ...",
-      "link": "https://www.lafm.com.co/sociedad/ideam-advierte-fuertes-lluvias-en-colombia-este-28-y-29-de-noviembre-418585",
-      "medio": "La FM",
-      "fecha": "2026-11-28T07:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.HWuMBoQ-GFjqsrnx-OZerw&pid=News",
-      "tema": "Clima"
-    },
-    {
       "titulo": "José Félix Lafaurie volvió a pronunciarse y explicó la presencia de Iván Cepeda en medio del Congreso Nacional de Ganaderos",
       "resumen": "Según el dirigente gremial, era su deber recibirlo como a cualquier otro invitado. El presidente rompió relaciones.",
       "link": "https://www.msn.com/es-co/noticias/otras/jos%C3%A9-f%C3%A9lix-lafaurie-volvi%C3%B3-a-pronunciarse-y-explic%C3%B3-la-presencia-de-iv%C3%A1n-cepeda-en-medio-del-congreso-nacional-de-ganaderos/ar-AA2ioD5M",
@@ -147,6 +196,16 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Fedegan administra más de $165.000 millones del Fondo Nacional del Ganado",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmEzeEl4aDROMllTRW1nSDU1bFBvNFk5eFVHWkNVN19wYzlEVHY3WTgzV2VkQUFhelF6RVQyaGNGR21odVdZQ1hCTW5WTnA1TTcyOXRXM0txVjc1ZEU5VEo2dERmaE1OYXg4Z3lJTEMzSkVtRlBaSC1JczhjUkc2RHU2Tl9icGtvamJKRWJ5UDJaWHVTQmJOMS1mWll0bmVsRmw1MnFWc3BocnpjRmo4ZktiTzJyalXSAbcBQVVfeXFMUHFoV2JsMDgxWnJld2YtUlZ6Sl8zclprMGNZMUZ6LXJPVGVSSTFfaEFrdDcwQUY2OGttUE9uX0Y5em14d1Ewc09Gc0l5R0otSnJ3dl9EUGlDRmQwek1rQXJSN2duMDBad2ZtcGFEa3VxWVJQNjdLNkJkMV9aUDIxblVpQXNMUE9lNTRPNkx2dFU5WUd2a09PSnMyNnFJOTFHcXh3QTFvV1dxRFdaNGxUZWxqbTRiM09n?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-11-28T05:01:52.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
       "titulo": "Lafaurie rechaza que invitación a Iván Cepeda implique alianza política con Fedegán",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXpaV0hvRTdDMjJYX2JuQ19xQWxrdm9hMk9DajM4VHhwdjRYSmRKY0lHQXZSMk93YWRPU1dXSjk2RzhIdWdBUlJ3cWdCS2NPSDlxTUx3eXlGU0NzT0duOXNHX3NYanZYMkh1MU9pUnpNOHVOUU5GcVBfN3FtZmRpWjViTjY3bzZWVnZDZnV0SmxKN1lqQnlGWDBlWVJxbEJuX2V1MHRtSktWQ0UyMW53REdHSWhYWExqUDdjQ21TSC04SG9pM2VF0gHiAUFVX3lxTE5NTjR1TGN5Yl9VVTBWZTBrZnFPcFVwQ0VkcjRNTHpmM2RwNkdHQTdKU2psRWt0T3JFXy14SU5uT0dUYjI4Y1hVRG5wOGdxbkY5Q2RXZW1XTnlBNHZDSm5jRnZQU1BCbDlVSjZmSk1TNl94LWtlcXlqeTEzUjVTMDNWSTNJMXVCTVVFcEtESzM0Zy1uTVZWSHBGdHR6Wk5oMWJwckdxMVRxdHVYR3Rmd0xxcGNkd0V2TVgyalJ4clNiZjlndFFEU1BZVjFXVUdKc1Q5blpWNjA5SFVEbG9fM044aUE?oc=5",
@@ -154,16 +213,6 @@
       "fecha": "2026-11-28T04:59:00.000Z",
       "imagen": "",
       "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Fedegán responde a las críticas por la presencia de Iván Cepeda en el Congreso Ganadero de Valledupar",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTS1RRkFQeE1USkMzUkJDcVBPX3c0UVM5MVIzTGoydEJQUnB2VDI4RXdJMWgxZzVyQl9peEhWcU85ZFNzOWhQS1FPckdVSzF4N29xd1RnRXdrVVIzT012VzZMZ2N3cjVmekpBTGpTSzBPQ1ZLbVY4SlRiQXZGRFpxTmRrUDJRdHJNTFJhMC1TRGhEYWtNLUg1T3plZjU3OFMxeTgxY0ZOWVktWjNnWk1kdXhpdDVzSmRFMEt3Zk1Qbm45aVE?oc=5",
-      "medio": "LaVibrante.Com",
-      "fecha": "2026-11-28T04:38:56.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
       "sinFoto": true
     },
     {
@@ -186,21 +235,21 @@
       "sinFoto": true
     },
     {
+      "titulo": "Fedegán defiende diálogo con el Gobierno tras polémica por fotografía de Lafaurie e Iván Cepeda - Emisora",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGJuZFNCdlFlMlpqalNEZXdnajM0cVY0WVViMlVMYmxrWjdIdElNV1p0dUlLNk1NRUF3ZHlnVEZoR3Y1VkVDdUdJSENUcXNfd0g1RXZnQ3c1d0FnOHVacXRVTTVUcWk2RkpkTmhPVjk4cEJ6UnpOUDEtZVJsa3AtODV5NG40V3M3YVRhNXdiQV9ZY3NYMGdCU0VtUDFmdWFrZ0dnNnhyRHBjMVdxNjdiRkxzMG41elRqa19tQTRjbV9XeW12b2JRVFo0cUl2TmltSUY0WkZrbjdqME3SAeMBQVVfeXFMT3lQTGppUWNuQjZRN0MyOHhGbTlCYUFDM1F1emFjaER1UzlnYUF2MndMS3FRSHl1OHY2UnBST0gtVk5JVGxtNDJucXVWajlTNFA5R3FYWEhGSkF2TlRBWGdxOUZzajNtVTJ3dlBINkc4UDhjNHZQZFZQc1VqNUpJR0hUdWtIQUF3Nk9LSjJsRjRSMTcxQl9HSlBvMWVLbjc1YldSd0F2djJreXNMMlJFM1NRLW5FVFhnYVpiWHNnd0FMTzJrTVRYQ0V4M3JhXzQtOTl6RGszM1ZObVprZXVGVzA3Wkk?oc=5",
+      "medio": "Emisora Atlántico 1070 AM",
+      "fecha": "2026-11-28T01:25:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
       "titulo": "🐄 Restricciones a exportaciones ganaderas a EU costarán mil mdd a México: CNA https://mile.io/4jduImR",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQmZFMzQ3UnkxMVZ1R0R4Mjlsa3BvWFFTWjN3aDRqcENKdXE3WDJLalg0dENOQmVXbWMxWWxJeFVLSXNsTEM2czZLd000OTBlYWlwZnRIVVNxZ3hCa0FxQnhTRWRlcmxfbzUzaTMwX3BsSEc1ZXlvREFhWWJBX2ZGZDJQWDMzV0xBcERjZ0xIQ3VaVndwaXgxOWF0U0dlbWctR0dnUW1RWXZ0NmRmWHpuMElCMi1KRU9SeE9IdjRRX1kyZ0pSd3QwYlRqNk9KbXlHUXNsdTdoRndvaXJ2RFBwRk5n?oc=5",
       "medio": "Facebook",
       "fecha": "2026-11-28T01:23:01.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ingreso de ganado ilegal de Centroamérica a México arriesga el combate contra gusano barrenador: CNA",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWUVpN0VNUjlNNXgzMnVtX2FMclIzLV9SN05uNWNPbHVkSmFnLVdNUk5Id1BQcHpON3Q2ZDNCOHpXdU5sM1VYVnowSGtGc05JNWtDVVB0SUdkbUptSmNCS0VIM0tsMC1kXzJoUm1RVzd5THFFSE9mNFJCS1EteXFMNy1USWFqX2VqQzZIMTl2bWJXTTBkREl3Q3VQRWxWVUxpTENzWlk0REJadlhJd2MxUHV6UU1XdFpPWThneA?oc=5",
-      "medio": "Omnia",
-      "fecha": "2026-11-28T01:12:00.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -321,8 +370,7 @@
       "medio": "LA RAZÓN.CO",
       "fecha": "2026-11-27T23:53:51.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Fedegán se refirió a la polémica que generó la presencia de Iván Cepeda en el Congreso Nacional de Ganaderos: aseguró que invitó a todos los congresistas",
@@ -331,8 +379,16 @@
       "medio": "Infobae",
       "fecha": "2026-11-27T23:51:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Ingreso de ganado ilegal de Centroamérica a México arriesga el combate contra gusano barrenador: CNA",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjlUakZwamRYTTZySkFYX0IxbzM0NmtKbzR3SjFCS0hsX0pXQVNrUkxsZ1VBZ1ZSc2lWOHQtZk9FT2VIT3VyaDdJOUhYSXVJd1IzVE1oZEVsSzlMa0lzUFhfVGFDekRxc1lxeXF2NnpDU0RpT0YzQWE5T0NTaGw4M1NaRGNmTTFiSWRTNzdJd0M2c3d1Rkg0SzVfMmVQY1ZWSjhnUm1wT1llV3dOdHVWX3RJMm9hSmZmOEp6NU1MaUQ5UXhSOG9oU1YxeG1TVWJoZy1Xd1ZCcWFKNXpTcEktaNIB4AFBVV95cUxQcjlUakZwamRYTTZySkFYX0IxbzM0NmtKbzR3SjFCS0hsX0pXQVNrUkxsZ1VBZ1ZSc2lWOHQtZk9FT2VIT3VyaDdJOUhYSXVJd1IzVE1oZEVsSzlMa0lzUFhfVGFDekRxc1lxeXF2NnpDU0RpT0YzQWE5T0NTaGw4M1NaRGNmTTFiSWRTNzdJd0M2c3d1Rkg0SzVfMmVQY1ZWSjhnUm1wT1llV3dOdHVWX3RJMm9hSmZmOEp6NU1MaUQ5UXhSOG9oU1YxeG1TVWJoZy1Xd1ZCcWFKNXpTcEktaA?oc=5",
+      "medio": "El Economista",
+      "fecha": "2026-11-27T23:41:46.000Z",
+      "imagen": "",
+      "tema": "Precios"
     },
     {
       "titulo": "Detalles de pelea entre De la Espriella y Lafaurie: no fue por foto con Cepeda y hay lío de plata",
@@ -344,14 +400,22 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "¿Viaja este fin de semana? IDEAM revela qué regiones tendrán lluvias fuertes este 28 y 29 de noviembre",
+      "resumen": "En el caso de Bogotá, se espera un clima estable, pero el Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER) entrega recomiendaciones a ...",
+      "link": "https://www.lafm.com.co/sociedad/ideam-advierte-fuertes-lluvias-en-colombia-este-28-y-29-de-noviembre-418585",
+      "medio": "La FM",
+      "fecha": "2026-11-27T22:59:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HWuMBoQ-GFjqsrnx-OZerw&pid=News",
+      "tema": "Clima"
+    },
+    {
       "titulo": "Paquete semanal de datos del mercado de la carne de vacuno del USDA AMS con fecha 27 de noviembre de 2026",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdzFTQm1nNzdsVTNqaXY0Unc0SFA0VVNvNWlQNlZSUHlMR3ZmVko4RkFNWFFjY3g2cFJITXFYQndMc1FHM1hfM1kwZ1Z2SWNZc1ZKVzJDVjduQ21TYm14aTFia1loOTZ2TU50UGpObGdwbTBDTHBEV21GQlZ2NmZfOVd1cTRfbVFUcmgtbkJtMF9aak1qVUlmUVEwUQ?oc=5",
       "medio": "IndexBox",
       "fecha": "2026-11-27T22:30:21.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Tensión máxima entre la Casa de Nariño y Fedegán por ruptura de interlocución oficial",
@@ -360,8 +424,7 @@
       "medio": "IFM Noticias",
       "fecha": "2026-11-27T22:24:32.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Junta Directiva de Fedegán defiende el diálogo con quienes piensan distinto",
@@ -370,8 +433,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-27T22:16:54.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Seis acciones para enfrentar sequía en provincia Guanentina",
@@ -390,8 +452,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-27T21:36:27.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "La respuesta de Fedegán frente a la polémica entre el presidente Abelardo De La Espriella y José Félix Lafaurie",
@@ -458,6 +519,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Se profundiza crisis: De la Espriella rompe relaciones con Fedegán tras encuentro de Lafaurie con Cepeda",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3BlUjBWZVB2cUR6eGlHZVo4aDRtdm1aWTNBT1U3Y0s3SHJEZmpWX0lIZWd3UXpPX2o4ODJ3T3gwMlNVYWlScll2TGpqcXVodkFvU2gzaElVM1JvbWRUYkE1OWJsSkhxYzczcVM1SVZzdDV1Mmd4LV9wN3VhbFk0djdGVlhkZEZ5cXdTME1ZOHZGemhzOTJYM3J4d3pVRG52ekM4aDFQRVNWRzlBbEdtQ2N4cVZLQjQ1Tkl5NDd2anhyQjZacHc?oc=5",
+      "medio": "El Norte",
+      "fecha": "2026-11-27T19:18:09.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "De la Espriella desconoce a Lafaurie como presidente de Fedegán tras foto con Cepeda: “Mi gobierno no necesita intermediarios” | El Colombiano",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPallHTHc5VVJqczI5MmdEam9JZkhkVGQteDVhc1BrYlFmSVdUMEQ2bTNaMGVTYUhRRTViN3Y2Ykw3eU1rUlhGZlRVUUlJcUcySjJXdUs3TlZYNzhDeXJ3M1RfVU52LUZyZE51c0dROUpOVTlUN1lGRnJrQmxPRElZbTF1ZXFuT0ZhUXY5Ynp2TFAxa0NCTXphTDNNY0d6WDh1RDQ3X0pldllHcU5DLThFaWJfWUNOUkJYUEHSAb8BQVVfeXFMUDJIMi0yUF9hemJqT21LblcySDgzb3Y1bnAxRU5tREQ0NjNmU2VHZGh2VURfQ1RHbmtyVGtsbm1YMTVxODBrYmZPM2oxM0FiTjEzMVQ0VVdaWlVsUUdaVmdtTThaZjZiV2l6YzlyYW5hVzhZOUNFY29PVkZpdkxHNWVlSDVpVTBRWTNXM2prRDZTckl4Mzd5UXNFbmZuSjJfRFY4RW9HNHkxSkZrS29JVk40UzJVQzFZdkE0S2lpRmM?oc=5",
@@ -519,15 +589,6 @@
       "fecha": "2026-11-27T17:49:39.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Fedegán defiende diálogo con el Gobierno tras polémica por fotografía de Lafaurie e Iván Cepeda",
-      "resumen": "La junta directiva de la Federación Colombiana de Ganaderos (Fedegán) manifestó su disposición de trabajar con el Gobierno nacional en las políticas ...",
-      "link": "https://emisoraatlantico.com.co/proceso-de-paz/fedegan-defiende-dialogo-con-el-gobierno-tras-polemica-por-fotografia-de-lafaurie-e-ivan-cepeda/",
-      "medio": "Emisora Atlántico",
-      "fecha": "2026-11-27T17:25:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Lafaurie aclara relación de Fedegán con el Congreso y el poder",
@@ -675,15 +736,6 @@
       "tema": "Fedegán"
     },
     {
-      "titulo": "La historia de la foto entre José Félix Lafaurie e Iván Cepeda que desató la ruptura entre el Gobierno De La Espriella y el líder de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWnk1UW5PdE1XSWpfaVFRUlRVbU5KLWl6WjBrUWVKeklpMzFNejlKblJ5RG9WNW4wTmp1MU9rYm90M1dLRFFyb0U4ajN3ZWl0OU8ySlhwTm9SaTVlTUVxcld5MGt3T3hUczRsNXpsRkJsRUtYNjVhNVptYnFncGZIdUp2cWpTblN3R19hbENGRzZtNUh6N2Z4OURFcWcyUWZJaEE1enVOUk1KUlpsZ3VabDhiMTBjT3VmSGFCN3I5d2dBMVh4MlMtMDcwRWNoVHNaWFR2RGM5cmlxSVp5eE1XQ0FyOTlHQzlBd1pDdG9iRTJZRVhwNmFKTTdtRm16UXREWWItMDdXbG1lVVg0SHR6N2ZreVRHczc5ZC1n0gGgAkFVX3lxTE1ia1M1ZE5hZjFwZVRZQld4Umx2cVZ3VUh6MTZnWmJQVUxVRW91QUhqZk1RaExWZGFfVnJHVnhfemxTUUkzak1NVjBkVlduaUt0VTNRd3Z6bzF6eDlMMHVUREUzZDdqZkowZUpiZDRsUEFwVTQxem5zVU1PVmdqV1B1dnJfOTRKQ3FPbWNYX2FFbm5SNk1vbllWR0c2aVk5TkE5UG9aTHJlQVBsN1FhZHE2VC01cUREMndHUWtGU1c1TDctazlFR2IwMnNwYUFHNjNjeTZ0SlpSeDlPVjRqZXhuM2Q1UmpINXY3WjVQd053ZzJWanJlZ3FvVWtDQlVMZ2lZdmFqMXRPaGxNaFIzZnJFMFJUUlNZWjlGWlg4S0RRbg?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-27T14:42:32.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
       "titulo": "María Fernanda Cabal respondió a Abelardo de la Espriella tras el anuncio de ruptura con su esposo, José Félix Lafaurie, presidente de Fedegán: “Jamás vamos a estar aliados con ningún comunista”",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQRlNCcmlOM0JuTV9CSVMyTzZ4YVlJMkxjaEQzbHcxTy1FQ3JwOWZ1ZzdDUUJlRU9tOGhDYWh2ZDBwLVYwWXNvbkx0SkZhYjROYlVMLUNFcF9jYTZGbWpoM0EwNHVCT3p3ekNPNFU5RkFRbWtiTXc5SXRvY2kwLTFRSzBkR3VmWHBERmFYU1dRaFhMX1J1RWNTNmF0c0RCQ0RpNWhTVFlZOGdKb0dWYnZNX0p0QkpPSzJlSU1sdjVrSXdzSDZqX3p3VURBSGUyQWMwd3RyLTR3TWJrdXlmU3RWb1AtTUp6NXB4bl9ZLUhZN0d4MWFsVmdOeUdfWXRkdGU5VjdEWkFjLTBnd1pycF9CaDVLX2xCRFp4bGFCTFJyaU1VVzRPb0N6NXN5YmxjNC1DSWlrS1V4Wl83c0VqVk90ZkJqYlo1VUU5eVQ1RlBwdzF2dmcz0gHvAkFVX3lxTE1ua3J6cTdteHdlQjJlSVM3WU5YbzhuOTlCSVFNRWRkUWFPSmx0VHJHV0lvSW8tWVZPODRLcGhqLUhFQkozQm5jS2ZaWDZtdWF6Z2VGcUxsUGQxZUo2TGstdUNpQlRWUHA2WXI5emM1TzR5eHBaU2FMVmJlM3RjeU1sZlNFWFJoQ0czYUZsdlc2SjJ5LTk1bFptOFR6TkN0OHMzNDRRTEFoejJyMDlkMG1sanRaYTFFVUtoMG5pNEQ0YjJYdlJURkFYeWF4RGQtMFUzYnhSMklGZzVVM3l4MnBWYUlMUS0zQTlobklueWk3ZjN1ZmZqc09KaWt0RTVJUlppU01VS3h0ODFjZ0UyWE12d1FBbGZOX3NoYkF6RzV5RGZiMHFFQXo1RkVJQm0yaVZpYjF0U1BZdnhCbHdBX3pkWUNPaFJiN29YQzFzOG9nX1VmQnZid3ZmeGN5R0Z0VmhSSktEYjR4NjNjbmlpYTA?oc=5",
@@ -791,60 +843,6 @@
       "fecha": "2026-11-27T13:35:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.5QPQOCVX5OC_3H3t9GRIaQ&pid=News",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Abelardo De la Espriella se va de frente contra José Félix Lafaurie, presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OUWcwbFA3ZDB0cTlLX2ltSExWUHh3V2xpTkh3bTFYcnFmaTVjZ2VJaE9Ec2xyanVVVzExM0RVc3oyajFYV1RibXVUbkEwVEl3cEpXd3F5VGlhUU1U?oc=5",
-      "medio": "Boyaca Radio",
-      "fecha": "2026-11-27T13:28:46.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Abelardo de la Espriella desconocerá a Fedegán y dice que tendrá línea directa con los ganaderos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSV9xSU0zdVFsLW9sT2txc1hVY3Y3d1VGZHNTd1ZSQ1lXTTBrdU1RTzE2WUdiNlVPVUpGcnNqbURHUEs0TjJlNVY5ckloc3lVVzlVYjVfX0pSMW1ucmx5aEFKYnVZaFlLMFZqQ21qUkdVYXFITXI2ZHNaSUM1bTlfUTBiVWxzTDhKR2xWb2E0NDNyeUVnUGRYbTZQd01scDZocnl3M2dPQk9xRlhtVzlOQTF4azJSbEFQSlRZTGhpSFgzX1d0NDNZ0gHMAUFVX3lxTE1zb3RIN0lYTzczY1FwQ2NsLVVBeG1rZkZXeDBwV1ZIZlA1cDN6RHFmcS00R0xNbk9CNDdCZU1pUENwblA3VFpycVRTRXJ6WHhQN3NNM2tYb2hYZjVYSzBJV0Z4dmdqcDZIdV9mOUFwTmU3Vi1RSUJkY0EzZGk5b29pdDlTWDhyeVd0Q21sb2lQU2c3ZWxjOHJEd2lkeEpnWUQ5d05pZ0h6WWRHY3BhdUtuWXp2NzdDTTdGQ3o2MU04b0ZidW15R1pCMmtzMQ?oc=5",
-      "medio": "Valora Analitik",
-      "fecha": "2026-11-27T13:20:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "De La Espriella rompe relaciones con Fedegán tras polémica por foto de Lafaurie con Iván Cepeda en Valledupar",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWkN2NS01bkgxMVlaNGJuYlAxQ2RGb1FOWnZQQzluSE5acXJpYkwwOEZ3ZDQtZTd2ZHItS1VqMnk4WmpydlhXeFJNdHdCaVhMTWVlU0FuNkVwbjhlOGQ0RHNuV2FNRjFkRndDMXFZa3ZmdGFjalFJNVBQRHBaTVpCZno0MFJIU0Y4bk9JQmxJOHNPbTdsbzByRFR4dnVrLVcyeGVORXdRTVBFdkQ0QlU1MzZJRG5XU08ya3ZiMDdjZDlnTlFraXZGUU9MU20ybzZYN1JDUE92RjI4VEtOYlJrTTVQYVpuMFE0Vmxhb3RUNlotZ9IB9wFBVV95cUxONkJwTm9TT2c2WmJocHlJUU9yTi1OLV91UXlJZl9WZW04UDVZWXgwdTlLSDI0bUVtREh5WkxvTk56bTJkS1QyLUQyNzRmWHAxNmo5c2pCVl9kTlRDUGRwSWZqSlFodXJBTmVLRUhpUldTa3JXbFRYVnNnYm9lM0dtV3Q2ZEVMVVpBaWd1QndMUUdOWUZ6VzlYaUFpb3F3clYxOU5VSml2LXI1RWQtWUJHNUI4UVdMTlNhUUYtd3NOTldxLTZJZlJpQUk2N3RoVEEwRExFR0tDRENCV3BKOXlacURRRm5jczBvYWpid09Mb181YXJZU3Bz?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-11-27T13:11:57.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "El mundo cambió ¿y nosotros?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WT3Rsb1Vza1FJRTF5SzdBeVVkaWtzYnNoZHhMSUwyX0thU3hPZy0wek9QZTFieFZ2OHE2dVQySDNRdUFJT0NVeVVxQnFrSVRZWVplT0NPT3FYemR1WldOcXBzMFRqdDd3ZzU3OUo1WTMxSTYyUUE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-11-27T13:07:54.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "De los cuestionamientos por los parafiscales a la ruptura: así escaló el enfrentamiento entre el Gobierno y Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJfaWFXVHhkZi16cktmSHM1RWRhMmNPdWVidEdUZmhTdTVxNWdtX0ZMSGY4eHRfNWZLTXNWVENJVGFZNnlrVms4RnNlcWxxZ3BqZ3ZjUzQzVE9HYzFtcE43UFFINFBqSVRVaDFtbzhyRjFJSjdsNlVLckFRMDlTM292akpOMVBfVVU5VFJ6MGc5Q0lybkVBelVNNkNPa0VWVVlaRkhKQlJPYVVScXh2cTBaV0E2N3fSAbcBQVVfeXFMTlhUYTNzaXRsQU1pSWJFSjdyV2UyMFYzRFNZOHplcU9nazdIZzgzUi1fMHM1RkxOZzJWdUJWSkNDX2lVemRmQXQ1cUdZdFFPTmhjNDBRMVhQNGF6Y1JUZ1U0QW44N1lBVnRzT1lsWWJzM2pNZVZuM0FRVmdYSzB0NG5fakhnZE9LeXdQRERlRFdsS1NRaWVEZXhZUDlhenJJTFItTGt0UE5wNk9rNWp0WllKSGQ5SEU4?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-11-27T13:01:11.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Abelardo de la Espriella arremetió contra el presidente de Fedegán José Félix Lafaurie por foto con Iván Cepeda: “Se representa a sí mismo”",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZEJnV09zMURnakhsOWlDdV84Uk9NV0VxVTZqb1ZrVHJPbGpQcmtfYTIzc1UxazBUYnBnMW1aNUxUU2l1N1BMcWN3aWZsQVpuZVBXeDlTdDlFaUFBT2lfclp1MmJiYUR4YWZlN2xUaVVSQmxXVENULXV5U19aUkFzUlhCX1hIUHVTU3RoNW02RjROUEJkZXNrOFlpLWQ3M0t3SVh4QjBsUko4TzE5UDVWaTRlYUhUcExiM2NtT3BxYXVCM1JrekVxS21VUkh0ZGFRNUlEYTFCU3VjaWxBbVh2SXVUbEpsTkNvd2dZVHl6Y2I1b3h2VlFXeGtLVXl5WVRtVmhTNmV2VXJyRmlpWnfSAagCQVVfeXFMT2VvWkNhdHlDOVBkUXFhQjBqeDdZNU5CZnd1aVh5WTNiOWx4cjJ5c2M5NGJLMG5MZFloTENTdEFXWTJDaWJDZmlETDg1U2dEQi1Nei1HdXJPQkFDbERLUDlTYTdhYldEYkxkcDZnTFdmQUZNS1Z6S3QzbnpWWEJpRTB2VXNmSWIyYUJNUFZtVGg2ZlZaaHJXUGZtcW1mbXlUSU4tSkFaSXd2MWdhcklFNFZaUy1JSk04UGYxMGtsNVE1bGJabnRpQURtQkVMYzd3NndycWtfclY0SUh1Umx2eWZLRmNXN2hoOWhOVFNYbWYxYVYyZWhmb2dOVEEzcEIxNXZFQ3BncDJIbWtlaUIyZmRRNWFZU1IyRVRmNzJOTmowWDJSLXlmR1M?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-27T12:59:56.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
     }
   ]
 }
