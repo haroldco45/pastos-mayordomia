@@ -1,7 +1,26 @@
 {
-  "actualizado": "2026-11-30T00:36:27.139Z",
+  "actualizado": "2026-11-30T09:20:23.292Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Piden sellar frontera ante ingreso ilegal de ganado",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWlhZVdmUmlWY3lKX09kb1dBbWk1UjNRV0Y5T1dyaU01Nng4WVBSV3J2VkVodzF6N0k0Tkl0Q0czNzVhc3lqSXlhTFlLQkNEcWdyUVJFU3RaZlI5Ylg0WjhxX2pQNWw1Z3BRazV4ZWVONUdUUlNTN1VWN09vU3h1ZnktVkZhRk5iTGJrTFZqQlFMSkQwUDY3dkM3a3BtYmtVRUdCTnRNSlnSAa4BQVVfeXFMTWVuYnlUM0ZFNk9DUWpoNXBJTHNsdjhFSmQzZEpnTm1vUDJTR0gyR3YzODcwdS1aOTBON2xQSFZ5cFE5U25QcllRUnFoOFI3bkwyVzMybkNpR1ZQVEp2VGJfRHhndktHcWFheXlIeV85eEN1ZGhGb09WZFcwWmtOUi0yNkU1REsxSjgwUGF1N1BhRnNQdDZGbEtiUFBJQkJJcGVjVXEzNlduU0tMQmVB?oc=5",
+      "medio": "El Economista",
+      "fecha": "2026-11-30T05:45:16.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Chile reabrió su mercado a la carne colombiana: esta es la millonaria cifra que proyectan las exportaciones para 2027",
+      "resumen": "El ICA estima que los envíos alcanzarían las 3.500 toneladas, con ingresos superiores a los 27 millones de dólares, mientras que los antecedentes comerciales muestran que en 2021 una empresa exportado ...",
+      "link": "https://www.infobae.com/colombia/2026/11/30/chile-reabrio-su-mercado-a-la-carne-colombiana-esta-es-la-millonaria-cifra-que-proyectan-las-exportaciones-para-2027/",
+      "medio": "Infobae",
+      "fecha": "2026-11-29T22:29:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.CRNKkrELuE46sJaVrRqbkA&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Repuntará exportación ganadera a 100 mil reses con reapertura de frontera de Nogales",
       "resumen": "",
@@ -115,6 +134,16 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlpRWEY3LTlQUElTSW56dlNCWnBJdXZEM1JQaXRNZk1xSGtJYjdENllwM0ZzbmdhSG5IVmJ6anBvSENTNDd0SHBsRl9FalpiU084TFg3Q0haczFiZi0xaXh4MzQwa2RMMWhULU45bWdIZnh4bGtlMV96QlM5SzJEOHFWMnpTQkxnNkNiTFBnMk9NQ0RxMXBRVXcxU183Rklzdjk4?oc=5",
       "medio": "IndexBox",
       "fecha": "2026-11-28T19:20:46.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos pierden ingresos pese a la recuperación del dólar",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmtNejJjQ3ZhRDc2SnNvbEdMR2JTRVUxM0NZUFFXRUFVeXpZME1IN0w0VDVPRlpSa3gwWWlZSVpqX1M3Q3ZDN0ZIb0JhQkpHUFlIU2QwWnlkUElOUE9lbGxPWjYwUUFzXzlOeXE4a2xzYm5oNHlXbGU2aTNfWDlmZ3UzVjdNSGthcVowendtemhPckZYSVlxZ9IBngFBVV95cUxQX2ZLMGtRTlhwZGdUWHVCYUJXWWVMaTdwU2NxaUFuN052Vl8wTFRlODU1X05SOU5ELWUzWWs0Nl9sbm5ycU9fRmFsN05va0lyTXo3NXJ4cmNZbVlVdmZySmNRMHZJNS0yR2RMYlNCYnBEZWU2QXpkQWpLczhzZ01BNW1EbWs5WFZLT3M2VHVsWFc2VE5uZGd0NWlOTmtkdw?oc=5",
+      "medio": "El Nacional - El diario de los lectores influyentes",
+      "fecha": "2026-11-28T18:00:00.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -325,6 +354,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "¿Qué puede pasar con los precios de la carne a fin de año?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODhmZ3R5VEFrTm5zVTJHWklva1BKSWs0UjRNTDlZVTc1Q3ZpM3NTMkNHdC0xYnNVeWYxN3N3aFo4XzVxcXZZZXk5YnZvWmZRUTVWbmw5WEdmQWlOLS1rSHh1RXJlb1BjdWZubkYzcmlERExqSHJUcXJOVFl5ZkpYNXJOTXlGbW1WMUppR3hn?oc=5",
+      "medio": "Campo Directo",
+      "fecha": "2026-11-28T00:39:25.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Sin armas y con resultados: la apuesta de seguridad de Fedegán",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeEdaZWt1QXdPRDJfQnNhUV80SG9TN1JOQlBST0hVVWZPc29XSjJ6cUxES0FvV2NhcGpVV1dSaUNfQUk0aWFuQmVWaFd0c3ROX0RmMVQ0cjBsWW1NX0VFMEJ1anUtNl9XemhYZ09mc1h1SWxldTBQZm9naGJJV1RvT2JPWFlWSVRDYTV1XzNqempmQmtqRWhfVjl2RGp1ejk4SDZxMmln?oc=5",
@@ -448,7 +487,8 @@
       "medio": "IFM Noticias",
       "fecha": "2026-11-27T22:24:32.000Z",
       "imagen": "",
-      "tema": "Fedegán"
+      "tema": "Fedegán",
+      "sinFoto": true
     },
     {
       "titulo": "Junta Directiva de Fedegán defiende el diálogo con quienes piensan distinto",
@@ -457,7 +497,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-27T22:16:54.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Seis acciones para enfrentar sequía en provincia Guanentina",
@@ -466,7 +507,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-27T21:48:16.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Fedegán 5.0: tres herramientas digitales para desafíos productivos",
@@ -494,6 +536,15 @@
       "fecha": "2026-11-27T21:06:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.b9HPhgoQQsV7VMOzVcIhuw&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Los cacaoteros de Tumaco ven en el cultivo una salida hacia la paz en el territorio",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFNzamhyVFNOOUxsUXFDcWlDd19fdjRkbkM0blBJYVJwTVVBbW1OM0E3RjRJNjAzclFrTmdpdDVmWlJYU0NLNXNZUnljMzI2VkVrU3BzZWhLYlRSTVhBaFBXTlNaOHRCWkhLaGZidjQyZWNUZEQ0LVdkSzIwb3dvaHpnalRVbGNwc3lLTDZYblFZdVlUaTBEOFFKRXpJZkRmMm92WkhkZkdyMUJOZHRKMUNvcWpWSHlwWVdmNjllenVTNjQtaEV0STln0gHLAUFVX3lxTFBhd1ZMTXpZRFZSLWlGUWk0cmMxX1FJNzlkTXFnRE9QeXZoTjBwaG5mU0t1RFotaFJtZkhoLUdValJWOWJfbVgycVpjOUk5ZjBQbVJhbjFwV2c3em56Q0Jvd0FIdTR6bFlfczNqYWlPN0tlc2hSc1lyckJwY3M2V3NkTFhyUk8zb0JuUEF6a2duLXk4d1pDa2lWSzY4NlhLR2ltRFluYUNtLXRrM19NQVByS1BrTFZHemVJRjVDak9yRlpkb1ZVM2NHX21R?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-11-27T20:39:07.000Z",
+      "imagen": "",
+      "tema": "Clima"
     },
     {
       "titulo": "MinAgricultura y Colanta se unen para modernizar la producción de leche en Colombia",
@@ -802,51 +853,6 @@
       "fecha": "2026-11-27T14:15:36.000Z",
       "imagen": "",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "La polémica foto de Lafaurie y Cepeda en Congreso de Fedegán que reabrió el debate sobre la relación del gremio con el Gobierno | El Colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTm9TQ1Nkd2FvMUlTeGNaRFNPMVdxNzhFNlVjSW02NWZ4VExjN1pIZ3pzSjJiRGlUQmI1TzlQSmJ3d25hSFBpMmpVUkpXQzJNR2lqMkVUWmttRkkwc0x5ME0tUjhBcVRYTlhpRjU5a3NnVHVRUmdYem9QZ1k3ZFVzaDJDX216NW9VRGpMTVU3TjJhZUpUOTJoTXVncWFFcURnSExBWW1WczVUWG5OUWhsUXZB0gG3AUFVX3lxTFBqNmdkVzJjRVBEOFNqRlI0RXVsQUlzVUVONWVJbjY0M09sc29zWEpnS29VdDlDWVdMV3c4RloxUVR1VlIydXl4SGhMRlg2aGs0dXZxOXZTcEdJMTZ6ODNXTW9UU1IzQjNBTXIwbnRDMmhGNXAxMWlhX2FndkRhbEc3WTNmQzhfWmpDS19MZ1pmZjU2QVZtWXlSSEdNb0NKaU9KalhaZGdOOU9CdkYxd0tFOW5neUVuTQ?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-27T13:56:37.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Abelardo rompe la mediación con Fedegán por foto de Lafaurie y Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV1VxaXliUmRmLUlGblNMb1JrY3F5cXp0T1ZQRU9YbWViUmhUaWdqYzJLVzdTaDRoRVNxOUVTMEt6QWpCVUFmMUExR2FNb2hlTXNXLWxpUG0tWms0bllaTUM0eHBrSGpSTTZVRmg1SVNNSkJZdFpMaGlTWFI2cFBlUDZTZEVZMl91U1RjbEl6QjNLQTVFNURwbGtNSXJtcV9CTDkwQzVNTS1OUGM?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-11-27T13:52:35.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "\"Mi Gobierno no necesita intermediarios\": De la Espriella deja a Lafaurie por fuera de la política ganadera por recibir a Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOREFHdEU0R1NMZVpfZndXS3VfcEh6cGhLdUxRdFJxQjNKblY1VWN4czJubzBzUldoVGU0dENXOVhtcEs1U3gxTU9tSXNOSENiT09KN2pySGx2bGlNQUpVTlRvaFJBSHBVQnJkbnE4eVdFQWxXVHJqa3hBb3g1VTd4Ykp6WDhoYUQyNkl3aTFZZ3Q3cGZYVWhORERFY1Jlenhwdi1lOHhVNUExSk0zWFF4S084VW16WWJDODZCX3kzVnd4ODhvTzFMTEh4SFNqWk1IeWVyeklnTVh6aFlmeE4xWHVQb1BST29Ud19iNEZtd0tsLVg5aWdOLTJybXFuMGZ1OTdFMlM1UkZSdw?oc=5",
-      "medio": "CAMBIO Colombia",
-      "fecha": "2026-11-27T13:45:36.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Choque entre Gobierno y Fedegán: presidente De La Espriella arremete contra José Félix Lafaurie por presencia de Iván Cepeda en el Congreso Ganadero",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdDdfaGREejFQcE5kT0RhWnNuT1cwRXNQdWxRTE1tU0c3Z0cxZUZhZVFEN0RtQW4tWkdRQmdVajEwMHpJNFdNR0FOeXowalItcjhLZy1vUkxyMzcxbDhaOUtPTTJFdjQyNVlDZ2x3RkxueFJNdTE1NzZpZklNZEtkV3JEclVNTW41YUJNUVRhMTVuM3RudEZRekprcVpJYldrNmdQOTljbFlHYktNWGtWVmF0Qmd4VDhYQUlEV1NZTGZHdmJxV3dpQ1ctU3dZMlVpWW5Idi1SNzAtQ2V0cGhPTlE2QW45MWdxWEN5OWp1X0NrNUNhQTBrcUI0NjNzS1JvNnZkbkg3WE1sSEJEUHd6Q1BFSkJiNllpMFlHR25kNkRoVTh3SkhnWUNzUERlYTVzTmhTaTNrbm1xZ9IBvwJBVV95cUxNS1ZPbk9zbDY2Y21LOEttWWEzWVAzLUxOTTUwdHQwNjBmREpkYU01S0VpVXU1QXhhUmxoOE1DajlSay1XYXY0N1VZRTZjY1lBby0wMU5JV1VqaEIxZ2JSMzBmcEpscHowRWZ2SHdhb1Vaa3JQV19JUElIMUJ3c216N2hhVWhUdkxjYlJNaGhpOExvVm41NkNRZlVKT1l6MmhUZXFncU1FNkZnNkd0MGNnbElxbmdTand6S0RFdDFucmVSOUx2czgyMnBGVUhaZVhYTGRrRlQ5aE1uTDBqc2dya2FhLUx0b3hwUFJDRnA4SlpSMGdaN0xwNjhwRlZWa3RsNW9YRkhkd0ppZm1xVG9TS0dSOTRPdVN6WGh5eGd5Tm5RUTRQVmpMaVROT0NxeDdEbDdWeVl0eEhYd0tLb2VN?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-27T13:45:06.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Nueva era para los ganaderos en Colombia: Presidente De La Espriella les avisa cambio radical tras romper relaciones con Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOVJVV0Z1YzAxYmEwVmRXNjRvUkZjaWZncnBPWWZ6T0xsQnZFQkdBcjBnY292VGN5WHhnMEROaXM0dEl2bmhyVXJ2c2N0UnJ6S1VTcDJ6a1RXNHlNSFF3bkQ5eDhQQ3NtT2JfeDFHSi1tNm1KWTJ2emNqbXRHb2JCZEY0dXRlN1FUSUxEUXJfRjRtdWhDT0c0aHRxNGtlR0U3ZWszd0VSQXZjWEs1Y05JS1Z0cEpYa0cwdWNPQjE0WW8xZWlHb3IzMUxwUWcyZFF3dlFETmNOaTlfc19vbGF2dm1aTktNTHM4YmxPeldnUFpfTGdHc3g3bks1OG5DUDRzYktUUEc3LXk?oc=5",
-      "medio": "RED+ Noticias",
-      "fecha": "2026-11-27T13:39:11.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
