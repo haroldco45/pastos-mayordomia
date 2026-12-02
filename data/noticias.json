@@ -1,7 +1,201 @@
 {
-  "actualizado": "2026-12-01T11:25:54.878Z",
+  "actualizado": "2026-12-02T09:17:10.015Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Apertura a EE.UU. a la carne de res: ¿Cual es el papel del Estado?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEVwc1J2VWhvTi1PRjc5cmRRenFVVGxheVRLblQ4VlRfVV9rQ2hRT18ybHN6UW1pY0U1SjQ4cTltUmtnVW5LZFZJdktJeDdiUU96eWFhVllkUFlHUGlfeW1GV2RPUi14Mk1rMFZXbEhvU0JNTjB0bVB6d0hEUEloRlI5bmNtN0l1LUdkaE5FeVg5THJ2THhoMlkwbllaUElZbm5ITGJhcw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-02T01:16:14.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿La ganadería puede producir, conservar y competir a la vez?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzl6TVl1R3MyNXphLWRLYnhzVGRfOGh5REJuVktybXFWNGZkVHh1elA4eUJTU3BHaXpmdjd0dHBHZFZHUjlLNGZvZS1TZl8wTW8yd1JsZVZyQlBJLU5nRWZpajBBLVljNTh1QllPRmRGVzMzeDZucV9OdElTNS1LOGhXb3lzLTdiRm8zWVVtQ2hTMDNQSVRrLWtHRmFxRnJz?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-01T22:52:40.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Pólvora deja 26 heridos en Colombia durante alborada",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjh3TzhhQ1lRX0Z1MUw0X0hBZE1Lb1FfekROQTZ3eGNNUk8tN21CVUpfYVY2UEllaGVWN09xdW1JTldOdU4wcktiRVlvU2pDbXJnM28xR3F5Y1FzUE1mYjdZQ3VtWjVHd1hSX2lDb3NvTm1lbk1VUjRHUVZVbGhsQkJ3LXhWbEFEaDNpQk5Lc1NVMExrUEYyak9n?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-01T22:51:29.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHAyd2VHcGFPLWhNYlhEeTZmODRXU0JScXo1cnE4ZW9lRXlzTmxIa0xfVXdxbmhIUkpEQXlXYXprVVlNSlZzYTdkRlVwMG1tcEExUHpKcVhyc2FzM2J1VUdiVkRsODd0ZTFwMHlzZWRjRV9GR214X0otQUh3a0JwMk9PdkowM0xqM0xLTzBHUWIwOHExQ2Y1VlZ2NXBwaWY2WTVKYzgybUQyNEpDV3JybDNKXzY1YWVnd2lXMEpnLW5SdlhSM2xYSkx0ZXRDNTdpV3c?oc=5",
+      "medio": "areacucuta.com",
+      "fecha": "2026-12-01T21:57:31.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Dengue y fiebre amarilla amenazan las vacaciones en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOREFWZGdKTnQwV09FOXNBYkgzS3lsWlcySW5WLUJjTUd4VzZYbDhwUkYwekJEYU9NUTdyT2R6U2dQNVk4SnlnYTV1aG9JRV90aDRBMjNuSExXMjM2VnFGX05FTW1QV3lPendEeV8xb0thNHlmZHg3Mnk4NlZGclVQUGppdkV5Qng3SEpGMnppdFpHU0dFa25BQmhENEt0dGJhTEFLdw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-01T19:33:36.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Informe diario directo de ganado de sacrificio del USDA: compras por fórmula de 21.407 cabezas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVBEQ3dNVUk3c1dGem5rOEdVY3NDQmtkU0hQUUV2M2dUUEl3YVV2dDFITkpkdU13U3JZdlV0eTk5cnZ0ZkI4R3JMSzJDTmt6bFY2Mmdjc3gyVV9HUGRXVWxiZFUyQUpJR3ZkVG9wVmlVVGFURS1wWWFBNFRScWVwcXhIcTdES0RnbVVndXJXS0VfbkN6aUZQaVF6UmpJYTF3bHA0aWd2NVctUQ?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-01T18:30:41.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Informe de carne de vacuno en cajas de USDA: cutout Choice en 364,36 dólares el 1 de diciembre de 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWpsTFRGSEJpdEotYmo2UGxhNndFeWZqbGpmQ0tBMFItN2JZYk9USDdENFctTUNaTUFScUhMcmkxMkplRTUtLUxMMm1mLXc0TUl1LURMVERWcDYxMXZHcFN2UTVhdnAtNFJORmlUUkRhTGFrZkxHNVdXYU1ucVhDTHVRbHIwTU5QLThTYnRxamdiNzl0VFpXNURTQW44QQ?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-01T17:20:43.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El despiece de vaca de desecho del USDA cae 0,96 hasta 286,64 el 1 de diciembre - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOU1IX2VDTTliRFhzTWhBQjFaNG5feHAxTUpZeGxfaEN5eF8wekVSMXNfU1ZzOFVnT0ZZV0NKM2s3XzRlRnl2T0Y1S0NVQkNIYTZlaHMtU1JQVERYZ29HaTliUWxLdC1LNUl0QXZyWjRzRUlabUpseEhNOU9VbU5mTjNaMS0yV3BIMjB0bkEyMXJBYnc?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-01T17:20:32.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Porcicultores de Guanajuato preparan protesta para exigir un precio mínimo de 40 pesos por kilo de cerdo en pie",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNW9TcG9OV1ltTXktN2ZHMGRncGpKVnZ5SkFuX0NsakhvYTB6VG45RUxMc2tRSU4xNFRzUTQwOTdoeVdJOGg2NXRZTFFMVjV6VjJ6N1lHX0dNeE9lbUVLRWtCSEhXYnZQcFk3Z2pKX3lZWkZRR3h0YlQtdDYtUkRQQTBfNTdpdUJfY21NYU0tdWMzZUNidVc2bllKUTFGV0piQWQ4Yjlwd2Q0Y0g3MkVOV1FRZEFlRkp6ekhlU01PaDRSNi1RWl80M0FGcXd2SGpXaUtJX2VRSm5Oa0ZMQ3JMRGdNRQ?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-01T16:16:02.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Atención: Bogotá registró 27,1 grados y los embalses caen a 76,4 %",
+      "resumen": "Bogotá marcó récord con 27,1 grados y los embalses del país cayeron al 76,4 %. El Ideam advierte menos lluvias y más calor para diciembre.",
+      "link": "https://www.contextoganadero.com/articulo/atencion-bogota-registro-27-1-grados-y-los-embalses-caen-a-76-4",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-01T16:00:00.000Z",
+      "imagen": "",
+      "tema": "Clima",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Colombia | Del conflicto a la esperanza: firmantes de paz transforman el Catatumbo con miel, ganadería y proyectos sostenibles",
+      "resumen": "Imagen WEB En Norte de Santander, antiguos integrantes de las FARC que firmaron el Acuerdo de Paz impulsan iniciativas de apicultura, producción bufalina | Noticias del MERCOSUR: política, economía y ...",
+      "link": "https://prensamercosur.org/2026/12/01/colombia-del-conflicto-a-la-esperanza-firmantes-de-paz-transforman-el-catatumbo-con-miel-ganaderia-y-proyectos-sostenibles/",
+      "medio": "prensamercosur",
+      "fecha": "2026-12-01T14:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.nqm3MpLvqEfWuRE9CUvl9g&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "¿Pueden convivir la ganadería y las energías renovables? Una hacienda colombiana de 87 hectáreas busca demostrar que sí",
+      "resumen": "Hacienda El Novillero, que combina actividades ganaderas y hoteleras, avanza en la construcción de un parque solar con capacidad inicial de 3 MW.",
+      "link": "https://www.msn.com/es-co/noticias/otras/pueden-convivir-la-ganader%C3%ADa-y-las-energ%C3%ADas-renovables-una-hacienda-colombiana-de-87-hect%C3%A1reas-busca-demostrar-que-s%C3%AD/ar-AA2iEBqI",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-01T14:36:49.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EM2ED4DWjhXgIukYXbm0pg&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Del cuaderno a la IA: así se reinventa un ganadero de 70 años",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVlkWkFOTXJVbE96TVlTcTFCQ2tvVEtKeTR3SGoxYXhBd3FrSFJYR1ZIS2ZIYmF2b3RwX1ItcTVmMkEtZW9OSDA1YnExYVVqWHl5TzVxYXRwOWRDYU56Tkl3ZTkzNnBxdUNRRDc1Y19kaWhNSm1rSUFKRExsZEV4RDlIN1dwTzR5YTdrLVI2MEhjejFPRmxkOXhYeUVfZzItUTNTZg?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-01T13:25:43.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Simmental produce hasta 30 litros de leche diarios y sus machos pueden venderse por $2 millones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazBWVFNsX1hJX0VhZlpqQ2xDOFNLZTlESl9aWElzX0pXdmQwZE1WOF9kNHd4dU5ZSjY3TnZyb3N6ZnZUNk5oQzNiVjloQXVWOWFXQ1NlOVlOWGJoNVpMYXZXU2JpUHI4Q25GanNfVFRyUlc4TTN4OV9GMkhnZ01SMF9pd1NRaVlhR3NCc3Uyekh0ejJ4UzRxSkszYV80enZQTVA2Sno2YUFqZjRCaGY2MDNKcWNzaXU1S08tek5R0gG-AUFVX3lxTE9rMFZUU2xfWElfRWFmWmpDbEM4U0tlOURKX1pYSXNfSld2ZDBkTVY4X2Q0d3h1TllKNjdOdnJvc3pmdlQ2TmhDM2JWOWhBdVY5YVdDU2U5WU5YYmg1WkxhdldTYmlQcjhDbkZqc19UVHJSVzhNM3g5X0YySGdnTVIwX2l3U1FpWWFHc0JzdTJ6SHR6MnhTNHFKSzNhXzR6dlBNUDZKejZhQWpmNEJoZjYwM0pxY3NpdTVLTy16TlE?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-01T13:20:27.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Alinia Mutum, una de las vacas más cotizadas del mundo, tendrá su primera cría en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQklnclNCZWwybDBWYnJicVdWSGJhRV9RZk02OHZJNWZqZWhBb3VRc3NlMDBuRGdzNjF3c1FnVW9aMjk3QTNWUnc3bDNSYnFJMEpCakdJN2d1RGJVTmw5eU5JUi1XMUhGNmd5Uko2cTFEQnpiSlBTOG5LYlpFaUdwSDU2aW9MZzM1U0JISEIzMVVVakdKNDJ6dV9oWlhESnJ1Vmdsbi1STm50LTMtbFZId0hfZDdKZURfcl9GUXNsMUUzTm9RTDMzdEI4Mjl6Q2QyQ3QteHk2LTBURGJhdEpv0gHkAUFVX3lxTE9fbXUtcWk5Ukt1eFBvWXA5SUFmWGViQTI3bmw2RjIwb1lSNUVaZ3oxeHJXNXZxQ2pSOGM1YjRUYWhkTjdoelBzdVczcDB6eGdiXzZuM2Z0VnNid1JUODdoaUtHTjcwVngtcE1zOXNzSkMzVEd1TUtscFlQZHl5cjNtNGt4eFlKWllteEU1YmhxVjZoUVktZzBqY3cyREwtTUxiTU5DS2JUTF9VN3VleVVvN1hsR0xnODJvdzVrbTFWZkpLMVFOSkduang2WnJ5eXpfUDFIQ2dXNVJLaDg1VkRxTkZCSw?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-01T12:14:10.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "“He recibido dos amenazas y mi hijo recibió una”: Lafaurie tras presiones del Gobierno De la Espriella",
+      "resumen": "Noviembre fue un mes de tensiones para José Félix Lafaurie, presidente de Fedegán. Primero, porque el ministro de Agricultura, Indalecio Dangond, ...",
+      "link": "https://www.elcolombiano.com/negocios/lafaurie-fedegan-amenazas-tension-de-la-espriella-minagricultura-ED44305089",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-01T11:44:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.dp4Py-zIPSmyz0VyKiFNMg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "(OPINIÓN) Sucedió en Fedegán. Por: Álvaro Ramírez González",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1dYa0hCaTN1d2VTNWZmUThqZEFhUmNKdlRUakY5cjJQV2ZFeEd4N25YVzk0eC1YZnoyNGotMEFmbHV6ZXFEekdqR2RyR1pzT2ViMHp1VTRqX09vMG5KdVFEbzVUdTlRNTRvbEI1QVRqVkVzc29Kd0o1R0phVUdkS0lFMDUyRVJWWkN2TGhJc24?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-01T11:42:54.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La genética de la vaca Gyr más premiada del mundo llega a Colombia para impulsar el futuro del sector ganadero",
+      "resumen": "El ganadero explicó por qué la llegada de esta genética representa al país y un impulso para el futuro Gyr.",
+      "link": "https://www.msn.com/es-co/dinero/general/la-gen%C3%A9tica-de-la-vaca-gyr-m%C3%A1s-premiada-del-mundo-llega-a-colombia-para-impulsar-el-futuro-del-sector-ganadero/ar-AA2iEpP2",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-01T11:25:10.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.9omzlQj1FyVoDDuqPtCsRQ&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Fedegán responde a Minagricultura por Fondo Nacional del Ganado y pide cuentas por resultados",
+      "resumen": "El presidente de la Junta Directiva del gremio reclama auditorías independientes, objetivas y con rigor técnico.",
+      "link": "https://www.portafolio.co/economia/agro/fedegan-responde-a-minagricultura-por-fondo-nacional-del-ganado-y-pide-cuentas-por-resultados-507483",
+      "medio": "Portafolio",
+      "fecha": "2026-12-01T10:40:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.2PAfupJooG-5-7TSBTdq0Q&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Nacerá en Colombia la primera hija de Alinia Mutum, la vaca Gyr Lechero más premiada del mundo: pagaron $ 310 millones por su preñez",
+      "resumen": "Altafe Agropecuaria concretó una alianza con la brasileña Fazenda Mutum para fortalecer el mejoramiento genético del ganado nacional.",
+      "link": "https://www.msn.com/es-co/dinero/general/nacer%C3%A1-en-colombia-la-primera-hija-de-alinia-mutum-la-vaca-gyr-lechero-m%C3%A1s-premiada-del-mundo-pagaron-310-millones-por-su-pre%C3%B1ez/ar-AA2iDoBd",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-01T09:41:46.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.mS-UYjsAmExjEZPX5WKVFg&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Muras acogerá una jornada técnica sobre el pastoreo extensivo y la prevención de incendios en la montaña",
       "resumen": "",
@@ -11,6 +205,24 @@
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
+    },
+    {
+      "titulo": "\"Que se examine también al mismo Estado\": Fedegán le pide al Gobierno que rinda cuentas por la ganadería",
+      "resumen": "Fedegán respondió a las críticas del ministro de Agricultura sobre el manejo del Fondo Nacional del Ganado. Propusieron medir con las mismas cifras al fondo y a las entidades del Estado.",
+      "link": "https://cambiocolombia.com/poder/articulo/2026/12/que-se-examine-tambien-al-mismo-estado-fedegan-le-pide-al-gobierno-que-rinda-cuentas-por-la-ganaderia",
+      "medio": "Cambio Colombia",
+      "fecha": "2026-12-01T08:32:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.UXk71I5qvaMiEQgxu5zJGQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Fedegán exige al Gobierno rendir cuentas por su política ganadera y defiende la gestión de Lafaurie",
+      "resumen": "La Federación Colombiana de Ganaderos (Fedegán) respondió a los cuestionamientos del Gobierno nacional sobre la administración de los recursos ...",
+      "link": "https://www.elcolombiano.com/negocios/fedegan-exige-gobierno-de-la-espriella-rendir-cuentas-politica-ganadera-KL44292392",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-01T07:29:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8N4TUr_RIzVvuIp3eY8PeQ&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Reanudad exportación de ganado en pie a EU desde Nogales, Sonora",
@@ -23,6 +235,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Por qué nacimiento de cría de la vaca más premiada del mundo marca un antes y un después en la ganadería colombiana",
+      "resumen": "La ganadería colombiana se prepara para recibir la primera descendiente de Alinia Mutum, considerada la vaca Gyr lechera más premiada del mundo.",
+      "link": "https://www.portafolio.co/internacional/por-que-nacimiento-de-cria-de-la-vaca-mas-premiada-del-mundo-marca-un-antes-y-un-despues-en-la-ganaderia-colombiana-507493",
+      "medio": "Portafolio",
+      "fecha": "2026-12-01T06:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZL2YfpFy4YpgHKOG3PGs2w&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Ganado gordo: el clima presiona un mercado con demanda cautelosa y valores en ajuste",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSWpyS2YyTTVhNTZGNEdOVlR3cEF6dzkydkRkWGhnQ19nOTh4eDFwOW1JMHdTY3E1XzlKaEpDMUxQbmtFMDNhbHV6Q3RpaHltdFdF?oc=5",
@@ -31,6 +252,25 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "MinAgricultura busca extender la ganadería regenerativa en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWNSdnBpTHI5YmJsMURlLXhMV0ljVy1zWXZMelgzb1dKQjF1NVN4VGk1VDg0NVdGQ21sZVN6cjVFNkFUUi14Nm5kTEVaTi10WnRicVhZX2ZHbU9zVlljRW9qWS1kZG5yMHl3UVVnQThJc3ZtNXNSX0pKNEpkcW9ydEN4cmNtR3lTd1kwZnVPc0hNa2lVV0VoUEVUbmZYX2RRZFBQdTRETUFVbGM1VFR2MGxfS3RfMTM1dGR4aTlhQllTMUZxV0lBWWlBUUxRR3NTbXc?oc=5",
+      "medio": "EL INFORMADOR - Santa Marta, Colombia",
+      "fecha": "2026-12-01T05:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "FEDEGÁN pide al Gobierno rendir cuentas sobre sus políticas agropecuarias",
+      "resumen": "El presidente de la Junta Directiva de la Federación Colombiana de Ganaderos (FEDEGÁN), Antonio Mauricio Moreno Roa, hizo un llamado al Gobierno Nacional para que responda por los resultados de sus ...",
+      "link": "https://caracol.com.co/2026/12/01/fedegan-pide-al-gobierno-rendir-cuentas-sobre-sus-politicas-agropecuarias/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-01T01:04:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.oD5o2AYQ5QB2ahk-jHFZbA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Nuevos ajustes para el gordo, con el foco puesto en las lluvias y en las medidas de FOICA",
@@ -63,6 +303,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Agro colombiano tendrá Laboratorio de Innovación Rural en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm9xcENHTjdWOE9sRkM2aGF2ZU80YVFnWnJDRGtnV2haV0pLeDRGdEZIOTlwWnctSzNuSndrMldMMUR2WDZETzNjOFFRV0p4TEJVNmVoUTFpQlh6RkdDWjdxWWU5cERlcVFCdGo0STFNZlhrUk1KSWxZVFZHZDJfMU96aFY5NjJzNFZkYlRXMG1RNmF4anh6Mmc2aXVIQ21GSmZKc3Fwdw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-11-30T22:29:03.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "The Economist advierte de bajos precios de la carne de cerdo por sobreoferta del mercado",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM292S1ViWHRBaVV6OVJxVnB5Y3hCSHBUUmZzaGM2TV9mU0hwMnJBTXQzMkRHZEhfMk1NTkhmbElJTFNmOW1qMzJrVGpUejFsSWZ3NlA2VTdsNktPd1NGTm9kOGw4NExnMkp4dVNTTVhHRXlnRklnZzlyWGJzbHczOGVsUlRZdmhxSDVRZnljVmJKWFM3bmhPU0ozc1FWVTUxSy05VXZ0U2JKYURPY0VYYVNqRTM0emJCeldzM0dONnVMbV90RjhIQjB6aW5Yd9IBzgFBVV95cUxOM292S1ViWHRBaVV6OVJxVnB5Y3hCSHBUUmZzaGM2TV9mU0hwMnJBTXQzMkRHZEhfMk1NTkhmbElJTFNmOW1qMzJrVGpUejFsSWZ3NlA2VTdsNktPd1NGTm9kOGw4NExnMkp4dVNTTVhHRXlnRklnZzlyWGJzbHczOGVsUlRZdmhxSDVRZnljVmJKWFM3bmhPU0ozc1FWVTUxSy05VXZ0U2JKYURPY0VYYVNqRTM0emJCeldzM0dONnVMbV90RjhIQjB6aW5Ydw?oc=5",
@@ -79,7 +329,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-30T21:46:10.000Z",
       "imagen": "",
-      "tema": "Ganadería",
+      "tema": "Vacunación",
       "sinFoto": true
     },
     {
@@ -90,6 +340,16 @@
       "fecha": "2026-11-30T21:00:25.000Z",
       "imagen": "",
       "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "UCundinamarca: “Sello Ambiental Colombiano” por trabajo sobre ganadería sostenible",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWRKNmNBNFh3MFdwU01zT2R3Yk1Ralk0ZkdhUnpjTkJjbnQtR0dUM29GRHdzak91MGs2N29kV0IyVUtSalhmOGE2SmRiMlhWeHFWSVYyZFBSQjBkRnctMDlvc2JBVEJHN1k1WmhnQi1WRkdVVG1kWF9FWW8xMkwzTGZxNXZxblYwN09QTmxXaWZocXRoc2hmV2pwMlJlMUdpcERiUW5VUzdoSjVZWVZpcw?oc=5",
+      "medio": "Noticias Día a Día",
+      "fecha": "2026-11-30T20:38:32.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
       "sinFoto": true
     },
     {
@@ -149,8 +409,7 @@
       "medio": "El Progreso de Lugo",
       "fecha": "2026-11-30T17:43:58.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Acuerdo entre Altafe Agropecuaria y Fazenda Mutum lleva genética de Alinia Mutum a ganadería regional",
@@ -159,8 +418,7 @@
       "medio": "Infobae",
       "fecha": "2026-11-30T17:38:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El valor del despiece de vaca de desecho del USDA sube a 289,25 dólares el 30 de noviembre de 2026",
@@ -189,8 +447,7 @@
       "medio": "Periódico Zócalo",
       "fecha": "2026-11-30T16:23:13.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Sello Ambiental Colombiano: lo que gana el productor ganadero",
@@ -199,8 +456,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-30T15:54:12.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Nogales reabre frontera para exportación de ganado a EU, tras un año de restricción sanitaria",
@@ -209,8 +465,7 @@
       "medio": "Debate",
       "fecha": "2026-11-30T15:52:28.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Reabre Nogales exportación de ganado; pequeños productores podrían recibir hasta 20% más",
@@ -219,8 +474,7 @@
       "medio": "Primera Plana Digital",
       "fecha": "2026-11-30T15:49:01.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos del Cesar marcan distancia de Lafaurie por cita con Iván Cepeda en Valledupar y respaldan a De La Espriella",
@@ -238,8 +492,7 @@
       "medio": "Ganaderia.com",
       "fecha": "2026-11-30T14:33:46.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Pronóstico del clima para el 30 de noviembre al 4 de diciembre: Ideam detalla lluvias y zonas secas en Colombia",
@@ -261,14 +514,22 @@
       "sinFoto": true
     },
     {
+      "titulo": "Junta Directiva de Fedegán analiza relevo en la presidencia con Ricardo Gutiérrez Gutiérrez en el radar",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWDNOYTgzcGxEMERSZGRlMnAxNm9vRVl6Tzl4T0Y5NHEzOFRlb09FdHFsZGJUb1dReDRoRFc2cUxTOVNLZjRDUkhKalFCdU5CeTYtRDl2ajJPOWdzQ1dXRTJrNnlFLXdaTVpWbkoxVVZJLXNFRUZoQTFxWU9lbXBiUHMyUmczdXFyY1c2eFVCY19IQkY2OTJ5Q1dHZFZQaC1uemhlMFd5b0ktYUUwQVlyU3FvLVVxUTZURzN5cGxFdUp1ZFROTXc5bXQ4ZXhFZGZFdmIwREZSSHoyRVNFY3N3?oc=5",
+      "medio": "El Meridiano",
+      "fecha": "2026-11-30T14:09:15.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Conozca las nuevas herramientas digitales de Fedegán",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdEtMX0IyangtRlZzd2JWcGw3RnJ1a2xPb0RHbGg4M2NlSk43UnFoaTk2OTJuaFpRdDEzNVZ6cHJPZlZLWWxoYTNwTFlpRFJ2dGZWZDNncWQtaW5haVRtcmU1a0ZfUlJuejhMVjVsMlFqcVJFUDVSMC1EWmE1c1d0Szc0d2xvakxRMExwaEl6aW9wQzRFcDNPcjRR?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-11-30T13:53:06.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "La frontera ganadera de Nogales reabre y se proyecta exportar 100 mil reses a Estados Unidos",
@@ -277,8 +538,7 @@
       "medio": "El Congresista",
       "fecha": "2026-11-30T13:52:28.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Respuestas del gremio a MinAgricultura: “Fedegán no es autoridad sanitaria”",
@@ -314,7 +574,7 @@
       "medio": "AgroLatam",
       "fecha": "2026-11-30T13:32:34.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Leche"
     },
     {
       "titulo": "Hito de ganadería en Colombia: nacerá la primera hija de Alinia Mutum, la vaca Gyr Lechero más premiada del mundo",
@@ -337,10 +597,10 @@
     {
       "titulo": "En noviembre llovió menos de lo normal, justo antes de la fase más intensa de El Niño: Ideam",
       "resumen": "En regiones como el Caribe, la Orinoquía y Cundinamarca, las lluvias de noviembre estuvieron entre un 80 % y un 100 % por debajo de lo normal, justo cuando arranca la temporada seca de diciembre.",
-      "link": "https://www.msn.com/es-co/el-tiempo/meteorolog%C3%ADa/en-noviembre-llovi%C3%B3-menos-de-lo-normal-justo-antes-de-la-fase-m%C3%A1s-intensa-de-el-ni%C3%B1o-ideam/ar-AA2iyYXn",
+      "link": "https://www.msn.com/es-co/noticias/ciencia/en-noviembre-llovi%C3%B3-menos-de-lo-normal-justo-antes-de-la-fase-m%C3%A1s-intensa-de-el-ni%C3%B1o-ideam/ar-AA2iyYXn",
       "medio": "El Espectador on MSN",
       "fecha": "2026-11-30T13:08:37.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.9oSdQG7xbVX4gnEaE7LKLA&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.6GfMh4hHFFctKIeSYceGBA&pid=News",
       "tema": "Clima"
     },
     {
@@ -503,8 +763,7 @@
       "medio": "LaVibrante.Com",
       "fecha": "2026-11-29T15:06:18.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "De la Espriella anuncia que prescindirá de Lafaurie tras foto con Cepeda",
@@ -541,8 +800,7 @@
       "medio": "La Nación.com.co",
       "fecha": "2026-11-29T05:30:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Ciencia agropecuaria: el conocimiento que aún no llega a los ganaderos",
@@ -551,8 +809,16 @@
       "medio": "HSB Noticias",
       "fecha": "2026-11-29T02:21:12.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "“Al país lo fracturaron. Empezó con Santos, se radicalizó con Petro. Paremos eso.”: le dice José Félix Lafaurie, presidente de Fedegán, a Abelardo De la Espriella",
+      "resumen": "Entrevista con José Félix Lafaurie, presidente de Fedegán: su pelea con el ministro de Agricultura, su relación con Iván Cepeda y con el presidente De la Espriella y la polarización en Colombia.",
+      "link": "https://cambiocolombia.com/poder/articulo/2026/11/entrevista-jose-felix-pelea-lafaurie-abelardo-ministro-agricultura-cepeda",
+      "medio": "Cambio Colombia",
+      "fecha": "2026-11-29T00:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.j8EQ0ljGr2mTyNqqRAqmow&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Subasta de Lake Cumberland Livestock: menos entradas y ganado de engorde estable - Noticias y Estadísticas",
@@ -579,276 +845,6 @@
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV3Y1aHdGUTF6MlhycTlaZktsQXY0OHVMa0FGQWNmejE1Z3YyZUpEeWZZTFRGQ3UzWjMzZGp2VGZxX2NVR096YkpIYWdyMS11RFBrMFlMSHJ1ZUlWNEg0VmhGZUVMclVTMjJwV2Q2QlhSSUhBdXVJZFYtd0xQZDdLcndJMjBHQlI5OVRhVkZNUkxCVE9tM1Nqc3ZfMng4LUJIWEZNcUlDcy0xLU5jV2liczBEQ0xqUEl4UzV5R21odURKTzZicUowRnVsbVlLRU0xWkxpTVhHTmgzdk1UQnlwOERBZkZ4ZUR6bzNN?oc=5",
       "medio": "Agencia de Periodismo Investigativo",
       "fecha": "2026-11-28T20:28:33.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "José Félix Lafaurie analiza relación con Iván Cepeda y previene violencia en Colombia",
-      "resumen": "José Félix Lafaurie advierte sobre la polarización política en Colombia y sugiere diálogo para evitar repetir episodios de violencia del pasado.",
-      "link": "https://uruguayaldia.com.uy/jose-felix-lafaurie-analiza-relacion-con-ivan-cepeda-y-previene-violencia-en-colombia/",
-      "medio": "uruguayaldia.com.uy",
-      "fecha": "2026-11-28T20:05:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Jar12AmQ8j4B6cvndFRZjQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "South Branch Valley Livestock Exchange: informe final de la subasta del 28 de noviembre",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlpRWEY3LTlQUElTSW56dlNCWnBJdXZEM1JQaXRNZk1xSGtJYjdENllwM0ZzbmdhSG5IVmJ6anBvSENTNDd0SHBsRl9FalpiU084TFg3Q0haczFiZi0xaXh4MzQwa2RMMWhULU45bWdIZnh4bGtlMV96QlM5SzJEOHFWMnpTQkxnNkNiTFBnMk9NQ0RxMXBRVXcxU183Rklzdjk4?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-11-28T19:20:46.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganaderos pierden ingresos pese a la recuperación del dólar",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmtNejJjQ3ZhRDc2SnNvbEdMR2JTRVUxM0NZUFFXRUFVeXpZME1IN0w0VDVPRlpSa3gwWWlZSVpqX1M3Q3ZDN0ZIb0JhQkpHUFlIU2QwWnlkUElOUE9lbGxPWjYwUUFzXzlOeXE4a2xzYm5oNHlXbGU2aTNfWDlmZ3UzVjdNSGthcVowendtemhPckZYSVlxZ9IBngFBVV95cUxQX2ZLMGtRTlhwZGdUWHVCYUJXWWVMaTdwU2NxaUFuN052Vl8wTFRlODU1X05SOU5ELWUzWWs0Nl9sbm5ycU9fRmFsN05va0lyTXo3NXJ4cmNZbVlVdmZySmNRMHZJNS0yR2RMYlNCYnBEZWU2QXpkQWpLczhzZ01BNW1EbWs5WFZLT3M2VHVsWFc2VE5uZGd0NWlOTmtkdw?oc=5",
-      "medio": "El Nacional - El diario de los lectores influyentes",
-      "fecha": "2026-11-28T18:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Pasto y Cumbal serán epicentro de la innovación y la ciencia ganadera",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1pFakdhMDBqMzhBS3YxMEs5RjVBNjNrSEtaWWhWaHc4WEd5YnNZbFEzUHJCa2lOZmRVX1RTNWFXV25xc2dFUmMyMlppZmtILUpxc0NUSE14X3Myc0xuaWZRQVFQV3EwODZ1QkVqcjExaHRkZU11RDN4cUF1dEh2U191TjAxWUcyeFE5VzFDWi1DVXNhOE1ibW1vYzF2eTBUX0lMWDlwZTE?oc=5",
-      "medio": "diariodelsur.com.co",
-      "fecha": "2026-11-28T17:29:49.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "La imagen que fracturó la relación entre Fedegán y el Gobierno colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc25fd1dtWUlXZl92eDRQME9wZ3VacmFXZHVoSUFFTGhEanBQTU1BVUhpLUJfendiTkhFQ3haNk1jZWpDci1GYlc2VDQ1a2RDZHRQQ21MZEN0NjVYZ1hmUUJEaVZRMll1VDRDUzFlVUFCdnJBc2Q3VGtXM2w3YzI4SDZ5Vi15OEs2YzFJaXRjeU1nOUQ2N291SmhSVWhsd3NKbU9pZmcxQWZ5SWpxVGVGSg?oc=5",
-      "medio": "Diario Versión Final",
-      "fecha": "2026-11-28T15:37:19.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Colombia apuesta por una revolución en el campo: la ganadería regenerativa busca transformar el sector bovino nacional",
-      "resumen": "Imagen Minagricultura Colombia busca dar un giro a su modelo ganadero con la expansión de prácticas regenerativas que prometen mejorar la productividad, | Noticias del MERCOSUR: política, economía y a ...",
-      "link": "https://prensamercosur.org/2026/11/28/colombia-apuesta-por-una-revolucion-en-el-campo-la-ganaderia-regenerativa-busca-transformar-el-sector-bovino-nacional/",
-      "medio": "prensamercosur",
-      "fecha": "2026-11-28T14:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.UdXpXykiyHTPnu554-yDlA&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán defiende la invitación a Cepeda en Valledupar, mientras el delegado del Cesar se aparta de la polémica",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRDJnT1RBUUp2TTlhNWhVVl82a3RzUXA2OUlEVDJ1X0ZuNWszM0ExRjRvWU5mcC1JVW5LdE1DRXNscGpDcVJCN3BsYlRxUlU5Ry1sUjdnVDlOckJKZHV1ak9HNVFoYVdwaFFZVjE2ZE1aZWhxSmxv?oc=5",
-      "medio": "Radio Guatapurí",
-      "fecha": "2026-11-28T13:34:33.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Tecnología en la ganadería: innovación que transforma el cam",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcXFqYkpnWVJFYU12TFhlZ09iRHczRkQ4SU5VU2gxMzlxRHZGQk5qNjZNT1NKZ204QnZSVFhaR0x0RlZBNkwxZ2RSSDBhb1FhRTZYN0FjQUs1WmROMnpPZVViMHdSc2hremRYeEMxS1JuUmxoVGROZ3lkbGpZc0c1RHRIbjJNb3ZBVFhxZ0ZSMFlkcVlBdzFrdFhBeW1iQQ?oc=5",
-      "medio": "Diario del Sur",
-      "fecha": "2026-11-28T13:20:24.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Gobierno de De la Espriella rompe con Fedegán y asume control directo de la política ganadera",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWE0ta1RGTHZORXNnT2JBcjZQQmlKel9YZ2JwR0psTG9rR3NSeTQtbjlMd0pBeWVFUVV0NFRwRlgxdkpuRjc3U2F3SlJfYWhtYTJzUUxUcF9VVFNFUXA5VnVpam91VWt5eWJnVm9CLVhISUFLV3Q2T0FtUGFjeS0xNkJGOGN4YWJ2c3ZzRVdlV3hMbGFrVkw2NjNmTjdMbGJUczlEMUNsbDVkUFhIUVVHZWgtUXgwd25aNDVacw?oc=5",
-      "medio": "Enfoque Digital TV",
-      "fecha": "2026-11-28T12:33:21.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Fedegán responde al presidente De La Espriella tras sus críticas a Lafaurie por Cepeda",
-      "resumen": "El gremio explicó por qué el senador estuvo en su congreso de Valledupar y le hizo una propuesta al Gobierno para el diálogo con los productores.",
-      "link": "https://canal1.com.co/noticias/fedegan-responde-al-presidente-de-la-espriella-tras-sus-criticas-a-lafaurie-por-cepeda/",
-      "medio": "Canal 1",
-      "fecha": "2026-11-28T09:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qXah2jLWdR4hobjjV8JxVw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "De la Espriella multiplica los frentes de su cruzada contra los gremios",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTVhTUGZxc1lEdVpFMWtDRVJxaEZBYS03cDN6RVpaZjI0VXd2eHB4eXBvQUJrLXQzRFp1T0FrWlp4WEtKMHdYRnJZcER6a0NLdkU5b3hBeUswT2Q2OHYwWDZFU1dyZ0lySGVWX3U4M2tySVBQMVFDUzRmWWFsdjkyY0NjNlRZTWRwTjFYRzZhMndmd3VZYWlDOVFmLVdQOUcxTXE5Vm5rOWdjWk8xNFhrdi01YW9JZEkxMF96RGhGSjTSAdQBQVVfeXFMT0ZOR3JVSXRPZXNaVFhkUGxRWU5kVHdQbFdINWROQmpfZXN0anZnMmEzc2xGRFBZWlFDUEZTbWhNc3BVNGpXT0Q0cC1tS2V1aTJRbDlDb2steVZtR2VwSlVLcHdOVkc0Vk00NTBZUVBoOHBVT05vRmE1ejl4Y2NQNkxNb19wVTdOeXJSWWE5c05tTFBiUUJialhRVUZscjRtWjNMSkNxaEh6cC00X0NmSnR5LS1DZi1vZ3BKT0NBRnBtbXNrTjFwQURNeHlGSmczQ0s1b1Y?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-11-28T09:30:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ideam prevé lluvias fuertes en varias regiones de Colombia durante el fin de semana: estas son las zonas con mayor riesgo",
-      "resumen": "El frente estacionario que se mantiene en cercanías de San Andrés y Providencia no generaría precipitaciones significativas en el territorio nacional.",
-      "link": "https://www.msn.com/es-co/noticias/otras/ideam-prev%C3%A9-lluvias-fuertes-en-varias-regiones-de-colombia-durante-el-fin-de-semana-estas-son-las-zonas-con-mayor-riesgo/ar-AA2iqaZx",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-11-28T07:55:29.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.aejevxiwVX_lYTA4BxzSCA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "José Félix Lafaurie volvió a pronunciarse y explicó la presencia de Iván Cepeda en medio del Congreso Nacional de Ganaderos",
-      "resumen": "Según el dirigente gremial, era su deber recibirlo como a cualquier otro invitado. El presidente rompió relaciones.",
-      "link": "https://www.msn.com/es-co/noticias/otras/jos%C3%A9-f%C3%A9lix-lafaurie-volvi%C3%B3-a-pronunciarse-y-explic%C3%B3-la-presencia-de-iv%C3%A1n-cepeda-en-medio-del-congreso-nacional-de-ganaderos/ar-AA2ioD5M",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-11-28T06:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.eH9hOWSEVFFB-ax-lbmFOA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegan administra más de $165.000 millones del Fondo Nacional del Ganado",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWmEzeEl4aDROMllTRW1nSDU1bFBvNFk5eFVHWkNVN19wYzlEVHY3WTgzV2VkQUFhelF6RVQyaGNGR21odVdZQ1hCTW5WTnA1TTcyOXRXM0txVjc1ZEU5VEo2dERmaE1OYXg4Z3lJTEMzSkVtRlBaSC1JczhjUkc2RHU2Tl9icGtvamJKRWJ5UDJaWHVTQmJOMS1mWll0bmVsRmw1MnFWc3BocnpjRmo4ZktiTzJyalXSAbcBQVVfeXFMUHFoV2JsMDgxWnJld2YtUlZ6Sl8zclprMGNZMUZ6LXJPVGVSSTFfaEFrdDcwQUY2OGttUE9uX0Y5em14d1Ewc09Gc0l5R0otSnJ3dl9EUGlDRmQwek1rQXJSN2duMDBad2ZtcGFEa3VxWVJQNjdLNkJkMV9aUDIxblVpQXNMUE9lNTRPNkx2dFU5WUd2a09PSnMyNnFJOTFHcXh3QTFvV1dxRFdaNGxUZWxqbTRiM09n?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-11-28T05:01:52.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Lafaurie rechaza que invitación a Iván Cepeda implique alianza política con Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXpaV0hvRTdDMjJYX2JuQ19xQWxrdm9hMk9DajM4VHhwdjRYSmRKY0lHQXZSMk93YWRPU1dXSjk2RzhIdWdBUlJ3cWdCS2NPSDlxTUx3eXlGU0NzT0duOXNHX3NYanZYMkh1MU9pUnpNOHVOUU5GcVBfN3FtZmRpWjViTjY3bzZWVnZDZnV0SmxKN1lqQnlGWDBlWVJxbEJuX2V1MHRtSktWQ0UyMW53REdHSWhYWExqUDdjQ21TSC04SG9pM2VF0gHiAUFVX3lxTE5NTjR1TGN5Yl9VVTBWZTBrZnFPcFVwQ0VkcjRNTHpmM2RwNkdHQTdKU2psRWt0T3JFXy14SU5uT0dUYjI4Y1hVRG5wOGdxbkY5Q2RXZW1XTnlBNHZDSm5jRnZQU1BCbDlVSjZmSk1TNl94LWtlcXlqeTEzUjVTMDNWSTNJMXVCTVVFcEtESzM0Zy1uTVZWSHBGdHR6Wk5oMWJwckdxMVRxdHVYR3Rmd0xxcGNkd0V2TVgyalJ4clNiZjlndFFEU1BZVjFXVUdKc1Q5blpWNjA5SFVEbG9fM044aUE?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-11-28T04:59:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganadería: satélites, genética forrajera y drones, herramientas del INTA para producir más en Entre Ríos",
-      "resumen": "Investigadores del INTA presentaron tecnologías y avances en manejo forrajero, mejoramiento genético y aplicaciones agrícolas durante una jornada a campo ...",
-      "link": "https://aireagro.com.ar/ganaderia/ganaderia-satelites-genetica-forrajera-y-drones-herramientas-del-inta-para-producir-mas-en-entre-rios/",
-      "medio": "aireagro.com.ar",
-      "fecha": "2026-11-28T02:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cg_cMjCGGhwP81WO0og2hQ&pid=News",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Surgen primeras voces disidentes en Fedegán tras encuentro de Lafaurie con Iván Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWpfbHI5aFc5R01HYUdmcWFiTEhUUF9WaGdfc28zYy16TTRheFZBZU5GUHc0dGMzRl9YRjRtcDhTVEw5eXg1UnR2cnEyZks5UE9oSDBLN2d3R3YySGhGZnB6ekdNSzRQRjYwb0pxd3Mwbk1UU2hGbjhKdi04VmFvSDZBMVRCZC0wNHRYV29ZNnhLRzcyUExab2UyMnYtSlhoYWVGU3VHazNRUHJZTGRaX0t3b2xmdVRuWEVhY2loV19zVlRrbjdR?oc=5",
-      "medio": "Agencia de Periodismo Investigativo",
-      "fecha": "2026-11-28T01:52:29.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "La Junta Directiva de la Federación Colombiana de Ganaderos (Fedegán) se refirió a la presencia del senador Iván Cepeda Castro, excandidato presidencial del Pacto Histórico, al 41° Congreso Nacional de Ganaderos, realizado en Valledupar, la cual gene",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT09YaV9jQjZQSzg2a0QwY0sySlZjUFB5QUVpdzVMWmtsT0hyUmk3aGUtempoWnRMY0F6T3p6N0tNa01IT28tZGJ4MzhwQm45TW5jamN6WUVhU1ZWeEVTOG94ZnNuM1haSy15TnRpZ3hyMmRrbjdoTFZPMkkyN18wcDZtU2cxX01VUlNBZ3VfVThLd09YRWFxaXVPUHY0MEZ3cUtmRHdTSjgwRDAzMEVFNDVqNldPT3lsSDVJWlFZNkR4Y0tQNTVTbGUyUjBXTGxuY2FjQ0N6dVZreVBrcUY4Sl9lUUZLQ1E5bV96eFBnVHdudw?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-11-28T01:27:21.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán defiende diálogo con el Gobierno tras polémica por fotografía de Lafaurie e Iván Cepeda - Emisora",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGJuZFNCdlFlMlpqalNEZXdnajM0cVY0WVViMlVMYmxrWjdIdElNV1p0dUlLNk1NRUF3ZHlnVEZoR3Y1VkVDdUdJSENUcXNfd0g1RXZnQ3c1d0FnOHVacXRVTTVUcWk2RkpkTmhPVjk4cEJ6UnpOUDEtZVJsa3AtODV5NG40V3M3YVRhNXdiQV9ZY3NYMGdCU0VtUDFmdWFrZ0dnNnhyRHBjMVdxNjdiRkxzMG41elRqa19tQTRjbV9XeW12b2JRVFo0cUl2TmltSUY0WkZrbjdqME3SAeMBQVVfeXFMT3lQTGppUWNuQjZRN0MyOHhGbTlCYUFDM1F1emFjaER1UzlnYUF2MndMS3FRSHl1OHY2UnBST0gtVk5JVGxtNDJucXVWajlTNFA5R3FYWEhGSkF2TlRBWGdxOUZzajNtVTJ3dlBINkc4UDhjNHZQZFZQc1VqNUpJR0hUdWtIQUF3Nk9LSjJsRjRSMTcxQl9HSlBvMWVLbjc1YldSd0F2djJreXNMMlJFM1NRLW5FVFhnYVpiWHNnd0FMTzJrTVRYQ0V4M3JhXzQtOTl6RGszM1ZObVprZXVGVzA3Wkk?oc=5",
-      "medio": "Emisora Atlántico 1070 AM",
-      "fecha": "2026-11-28T01:25:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
-      "titulo": "🐄 Restricciones a exportaciones ganaderas a EU costarán mil mdd a México: CNA https://mile.io/4jduImR",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQmZFMzQ3UnkxMVZ1R0R4Mjlsa3BvWFFTWjN3aDRqcENKdXE3WDJLalg0dENOQmVXbWMxWWxJeFVLSXNsTEM2czZLd000OTBlYWlwZnRIVVNxZ3hCa0FxQnhTRWRlcmxfbzUzaTMwX3BsSEc1ZXlvREFhWWJBX2ZGZDJQWDMzV0xBcERjZ0xIQ3VaVndwaXgxOWF0U0dlbWctR0dnUW1RWXZ0NmRmWHpuMElCMi1KRU9SeE9IdjRRX1kyZ0pSd3QwYlRqNk9KbXlHUXNsdTdoRndvaXJ2RFBwRk5n?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-11-28T01:23:01.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Fedegán pide al Gobierno no excluir a gremios en diálogos con productores tras polémica por Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYjhuZENyNkJDSURvOWUxU3kyQ0lpMkxhUnVPTmc1NTVpRFd6aDRqSTdWOHRicDNzYWFoVHl2M3Q1bU0yRkRlV3hycC01R19JeDRscTlvQnZCNTdtb0RxVkhSdjg1OGlRU0JjOHU4QVhwUG1uTGF4WmJLeUk5Xy0yQ3JpbkJocjJMdGRReHF2RzdSaFIyMk9fLTBTczdmOGtjTDFsbThkVEUwb0RSbUN6TnpYQU8yZzJGemszTnlxUVNZX01Ud2RhMUxIUzlBQdIB4gFBVV95cUxNTEF1aDNsVEstMF9JcmE1TElzcHdFVkVWNnJ4dG9JdTlkNmNpdjVENDB5ZGtISEdKMG8zaUtzM3A3UU9uNGhpNUFKcVB2ZF9JUlRCdHVfRGZLRkZPRjk1ek1ubHotaWstUFJlTGxfc2JPR2U1d3Y5MTFsZjFSVnlrcWtBVVlVWndGRnZVZ2tZVTR2VWcyQW1uTXpIR000alJhUGVEd1hSanNjUzFLc0lKRXFzeE9WTHlHOC0xell5bV9YYXNrUFNrd2xNMGJnQms5ZXZNZE5GWHF6bDRiOXUxTGRB?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-28T01:05:11.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "La unidad ganadera: una bandera que no se negocia: el mensaje de Lafuarie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEMzc0FoYi1ONjAzYUdYamFKX08xd2NHV0ZFMU1ZMGJCaVpxdFlwWVc1eC1kUUNTaUM3bU1lZ3NoUmxfTkZUNkZScFNjWWItS1pMaGF6TFNiaHR4eGJMWWNwcjZQUVBrTE5OWkdBUWd6blpIRDI3UlJwQWJjM3FKNmNGREcxZ3BHQ3dzNnpqNHJjUEM4VXkwSWwycERZV19TQ0NyWmVNZEprZUdZSERLMXQ4aw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-11-28T01:00:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ganadería 5.0: conectividad y uso de datos, más retos en el campo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3lyVUZ0N3ktU1FiUi1qcXFuYzgtb0gxZk1YU3RtSWN5dVV1ZERBVUZTdUwyUGxiSmRScDRHX1FTd182cXZEdHVCMFdCaWJUb1FPX29OTTMtNXk2TDRyWGIyMVVBX0hpUHhGcnBEZDFsMkR1NmlMdnFXaTBHMGRkZnltYnR1aEFpblZXOWdpbldnYlVCQUlja1NDWU5qWmctTTh1WmZBQVA?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-11-28T00:55:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "No es complicidad, es protocolo: Fedegán defiende encuentro entre Lafaurie e Iván Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjZwNF91TFQwejFkdVExMDEwa3JyRzViZTFiMGtvc3ozVjF2eDc4MXhTWlN0bWpTak9xMnNtMkVrTG5yTkNtSFRSQ3pKWGdpTkM1aFpzeEN2MEM1SGpxdU9hNjM3SGlpMm5pSVpPREplTGZFTlJEZWtMblVKcU5iRWNpTy1yZXRFZk02MXdjakFCeVRmV0duZjFHS191Vzcwbm9WSVE1c3ZldmlQSXdTbkx2NUpUcEk?oc=5",
-      "medio": "La Opinión Cúcuta",
-      "fecha": "2026-11-28T00:53:42.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "En medio del escándalo por fotografía de Lafaurie y Cepeda, Fedegan reitera disposición de trabajar con el Gobierno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOG5lZHQ3T1ZjZDZKSGNScTlxT3lQbmkxeGdZb00wcGJJQnpCX3AzTW9FTkJtZ0s0Qmg2SXYycjA0TE9EU01SOTV1NkQzSVFkWVJTTXlJdTNOcC1FTkdFaEJQaW1Vd29KWjVTaFJHcWwzU1JiWUFfUjUycmpwR1hKZTZRZkdVMHVlM0lINjMwQU80dnFOTy14Q0JHRkRQWm55ZGNMYXFQTGVWa2NVaWJYT0FURDE5NUFVODVHWQ?oc=5",
-      "medio": "Zona Cero",
-      "fecha": "2026-11-28T00:41:43.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganadería 5.0: pasar de finqueros a empresarios ganaderos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGU1NGtpUjFUd2p6bEs4b1dSMzZ3NE1DSjFKa2R1RndjQmxnOE0ycUJWb1lXTmRZSTBRTngxcTY1X2dycmZtbS1XR0dpeUZWTjBBWDN4RUtITHRPQ293THVweU5NN01pcU5NQUtRRFNLUUlkaHl6U0V0a2hTNHRaamZZaHdhZXkxX1c5cElLRDNHWjhmQXJieE90SHM2dFE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-11-28T00:40:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Qué puede pasar con los precios de la carne a fin de año?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODhmZ3R5VEFrTm5zVTJHWklva1BKSWs0UjRNTDlZVTc1Q3ZpM3NTMkNHdC0xYnNVeWYxN3N3aFo4XzVxcXZZZXk5YnZvWmZRUTVWbmw5WEdmQWlOLS1rSHh1RXJlb1BjdWZubkYzcmlERExqSHJUcXJOVFl5ZkpYNXJOTXlGbW1WMUppR3hn?oc=5",
-      "medio": "Campo Directo",
-      "fecha": "2026-11-28T00:39:25.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Sin armas y con resultados: la apuesta de seguridad de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeEdaZWt1QXdPRDJfQnNhUV80SG9TN1JOQlBST0hVVWZPc29XSjJ6cUxES0FvV2NhcGpVV1dSaUNfQUk0aWFuQmVWaFd0c3ROX0RmMVQ0cjBsWW1NX0VFMEJ1anUtNl9XemhYZ09mc1h1SWxldTBQZm9naGJJV1RvT2JPWFlWSVRDYTV1XzNqempmQmtqRWhfVjl2RGp1ejk4SDZxMmln?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-11-28T00:35:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán defendió invitación a Iván Cepeda a su Congreso como parte del diálogo con varios sectores",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWRHdm5Eam5zMFNRbUxZMlFfMFRDQ1RZVGZRSU4yODlwN093ckF0Z3Q4WWc5OFI3OW5fcHZKbGlLdzhTd1VoNUlqblhzZjBSV3JuM2Q1SmsxYlRjUnYyM2VmZWNKVlN0cjBXWnB5UDRvc202ZnlneWtiRWozSjBBeVNWYTJmWUY1bHZPQ3BEZkNOX21xNDZqNGJSV3RFSjhKVlRZZDJ1UWlkaExVNGs2UmtNTDhwQ2ZySjJjT3RRSzBXakFBNGw1R0VrRnpBQXVR0gHeAUFVX3lxTFBZeDhVZWR4TWpNbnI4YUt0TnVyZTFPRlNrVHB1V1o5Y2NEQXFGVFdxd2VTN3ViM3VUUEJHcnR3OTVNTFhubkx6ci1ubXlnNVhucy11c2JYWFN5VFJBdXBFQ0w2aE54YjdKN2FLZkNhZWN0NlR1MURMekw3aXA0N01tSXhhaDhqWElNSGU0ckFuaUhlZHhQZHVFUkNqMHBtQjBvQXlycVV5SlozX1FkY3hJWXlnUEo4dGwxNXR3UGxQRG53YlBuWDBTVkZhU05zZ0V2dUREMUVaeVRGdy1TUQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-11-28T00:34:12.000Z",
       "imagen": "",
       "tema": "Fedegán"
     }
