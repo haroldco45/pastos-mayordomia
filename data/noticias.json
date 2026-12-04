@@ -1,7 +1,86 @@
 {
-  "actualizado": "2026-12-04T16:18:30.924Z",
+  "actualizado": "2026-12-04T23:25:06.122Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Colombia entra en modo de ahorro de energía eléctrica",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcV9vNjgyWTdTa3J5c3lzRzhLcEJlV0xuRXhOZU9kU1dwY0ZaVkE3U0dWZUItclNJby1SbUVPT1FvX1VvRllxWU9IMm14dmVsMmhmZmNQVmVjSkphdWtGZXdfcU5xMi1XUFhOSUhNZk9VanpqZ3RrT0YtZHBhRVJmZ1F1MW53N1puRzUxOTQ5dHdJUkVXUjY0RXl2OA?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T22:10:27.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Podría Colombia quedarse sin producción de bioetanol?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTBuRkpUQTBiMkNOQlhOTzJpM2IwcTFkTjVCYlVrdzU3N3pPd2d0V1dhMEkzSnhyNlo5N2M2aU55NDYzOHlGNmJjNDhfY2tYNVlYWXpfREZKVk54bG9sVDA3WHNwcWltaGg2c25JZDctMHh2LTlvNkZMakNhQ0pIeXBTb3VyOWdraGVMNlJDa2s2MmZUaFFaMVNn?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T22:06:07.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Qué es ser madrina ganadera? El caso de Catalina Sánchez",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGNNQUE4MWJLbVg2WjBTWHFucWt6aUVYZkU1T0VIMUxQZC1MNkZsOTNDQ2FESExWTm9keW5uNGFGZTI4QWp3UThyRVRYSW4tRlZVY2JRbjdEMmNVaW82YUJLb1RkaFpLX2gzUC1OM3NHYlFiWVVibVpFaXAwTzBZQTRnTmJYZTROSTNGWFVTV3RyTU5mYWNkeTlFSi13WGpHWE5V?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T22:03:12.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "EPM y estabilidad energética: pérdidas de Afinia y riesgo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzBPYmNWWmQzQ3dxVXFCdVk5TmhCZWFkMUl6MVRhTGZCTDh1ZUZyTzE1V2xoY2ppWTRsZ3JLRkJHcTM5WTRxR3RDMEM5TC15RXM5WC1ES0k0dU9WdFVVSWZjVkM2MF9NVmZVeXgwS3M3UlhRODNBcEFDRVMxYnNqTkZUZHZaZGROTkZnUWdmZ0J6cjU3dWo4dmR6dw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T21:55:27.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Informe del USDA: comercio mixto en efectivo y promedios en canal firmes - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVBXM3VIbER5T1FReHdVT3FyUTlGVDN3YlRZVEV0bFBGd3FET1E1WmZMWkM3eEhFQ3NIMi11TkdGNWhEYlRQQ3YyUHdZV0stSE1sOWphc1FTMWhDQWsyLVlKNkdTQW9mdV9fWU9VeEthTE0yczZpN3owN1VpT0ZUQ3JvQi1BQlBubkVONU1CUWFYdHJBWUl6UDBVdXhBTHdJU3c?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-04T19:50:50.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Precios mixtos en la carne de vacuno importada mientras el comercio se ralentiza",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PbjRTNmJuQzFzZ3E1MEtsNjFWb1dpQlJwUmxkaTRzbmNVN2Q2dmRjTk83a0JKUmQ3ZjBqeVBmZnRsOWVZRHlFUEdDZUE4SndUZHV2RFpkZ0hkdjhVUm1ZYm0ta3htQXNzTTFMZ1BHYnNvZGhxNnJ1Z29IQ0Y2dUE?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-04T19:50:25.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ni la Policía ni la energía escapan a la violencia en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONHRRcFB2ak5XQ1lPam5OWTNlelpKakNtdFhIYk5tS3ZkU2lMQnhYajZnYThSUFJ5eFc2aFJ5Rk5vb3JvSW4ySjJiVDc4VVd4bE0wWC0yak1BdlJ2QUhvN1ZQSV92ZEtGN2xDVTFHZjlDM2JXcHJWcFlfVzU5WHhfT2Q1MkxmYlJrVlNuM3VvV09qamR0aEtiLW5kQXV6SEZuZlQ0QUlRRQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T17:27:19.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "IDEAM pronostica lluvias en varias regiones de Colombia",
+      "resumen": "El IDEAM prevé precipitaciones en el Pacífico, Antioquia y el Eje Cafetero durante la jornada del 4 de diciembre.",
+      "link": "https://www.diariodelsur.com.co/noticias/ideam-pronostica-lluvias-en-varias-regiones-de-colombia",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-04T14:54:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qndIAMrESQEx9plEl4YRcw&pid=News",
+      "tema": "Clima"
+    },
     {
       "titulo": "¿Qué se juegan los palmicultores con las nuevas reglas?",
       "resumen": "",
@@ -23,6 +102,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Precio del dólar hoy en México: cotización de apertura del 4 de diciembre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSXNoR2JicXZHSC01N0xEcV9Xa3U3RzZKZk52MVAzTGpSR0J0UWhtQ3Jfc2prWnpSQ3QzdzBIRlFISWtXbXZQWk83ZGdQVkNzSm1ZR2luX2trdzNJWlBhQXFqcktkY0tUTVp5RDJUTmlZT1FrU1JFSllwM3FySFZ2b0F3VzFPU3dUMFRPODRBRUkwdmwydldvS0Q2M0h2MTk4RVEtSlFBeUtNRFNleWtFMGczcjBqUdIB0AFBVV95cUxQRVppdHQ5THk4M2hPZ3JldmlOdVlDMU9tMWpjWEY0bjY0WjdtVXhtZXNMV2RPV1dLUUNxTVZqWDdWdGY5QlNsYmhDXzl0Y1dNd3BCX0xROU1iMDFqM21hNTEwUnQyaGtKMUhSeDMzVWRWdVVrVlBhbDBtUTJBRFNJNFZzbXZrYURhYTJ2VjYyVDB3QVJlRlVrN1FjdFRnTVBzMVVaLUdTMGY1dDc0cTRDeDNicTQ4bWNMVGF1TWZNUVgtTG5IVElHaE1pUExERnJt?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-04T12:16:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Puno enfrenta la sequía con entrega de semillas forrajeras a comunidades",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSOWptSmlKaklsdHVNNlRtWXZvQmFtbW5wTnY2Q3kxYUF6SGRCSVhTLUVEd2VSNk1nRUh0WEZ0ZFBCOW5YaFd5cVpJYmdQTlJURUROalVleHFBNUxTUnJweXQ0NVNsUlJ4V0otYUJEV19UM0NyUnlVODBR?oc=5",
@@ -31,6 +120,15 @@
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
+    },
+    {
+      "titulo": "El campo debe quedar al margen de la confrontación política",
+      "resumen": "Señor presidente, le propongo que conversemos sobre lo ocurrido en Valledupar y sobre lo que podemos hacer juntos. Empecemos por escuchar a los productores en ...",
+      "link": "https://diariolalibertad.com/2026/12/04/el-campo-debe-quedar-al-margen-de-la-confrontacion-politica/",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-04T10:54:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lm3wVQ6wGhkLOaxGNgSJ6Q&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Ideam prevé aumento de lluvias en varias regiones del país para este viernes 4 de diciembre",
@@ -82,6 +180,26 @@
       "sinFoto": true
     },
     {
+      "titulo": "Universidad de Panamá aporta base científica para enfrentar la estacionalidad en la producción",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ROWNKUndVeXotemYzdXBkN3VvN1FpRGpWSWdhbXpvTHB0Um11NjIxZGY2M0pWa0lIVEotOE1rbkc1Tlppc21YXzA1c2JqRnZ4YXNiZWFubw?oc=5",
+      "medio": "Universidad de Panama",
+      "fecha": "2026-12-04T01:24:11.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Uruguay: los sólidos lácteos crecen y el precio al productor cae un 4%",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFhvYUZ3Zk9tNURWRVFMZlZ0bXVKc210bk90YXY5UDFFVml1QlNoaHNTdi1NaUpFUWMtVGRkWk5qMmdBbWxPOXlUTmdGYVN3d3M0aEVnYUE5RERfM0JSRm5La0VqNEVlR1dWNkVtdVJER2JIcVpUSjYwdE14VUhjaElpSXpXQ0V5Yk1GMk5rMDhTMzctNm9zbEN2UWRZal9XMnJxaUowOGplUDg4cHdsWmVObV8?oc=5",
+      "medio": "Dairy News Today",
+      "fecha": "2026-12-04T00:02:30.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
       "titulo": "España sacrifica 3.000 bovinos: una lección para Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUZDWU9iUzBma1hiNHg5QVd6OFkzZ3NPMHVqQ21VOEltRTNQZll3dmYzZ05FVVN1aFZDd051WXZ1VUZDSUozNUZya0YwTDZSSFBuVHl0a3NmUG42cjcxaWxzcGJEaml2ZVVSMzZwa09MQV9zRGEteG9lblhneGJWRkp6WVZCdVVIdWdVLXJELUVMeFp2TkRBcVF6Wi1UajdpeXlDZV9xMS1BQU9VeVdNZ1doV3JzMktoV000ZQ?oc=5",
@@ -92,21 +210,21 @@
       "sinFoto": true
     },
     {
-      "titulo": "El mercado ganadero muestra signos de mejora hacia finales de año.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nTlBiaVVybTEtSkgxdEFQRWJ5Z2NILVFDeGlGam95eDJUaEtRei1DSWlrSnlwUEE2YktnM01aNXdNaEN3a0tTOEw2Z0VXTnhZYWpRd2gzTWxPTTVObDlhRDJuLUlTeGV1VXk1Z29sUEpRZw?oc=5",
-      "medio": "Vietnam.vn",
-      "fecha": "2026-12-03T23:25:52.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
       "titulo": "Pérdidas económicas afectan a ganaderos al no poder exportar a EU 500 reses mensuales",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSW5jTmZLaTQ1Q19mLTluQVI1bGRsVTBDOU14NHVTNVM2bzlpeTlnYTg0aDlCLTZ2UWl1QVFCQUkxRmUyaU9VTkdMcXRfc3h1TnlSczlvV1o0MEtpWmZwR3RVY3Z6YlNiOTVDcUxJaUVSb1Z4UG1JakNUSXAwNXNWU0ZaYjFvbzdIaFJkRDF0WnY4TkluYUxWRHEwc2E0b1V0blFmMGlrM3lsM1RoYkxCQTdqdER1TUVyUzhfRk1vbEdzUVU?oc=5",
       "medio": "EnLíneaDirecta.info",
       "fecha": "2026-12-03T23:19:49.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El mercado ganadero muestra signos de mejora hacia finales de año.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PaWo2N0tfelZ1UFJQcW1WdTlMaW5CbUFxVGhfOGkwQnBKVWJrdTNNOFBmWUk5bVN3OUxxN1ExVzBpTGxXT3BXcmZTdkFqcnVJMDBv?oc=5",
+      "medio": "شبكة تواصل الإخبارية",
+      "fecha": "2026-12-03T22:49:49.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -178,8 +296,7 @@
       "medio": "IndexBox",
       "fecha": "2026-12-03T18:30:26.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Informe matutino del USDA: las compras de ganado de fórmula bajan frente a los niveles del año anterior - Noticias y Estadísticas",
@@ -188,8 +305,16 @@
       "medio": "IndexBox",
       "fecha": "2026-12-03T18:30:23.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
+    },
+    {
+      "titulo": "Informe matinal de sacrificio de ganado vacuno: comercio al contado regional mixto el 2 de diciembre de 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTU01aW5UMDhSLWVBcGt2T1Y4TnJjcXdyNzJOb1hHY0VJaTV1THpBcm90OU1FZTFKbXp6TWFKMHdsWHJEdUV1ZnYxcW5TU3BIRVAwOGtXOWo1dkp2LUZVdVlLRVR2Q2FVcWVWaHZ0bllZR1ZnR3Vub0ZWZnVGaVpPX3RpcWpSRkt0Wm40ZXB4T1VnZmNyVkxieUpPNlF3bVhzRUlSM1dodkI4a2RSVWc?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-03T18:30:22.000Z",
+      "imagen": "",
+      "tema": "Precios"
     },
     {
       "titulo": "Mercado Ganadero de Muzo impulsa venta bovina directa",
@@ -198,8 +323,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T18:22:26.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Son 13 mil zootecnistas en Colombia: ¿quién los representa?",
@@ -208,8 +332,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T18:02:39.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Influenza equina: señales de alerta en caballos",
@@ -218,8 +341,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T17:01:23.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Precios pagados a productor en Chile superan a Uruguay, Estados Unidos y Nueva Zelandia",
@@ -228,8 +350,7 @@
       "medio": "Diario Lechero",
       "fecha": "2026-12-03T16:02:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "España sacrifica más de 3 mil bovinos por brucelosis: que no le pase a Colombia",
@@ -256,8 +377,7 @@
       "medio": "El Diario de Ciudad Victoria",
       "fecha": "2026-12-03T13:01:12.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Virus Shamonda: todo lo que hay detrás de la alerta europea",
@@ -266,8 +386,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T12:50:53.000Z",
       "imagen": "",
-      "tema": "Sanidad",
-      "sinFoto": true
+      "tema": "Sanidad"
     },
     {
       "titulo": "Colombia rompe su récord de importaciones de lácteos y preocupa a los productores",
@@ -276,8 +395,7 @@
       "medio": "AgroLatam",
       "fecha": "2026-12-03T12:34:22.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Empleados municipales trabajan en proyecto de Cofradía ganado en licitación privada",
@@ -286,8 +404,7 @@
       "medio": "www.laprensa.hn",
       "fecha": "2026-12-03T12:09:37.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "“Vamos a poner orden, así muchos dirigentes gremiales se incomoden”: ministro de Agricultura",
@@ -696,6 +813,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "“He recibido dos amenazas y mi hijo recibió una”: Lafaurie tras presiones del Gobierno De la Espriella | El Colombiano",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXN3cUZfYnRpdHBjUmhMaHV4Q2tZcWJYbkdTQ0VOU1NKQ2xXWUtrLTE1RmZaV2lHeGpmbm5fSndrdXJNUkt1U09BaWsydG4tdHk1S2RJTkR6TW95eFAxZkR0WjVHVlY1QW9kcVB4UTQwQ09EOFVlYXZoa084THZJWlNQQ1RKY3dLZ3R2cE1pR28ySTB3b3pMcWN6MFR6aU52anc0YkdQNktneXVUaENiYmM4a9IBuAFBVV95cUxNVnJGRC03dXRtT3otamQ5WlZiS1lxS2JkT3ZvUXo5WVZWX2ljOVpuQnZrQklaYjJvS2JUemJpSXp3SGhfekhCUjh3V0VNRXZvSkJnMU5iTXBGM1VsOW53T3U2Ui1zLWwtb2xyei1WQlhKd1B5RG1ra3VZclJHNDZhMU1nMU9COWFIRGkzbGJOZm1ER2dMaGNKclcxNEFfVG9QbHVHUTA2NFhrR2FQMWRDU2h4RkhCSUVk?oc=5",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-01T21:39:33.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Exportaciones de noviembre alcanzaron los 1100 millones de dólares",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PTDE3M3p6bUw5V0JaQ19jSXZ6MlBZc0dUeUpzV0ExQ1Axc2tSQzdoODNfSXpaZUw2dzJQYTduaE1RN1RpUDRLRWl3Q2MxbHct?oc=5",
@@ -712,132 +838,6 @@
       "fecha": "2026-12-01T21:03:00.000Z",
       "imagen": "",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Dengue y fiebre amarilla amenazan las vacaciones en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOREFWZGdKTnQwV09FOXNBYkgzS3lsWlcySW5WLUJjTUd4VzZYbDhwUkYwekJEYU9NUTdyT2R6U2dQNVk4SnlnYTV1aG9JRV90aDRBMjNuSExXMjM2VnFGX05FTW1QV3lPendEeV8xb0thNHlmZHg3Mnk4NlZGclVQUGppdkV5Qng3SEpGMnppdFpHU0dFa25BQmhENEt0dGJhTEFLdw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-01T19:33:36.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "México pierde 1,850 mdd en ventas de ganado a EU por el gusano barrenador",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMG1ua0dlREk1U0NMZjQ4RWo5N1FUNy12WElheENvcUFSZHdGOFlLUzdZU1ItemV3QzNGc2NHWWo5RmxBTENuNkpCMlF5cTBfc3NBTTQ1ZFBjTGhsQmFvUDQ2N0k5dFBwMEttOGlfMGN3V2hvRmlZRjNpcUhNQ1dlTXBfdkRFcXFNZ3UxVzVQMTFjUHlLSGRZVVRDaUZDcUFoUndaNw?oc=5",
-      "medio": "24-horas",
-      "fecha": "2026-12-01T18:48:19.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Reabre la exportación de ganado por Nogales: cruzan 300 cabezas a Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQmdQUVo1aFBJM2U5X1I5TjNEOGQ0RFQ3MmlNODdWNmVCMGtDZFhsRkFhYVBkd2xERXpfTVl0dWd6dW9aeWJBdU83VnhIVnNVT0EyOUQ2S3BJRWpDYm5oRmpXY0RBUUplYnU1V25kN1BPN0kzSWlZX1VONENwZU50STJhUmJXc3JkZXJrdllIUlF3R0JUdG1qTTl1Zl9oY2lhNWFzelFrQ0FZSFRGN0hYSEVtY2JZVDl1NEdNVGQ2Z0NCRHlGazZoNEFjSQ?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-01T18:33:45.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Informe diario directo de ganado de sacrificio del USDA: compras por fórmula de 21.407 cabezas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVBEQ3dNVUk3c1dGem5rOEdVY3NDQmtkU0hQUUV2M2dUUEl3YVV2dDFITkpkdU13U3JZdlV0eTk5cnZ0ZkI4R3JMSzJDTmt6bFY2Mmdjc3gyVV9HUGRXVWxiZFUyQUpJR3ZkVG9wVmlVVGFURS1wWWFBNFRScWVwcXhIcTdES0RnbVVndXJXS0VfbkN6aUZQaVF6UmpJYTF3bHA0aWd2NVctUQ?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-01T18:30:41.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Informe de carne de vacuno en cajas de USDA: cutout Choice en 364,36 dólares el 1 de diciembre de 2026",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWpsTFRGSEJpdEotYmo2UGxhNndFeWZqbGpmQ0tBMFItN2JZYk9USDdENFctTUNaTUFScUhMcmkxMkplRTUtLUxMMm1mLXc0TUl1LURMVERWcDYxMXZHcFN2UTVhdnAtNFJORmlUUkRhTGFrZkxHNVdXYU1ucVhDTHVRbHIwTU5QLThTYnRxamdiNzl0VFpXNURTQW44QQ?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-01T17:20:43.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "El despiece de vaca de desecho del USDA cae 0,96 hasta 286,64 el 1 de diciembre - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOU1IX2VDTTliRFhzTWhBQjFaNG5feHAxTUpZeGxfaEN5eF8wekVSMXNfU1ZzOFVnT0ZZV0NKM2s3XzRlRnl2T0Y1S0NVQkNIYTZlaHMtU1JQVERYZ29HaTliUWxLdC1LNUl0QXZyWjRzRUlabUpseEhNOU9VbU5mTjNaMS0yV3BIMjB0bkEyMXJBYnc?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-01T17:20:32.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Porcicultores de Guanajuato preparan protesta para exigir un precio mínimo de 40 pesos por kilo de cerdo en pie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNW9TcG9OV1ltTXktN2ZHMGRncGpKVnZ5SkFuX0NsakhvYTB6VG45RUxMc2tRSU4xNFRzUTQwOTdoeVdJOGg2NXRZTFFMVjV6VjJ6N1lHX0dNeE9lbUVLRWtCSEhXYnZQcFk3Z2pKX3lZWkZRR3h0YlQtdDYtUkRQQTBfNTdpdUJfY21NYU0tdWMzZUNidVc2bllKUTFGV0piQWQ4Yjlwd2Q0Y0g3MkVOV1FRZEFlRkp6ekhlU01PaDRSNi1RWl80M0FGcXd2SGpXaUtJX2VRSm5Oa0ZMQ3JMRGdNRQ?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-01T16:16:02.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Atención: Bogotá registró 27,1 grados y los embalses caen a 76,4 %",
-      "resumen": "Bogotá marcó récord con 27,1 grados y los embalses del país cayeron al 76,4 %. El Ideam advierte menos lluvias y más calor para diciembre.",
-      "link": "https://www.contextoganadero.com/articulo/atencion-bogota-registro-27-1-grados-y-los-embalses-caen-a-76-4",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-01T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.LHpUKgnbclnGVghatyiwFg&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "\"Congreso de Fedegán y Feria Ganadera dinamizaron la economía del Cesar\": secretario de Agricultura",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjFuMEkwV2RWYldnOW5MUVRnZEhrZHlIR1UxY2Q2bVFhcEVwWkhyNXIyWDhPMHNpX0hfZ2ZwaEc0U0ltMkNvRnRPRWtOYmZSV1BieDctWnk1bHI5YmZGbzY4Q05BQy1RckZJTENyMkRSd1BPdmNjS0NQQU1Obk04ajI3NXZXQ3YwWkZaN0xqZw?oc=5",
-      "medio": "Radio Guatapurí",
-      "fecha": "2026-12-01T15:39:35.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Colombia | Del conflicto a la esperanza: firmantes de paz transforman el Catatumbo con miel, ganadería y proyectos sostenibles",
-      "resumen": "Imagen WEB En Norte de Santander, antiguos integrantes de las FARC que firmaron el Acuerdo de Paz impulsan iniciativas de apicultura, producción bufalina | Noticias del MERCOSUR: política, economía y ...",
-      "link": "https://prensamercosur.org/2026/12/01/colombia-del-conflicto-a-la-esperanza-firmantes-de-paz-transforman-el-catatumbo-con-miel-ganaderia-y-proyectos-sostenibles/",
-      "medio": "prensamercosur",
-      "fecha": "2026-12-01T14:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.nqm3MpLvqEfWuRE9CUvl9g&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegan pide auditorías independientes al FNG y reclama cuentas al Gobierno Nacional",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXpDa1lVZi1ZWVRFOWFoZHBHXzJudkRSaEttVmJlXzVfQWJ0el9DUkdtT2JwY2ZiZndqMGx4N0xvdzB4ZFJDLWJ3b1dyWjJEVk90V3pJVkxxQ1ByUEIyVW9qb3NIQTFneTJtd25kLU1UUHFpS1l4WWtyUkN1UHFTUjBuZWlPWURiVE44TENVT2JWZGc1aUdyaGgyMm1UVUVYV2dqcnd0Sy1QXzI3NDBBeGRXZjVEWVJYY2xuZUl4SEpPS3Fz0gHEAUFVX3lxTE9oaXF2QVBsNnhnVnJiaDlpbm9pemt2Y0dNTUZFbFpyOEFpX3RCbTUyRi1xZXdNV1NNWE9XTzY3OTRZTlFGSEJreW1idmo4aW9QT2dqeHU1SndyX0ZZcWFtNjJscTJfUllEU2N5X3Zrdjl4WkY3SkhUOVZWczVQbHhxbFRZb2JOYUNsRk9aVEVfdHBaTTRGN3ZLS3Bxa1BZaUN5d2RIYTN6TDRNNDdSbF9DNDVaVlJtTEpNVFYwUWVGNExQQ20?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-01T14:44:03.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Pueden convivir la ganadería y las energías renovables? Una hacienda colombiana de 87 hectáreas busca demostrar que sí",
-      "resumen": "Hacienda El Novillero, que combina actividades ganaderas y hoteleras, avanza en la construcción de un parque solar con capacidad inicial de 3 MW.",
-      "link": "https://www.msn.com/es-co/noticias/otras/pueden-convivir-la-ganader%C3%ADa-y-las-energ%C3%ADas-renovables-una-hacienda-colombiana-de-87-hect%C3%A1reas-busca-demostrar-que-s%C3%AD/ar-AA2iEBqI",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-01T14:36:49.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.EM2ED4DWjhXgIukYXbm0pg&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "FEDEGÁN pide al Gobierno rendir cuentas sobre sus políticas agropecuarias",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb1NMU1JPejg3OFFrdHdqZVFCY0ktYkxTZWdVQnFPeURDR01pdjUtdm9qSmNZMHFUcVhXWU1CbndMS0JILXFWZGQ0c2M1VnRxNjctM3gtaDFpTFNLSmU5bHdPMHA3ejhkdmMzMkdmTXY4UHRTT1pDVFBXU2hucVZubWFmaHpKTFc3VFdrT1k3Q0lSX0FibEZ1aFgyVXFkMWpDcEVfOVgzYmt5dS1Y0gHAAUFVX3lxTFBxcnJxRDh1ZDZJcFFhY2J3R2E3VDNXTmkzaXRNYVZsRDJ3RFFpem80Qzg2dGZKRnphVGZfT3pTSEVzOUROQWU5OEFoTHRndEFhUGVZc1JfVWpVRmdUMWprbkpiMnBtT290Q1NMQUtENTlCMlFqZVVKek1EZ3F2SVZ6ajk3YWQ5RGRDcEZzLW5kWDdENUNHUjNBWVUyUmxDM0cxVU1tNWpJa1FrWE5tZnh3VjlOZ2tQX25ZckFpVGZUUw?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-01T14:04:47.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Del cuaderno a la IA: así se reinventa un ganadero de 70 años",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVlkWkFOTXJVbE96TVlTcTFCQ2tvVEtKeTR3SGoxYXhBd3FrSFJYR1ZIS2ZIYmF2b3RwX1ItcTVmMkEtZW9OSDA1YnExYVVqWHl5TzVxYXRwOWRDYU56Tkl3ZTkzNnBxdUNRRDc1Y19kaWhNSm1rSUFKRExsZEV4RDlIN1dwTzR5YTdrLVI2MEhjejFPRmxkOXhYeUVfZzItUTNTZg?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-01T13:25:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
