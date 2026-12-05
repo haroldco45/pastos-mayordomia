@@ -1,13 +1,23 @@
 {
-  "actualizado": "2026-12-05T04:35:29.491Z",
+  "actualizado": "2026-12-05T13:57:31.076Z",
   "total": 90,
   "noticias": [
     {
+      "titulo": "Anunciará Gobernador reapertura de fronteras",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPaTVwNWx2MGpTYk1jai05a3BaTW1GVkpqRmZsZGduRUd3MjBIYnQ1SkJpeW5JOXhJaHVJZzk4OGxGc1pGcnJMSFA5SGRqZktrRWVCMFRPY2FIMVRDQW1jOGozNlJQUy1HejFuTTFEOTZ1NmVWbklVVlk3VQ?oc=5",
+      "medio": "Periódico Zócalo",
+      "fecha": "2026-12-05T10:06:46.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Parafiscalidad ganadera: el debate pendiente son los resultados",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTdLb0xZZVRaN3hrV0FXcl9DT3c0R1oxY00wY2E0N3lqSXNLNE1PRVpEZTdvOTh2UVRjd0JrTTY1cDVoTlFBaDBHZXI3XzFWMm44ZmwxbklCVnA5enpPbjBwazlVN29EcENqYTBsaDllN1RvZ2h0YjhtUm9nbDhsRlAtTzA3Z0d0NG1PWTVhVnMyX0JVc1hvR1BicE8ydUM0cndEQ1BR?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-05T02:51:22.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDJEWXFhaGtIV3VmWmZjN1BidWZmME1TbVg1RTJPVXFVTFNOMHhOY2NzXzk5dm5EMTJBaHRqa2hFREdNamU0dndxM0FNWjQ3RWdjWHFPZFV3NVdDeUpUR1lwU1M3bHRUdDZxVUZGSVRzbGMzbVFYSHFrSk5UQ1hiOUJ0UHBveWZYYUF6TTlfdWFPNXd6VDR3MVZjTlhUNlRvZ0Yyb1BBWQ?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-05T03:12:07.000Z",
       "imagen": "",
       "tema": "Vacunación",
       "sinFoto": true
@@ -23,11 +33,11 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán pidió al Gobierno evaluar sus políticas agropecuarias junto con la gestión del Fondo Nacional del Ganado",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYU5STmJmTGlkMkhjOXVYbVVaXzcxa1lWZDhuN0pWNFh3dTZpbkRRWUVrbTRDRmFNQlJVTzdHLWh2dmM0aE9vZHk2dXZVUjFUNUJIU2xMSEFuMldJSHg0MUFPbmRtMzBpN2stN2ZNS3prLWVvaDc5S0xQV0g1MFNNRl9pTGNkX3E4d2NaeVpGM2Vhdmh2TU82S0FFbmJLQ1JYWWtMQUhEMVNGek1rcU9qTEJNUTI5Nkx5aEp0dXE3SGRFRjJrU0x1d25TdnpaVXZRMFFiejI3b2FWMWdta3BxTzRfTHptUVZuUm1HbGpn0gGIAkFVX3lxTFA5MFBiM3NWTEpfWjJMWjlYOW0yWEJ3S05ORm04WmdRYUtsMDU2cDJQS3U3QnZHTFg1RHlrazJRbkJtQ2ptYWJiM2xneDE4RWlBaDhNQ09pXzBpbTVZMWxNbmt5ZHVqY1RkNGtia0RnUm11R2RtSWRTYUs1X3lDWW1VeFdfVWotNENRUVBHRmpfVGF5YTlualdlYzBBeUdWZTVVUGxFM1FYZVRlY1ljRkpSQmVCWWM0LUZjR1FVNTg3Vmd6OEJ2SktBUGFVZHpBZ0lrSjRVNXhnbXpoRnpoNDFLZEpzNWJMdjBvcDRNYklPa19oTjZ6OV9sdjJId25ZVUVoY2Y0Wkx1dg?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-05T02:09:00.000Z",
+      "titulo": "El Gobierno escala la confrontación con Fedegán por la productividad lechera",
+      "resumen": "El Ministerio de Agricultura dice que una vaca colombiana da tres litros al día, aunque la información oficial registra el doble, con un ritmo estancado desde 2019 y brechas entre el Caribe y la regió ...",
+      "link": "https://elpais.com/america-colombia/2026-12-05/el-gobierno-escala-la-confrontacion-con-fedegan-por-la-productividad-lechera.html",
+      "medio": "EL PAÍS",
+      "fecha": "2026-12-05T01:30:00.000Z",
       "imagen": "",
       "tema": "Fedegán",
       "sinFoto": true
@@ -103,6 +113,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Cien kilos en seis meses: el método de un ganadero de Barranca",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEk5cGUxVnQ3RXB3bDAxODI1bTNoTm5QaUNkZm05U01MZ2F6ajhfNEp4SFg3eEVEUldLQ3BpdjlPcTZBbFRIU0lLMl8xaGxUVFZLNnJSWEo3Y2pMV2FBQWVkOExsWlM0OTBqQ1R5c0hhY3VuWHpLcGtCajdhZVpMMDhLeWdJOGdZQ1ZhdlJJT3ptc2wzMW5ySUMzb081R3BCU2VNSnRB?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T18:44:40.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "\"El Estado se está chupando todo el dinero para financiar su déficit, eso le pega a todos\"",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0VfWmFMUGdRaXdmMWR1Tk9odURXYnp1VVdHM08yaklRQ0tRTjRrS2VaSGpLT05tLUlLOXNlNVhUanJSbnBSYkl5Y3ljb3VLMV9PblhxdzJVdWJDUmx5Y29VSWgyRXBDMHQ0WEc5bEJkUldMcGtBQS0wcVQ5WXFXa3ZvZndsWTZGLTZzTjZrSXVSYXZ1ckFJNXVrRnp5dU5vSTlEdXhuOXItSG9oUzdXYnRUa0JiWEJldVZTYWVWMFVuczNKTmxLSDMzdThhcTI20gHSAUFVX3lxTE9Vd3dKOFBHdk5JWEVqZmc1OXpwdExrckNtTFRyU0w5b05pM0wydzB6R0NaLWx3d3E1MXYtSVFscVpMM3BGVTJ4aXhzbTlyRko4ZkpDT3BvSFlYT2JkY190V3g4ZmZKUlE1MzlQeERfU2o5eGNhVklvckZWX0l3emNPUjNGb3g2YUcxcGhaeF9ndG8yLVZkbTVhM3FIY3o3N3VreFZxU2RIT1B0UU1YVENONk9wdGtCaTl3N21QR3NPSjNDSFhlZjlfUU1IMGs4R0dvdw?oc=5",
@@ -131,6 +151,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán pidió al Gobierno evaluar sus políticas agropecuarias junto con la gestión del Fondo Nacional del Ganado",
+      "resumen": "La Federación Colombiana de Ganaderos retomará la administración de la cuenta parafiscal durante los próximos 10 años, luego de tres años sin manejar esos recursos, en medio de señalamientos del minis ...",
+      "link": "https://www.infobae.com/colombia/2026/12/05/fedegan-pidio-al-gobierno-evaluar-sus-politicas-agropecuarias-junto-con-la-gestion-del-fondo-nacional-del-ganado/",
+      "medio": "Infobae",
+      "fecha": "2026-12-04T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.S8Wo_3ghC5YTyOoyssApRw&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "IDEAM pronostica lluvias en varias regiones de Colombia",
@@ -286,8 +315,7 @@
       "medio": "شبكة تواصل الإخبارية",
       "fecha": "2026-12-03T22:49:49.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "¿Cuánto cuesta la carne en Guamúchil? Estos son los precios en diciembre",
@@ -296,8 +324,7 @@
       "medio": "Debate",
       "fecha": "2026-12-03T22:25:52.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Todo listo este fin de semana para la 80 ExpoGirardot 2026",
@@ -306,8 +333,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T21:42:37.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ganaderos pierden negocios sin el Sello Ambiental Colombiano",
@@ -443,7 +469,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T12:50:53.000Z",
       "imagen": "",
-      "tema": "Sanidad"
+      "tema": "Ganadería"
     },
     {
       "titulo": "Colombia rompe su récord de importaciones de lácteos y preocupa a los productores",
@@ -579,6 +605,15 @@
       "fecha": "2026-12-02T20:36:55.000Z",
       "imagen": "",
       "tema": "Precios"
+    },
+    {
+      "titulo": "Con 500 animales, El Cocuy abre su mercado ganadero número 51",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWxqcS0wUXF6RjZRTWtiQnBGYkZnSGpLR3dFMXcwd0dMcGZNMUFxdnZxMmp1QngySXZFeXdYUjcwZl9xUld3QnZhMmNla01WaFVXR2ltaVdqempkVW5lbGd4aTBpbTdrVEFWOWszRXFyR0RjRDdrMkxjU0p1S3JoQi05YkRRM0dkUEdLbElLTlpNQkU1TE1neEJnLVczR1lDVVo5Vw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-02T20:29:01.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Rabobank proyecta que producción global de carne se desacelerará en 2027",
@@ -780,15 +815,6 @@
       "tema": "Leche"
     },
     {
-      "titulo": "Precios del cerdo en pie en México",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-02T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
       "titulo": "Ministerio de Agricultura impulsa la ganadería regenerativa en Colombia para fortalecer sostenibilidad y productividad",
       "resumen": "BusinessCol.com Noticias. Ministerio de Agricultura impulsa la ganadería regenerativa en Colombia para fortalecer sostenibilidad y productividad Negocios con Colombia. Economía, Empresas, Comex y más ...",
       "link": "https://www.businesscol.com/ministerio-de-agricultura-impulsa-la-ganaderia-regenerativa-en-colombia-para-fortalecer-sostenibilidad-y-productividad/",
@@ -814,33 +840,6 @@
       "fecha": "2026-12-02T04:53:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.VeTE26MP4SRqHDnchkDW6g&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "¿En qué departamentos se esperan lluvias este miércoles? Este es el pronóstico del Ideam",
-      "resumen": "El Ideam prevé un miércoles con lluvias de variada intensidad, sobre todo en el Pacífico y el sur del país, mientras que en Bogotá se esperan lloviznas en la tarde, en particular en el occidente y el ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/en-qu%C3%A9-departamentos-se-esperan-lluvias-este-mi%C3%A9rcoles-este-es-el-pron%C3%B3stico-del-ideam/ar-AA2iHBYK",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-02T03:29:57.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.3YRMZ4NmRILpbdZPFuBLQg&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Faena de vacunos supera las 46.000 reses; el precio del gordo con correción a la baja",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNanpiSDBCWVRUUC05MWRjemROX05JWVdpUFBnQVJyUHNHZTlYQUpKVUE3a3c2Nl9FMEpGUTFiVmcycTIyX0FYcFUxRExjb0kwUmtBWVJGWnlLbUlLSER5dWpSUGJlQld2OURMX09XclZPb0Z0Q1pqa1NVMnBQamFKTV9oQ1Z5TkphbVpfZFhMdUVkQ0IxTi12S3RqbzJOckN5UG41cXducVFNMTNaS3ZnS0U5WjJkbFJEeUF5Qnp3?oc=5",
-      "medio": "Diario El Telégrafo",
-      "fecha": "2026-12-02T03:01:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Apertura a EE.UU. a la carne de res: ¿Cual es el papel del Estado?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcEVwc1J2VWhvTi1PRjc5cmRRenFVVGxheVRLblQ4VlRfVV9rQ2hRT18ybHN6UW1pY0U1SjQ4cTltUmtnVW5LZFZJdktJeDdiUU96eWFhVllkUFlHUGlfeW1GV2RPUi14Mk1rMFZXbEhvU0JNTjB0bVB6d0hEUEloRlI5bmNtN0l1LUdkaE5FeVg5THJ2THhoMlkwbllaUElZbm5ITGJhcw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-02T01:16:14.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
