@@ -1,7 +1,37 @@
 {
-  "actualizado": "2026-12-04T23:25:06.122Z",
+  "actualizado": "2026-12-05T04:35:29.491Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Parafiscalidad ganadera: el debate pendiente son los resultados",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTdLb0xZZVRaN3hrV0FXcl9DT3c0R1oxY00wY2E0N3lqSXNLNE1PRVpEZTdvOTh2UVRjd0JrTTY1cDVoTlFBaDBHZXI3XzFWMm44ZmwxbklCVnA5enpPbjBwazlVN29EcENqYTBsaDllN1RvZ2h0YjhtUm9nbDhsRlAtTzA3Z0d0NG1PWTVhVnMyX0JVc1hvR1BicE8ydUM0cndEQ1BR?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-05T02:51:22.000Z",
+      "imagen": "",
+      "tema": "Vacunación",
+      "sinFoto": true
+    },
+    {
+      "titulo": "A tres continentes: así se expandieron las exportaciones ganaderas de Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0c2Z2FacUJYU1lRc1BJMDV5bWZDYl9vZkhvT29qMVBFeVNxdkdQd2pKME9RanA3akNBYV82TUI2ZHhMNzZUU3dWYzdHeTFhd1FvN1ZFT0UtQks2MjJWT1FFa0J6dmdkVTAyMWRTdkZLTnI0UDBKT0ZCNVJmUnY5ZmRZQ0xybGszUEZuTzh3WjFBa3Nzc0k1TzNkbGNIdHA1TlFLOUlpOHBHWHZWU3RlVV9Ldk5wNXJQUUtz?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-05T02:46:22.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán pidió al Gobierno evaluar sus políticas agropecuarias junto con la gestión del Fondo Nacional del Ganado",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYU5STmJmTGlkMkhjOXVYbVVaXzcxa1lWZDhuN0pWNFh3dTZpbkRRWUVrbTRDRmFNQlJVTzdHLWh2dmM0aE9vZHk2dXZVUjFUNUJIU2xMSEFuMldJSHg0MUFPbmRtMzBpN2stN2ZNS3prLWVvaDc5S0xQV0g1MFNNRl9pTGNkX3E4d2NaeVpGM2Vhdmh2TU82S0FFbmJLQ1JYWWtMQUhEMVNGek1rcU9qTEJNUTI5Nkx5aEp0dXE3SGRFRjJrU0x1d25TdnpaVXZRMFFiejI3b2FWMWdta3BxTzRfTHptUVZuUm1HbGpn0gGIAkFVX3lxTFA5MFBiM3NWTEpfWjJMWjlYOW0yWEJ3S05ORm04WmdRYUtsMDU2cDJQS3U3QnZHTFg1RHlrazJRbkJtQ2ptYWJiM2xneDE4RWlBaDhNQ09pXzBpbTVZMWxNbmt5ZHVqY1RkNGtia0RnUm11R2RtSWRTYUs1X3lDWW1VeFdfVWotNENRUVBHRmpfVGF5YTlualdlYzBBeUdWZTVVUGxFM1FYZVRlY1ljRkpSQmVCWWM0LUZjR1FVNTg3Vmd6OEJ2SktBUGFVZHpBZ0lrSjRVNXhnbXpoRnpoNDFLZEpzNWJMdjBvcDRNYklPa19oTjZ6OV9sdjJId25ZVUVoY2Y0Wkx1dg?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-05T02:09:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
     {
       "titulo": "Colombia entra en modo de ahorro de energía eléctrica",
       "resumen": "",
@@ -18,6 +48,16 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTBuRkpUQTBiMkNOQlhOTzJpM2IwcTFkTjVCYlVrdzU3N3pPd2d0V1dhMEkzSnhyNlo5N2M2aU55NDYzOHlGNmJjNDhfY2tYNVlYWXpfREZKVk54bG9sVDA3WHNwcWltaGg2c25JZDctMHh2LTlvNkZMakNhQ0pIeXBTb3VyOWdraGVMNlJDa2s2MmZUaFFaMVNn?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-04T22:06:07.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Qué es una madrina ganadera? La historia de Catalina Sánchez",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGNNQUE4MWJLbVg2WjBTWHFucWt6aUVYZkU1T0VIMUxQZC1MNkZsOTNDQ2FESExWTm9keW5uNGFGZTI4QWp3UThyRVRYSW4tRlZVY2JRbjdEMmNVaW82YUJLb1RkaFpLX2gzUC1OM3NHYlFiWVVibVpFaXAwTzBZQTRnTmJYZTROSTNGWFVTV3RyTU5mYWNkeTlFSi13WGpHWE5V?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-04T22:03:12.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -63,11 +103,31 @@
       "sinFoto": true
     },
     {
+      "titulo": "\"El Estado se está chupando todo el dinero para financiar su déficit, eso le pega a todos\"",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0VfWmFMUGdRaXdmMWR1Tk9odURXYnp1VVdHM08yaklRQ0tRTjRrS2VaSGpLT05tLUlLOXNlNVhUanJSbnBSYkl5Y3ljb3VLMV9PblhxdzJVdWJDUmx5Y29VSWgyRXBDMHQ0WEc5bEJkUldMcGtBQS0wcVQ5WXFXa3ZvZndsWTZGLTZzTjZrSXVSYXZ1ckFJNXVrRnp5dU5vSTlEdXhuOXItSG9oUzdXYnRUa0JiWEJldVZTYWVWMFVuczNKTmxLSDMzdThhcTI20gHSAUFVX3lxTE9Vd3dKOFBHdk5JWEVqZmc1OXpwdExrckNtTFRyU0w5b05pM0wydzB6R0NaLWx3d3E1MXYtSVFscVpMM3BGVTJ4aXhzbTlyRko4ZkpDT3BvSFlYT2JkY190V3g4ZmZKUlE1MzlQeERfU2o5eGNhVklvckZWX0l3emNPUjNGb3g2YUcxcGhaeF9ndG8yLVZkbTVhM3FIY3o3N3VreFZxU2RIT1B0UU1YVENONk9wdGtCaTl3N21QR3NPSjNDSFhlZjlfUU1IMGs4R0dvdw?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-12-04T17:49:59.000Z",
+      "imagen": "",
+      "tema": "Clima",
+      "sinFoto": true
+    },
+    {
       "titulo": "Ni la Policía ni la energía escapan a la violencia en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONHRRcFB2ak5XQ1lPam5OWTNlelpKakNtdFhIYk5tS3ZkU2lMQnhYajZnYThSUFJ5eFc2aFJ5Rk5vb3JvSW4ySjJiVDc4VVd4bE0wWC0yak1BdlJ2QUhvN1ZQSV92ZEtGN2xDVTFHZjlDM2JXcHJWcFlfVzU5WHhfT2Q1MkxmYlJrVlNuM3VvV09qamR0aEtiLW5kQXV6SEZuZlQ0QUlRRQ?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-04T17:27:19.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Colombianos fueron aprehendidos en Carchi por presunta extorsión a ganaderos y agricultores.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY1pTX3hoLTJ6ekNaTE4ySU5WdFQ2Vk9memtrMGlrM2E5dFh2U2sxRFU0eW5hUTFlOF9wdzZrY1MtLVlFcVhGdkpNb0NLWGJDZmViOERGZnlWaUxuMGxuSGdRYkIydlQ5WVpGSXFjT1JsMkd0WTY4TmRMUV9PX09BQVQwSWVmR01SaDlhajgzR1R0dEVBRGE5RDFhVVIzU3ZyWkJRSC1acUlsdDJBVkZVdVc0cnV5OGJlS0Yta00yWlV5Z081bDQw?oc=5",
+      "medio": "Radio Ipiales Caracol",
+      "fecha": "2026-12-04T17:27:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -256,8 +316,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T20:17:20.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "La sanidad agropecuaria: el valor de lo que no sucede",
@@ -276,8 +335,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T18:48:36.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Crédito para transformación: ¿hay apoyo del Estado?",
@@ -286,8 +344,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-03T18:36:12.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Compras de ganado vacuno con base en fórmulas del USDA para 2 de diciembre de 2026",
@@ -548,7 +605,7 @@
       "medio": "El Cronista",
       "fecha": "2026-12-02T19:39:56.000Z",
       "imagen": "",
-      "tema": "Fedegán"
+      "tema": "Precios"
     },
     {
       "titulo": "Avalúo de animales y cultivos permite actualizar el patrimonio de empresas agropecuarias",
@@ -784,60 +841,6 @@
       "fecha": "2026-12-02T01:16:14.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿La ganadería puede producir, conservar y competir a la vez?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzl6TVl1R3MyNXphLWRLYnhzVGRfOGh5REJuVktybXFWNGZkVHh1elA4eUJTU3BHaXpmdjd0dHBHZFZHUjlLNGZvZS1TZl8wTW8yd1JsZVZyQlBJLU5nRWZpajBBLVljNTh1QllPRmRGVzMzeDZucV9OdElTNS1LOGhXb3lzLTdiRm8zWVVtQ2hTMDNQSVRrLWtHRmFxRnJz?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-01T22:52:40.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Pólvora deja 26 heridos en Colombia durante alborada",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjh3TzhhQ1lRX0Z1MUw0X0hBZE1Lb1FfekROQTZ3eGNNUk8tN21CVUpfYVY2UEllaGVWN09xdW1JTldOdU4wcktiRVlvU2pDbXJnM28xR3F5Y1FzUE1mYjdZQ3VtWjVHd1hSX2lDb3NvTm1lbk1VUjRHUVZVbGhsQkJ3LXhWbEFEaDNpQk5Lc1NVMExrUEYyak9n?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-01T22:51:29.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHAyd2VHcGFPLWhNYlhEeTZmODRXU0JScXo1cnE4ZW9lRXlzTmxIa0xfVXdxbmhIUkpEQXlXYXprVVlNSlZzYTdkRlVwMG1tcEExUHpKcVhyc2FzM2J1VUdiVkRsODd0ZTFwMHlzZWRjRV9GR214X0otQUh3a0JwMk9PdkowM0xqM0xLTzBHUWIwOHExQ2Y1VlZ2NXBwaWY2WTVKYzgybUQyNEpDV3JybDNKXzY1YWVnd2lXMEpnLW5SdlhSM2xYSkx0ZXRDNTdpV3c?oc=5",
-      "medio": "areacucuta.com",
-      "fecha": "2026-12-01T21:57:31.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "“He recibido dos amenazas y mi hijo recibió una”: Lafaurie tras presiones del Gobierno De la Espriella | El Colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXN3cUZfYnRpdHBjUmhMaHV4Q2tZcWJYbkdTQ0VOU1NKQ2xXWUtrLTE1RmZaV2lHeGpmbm5fSndrdXJNUkt1U09BaWsydG4tdHk1S2RJTkR6TW95eFAxZkR0WjVHVlY1QW9kcVB4UTQwQ09EOFVlYXZoa084THZJWlNQQ1RKY3dLZ3R2cE1pR28ySTB3b3pMcWN6MFR6aU52anc0YkdQNktneXVUaENiYmM4a9IBuAFBVV95cUxNVnJGRC03dXRtT3otamQ5WlZiS1lxS2JkT3ZvUXo5WVZWX2ljOVpuQnZrQklaYjJvS2JUemJpSXp3SGhfekhCUjh3V0VNRXZvSkJnMU5iTXBGM1VsOW53T3U2Ui1zLWwtb2xyei1WQlhKd1B5RG1ra3VZclJHNDZhMU1nMU9COWFIRGkzbGJOZm1ER2dMaGNKclcxNEFfVG9QbHVHUTA2NFhrR2FQMWRDU2h4RkhCSUVk?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-01T21:39:33.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Exportaciones de noviembre alcanzaron los 1100 millones de dólares",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PTDE3M3p6bUw5V0JaQ19jSXZ6MlBZc0dUeUpzV0ExQ1Axc2tSQzdoODNfSXpaZUw2dzJQYTduaE1RN1RpUDRLRWl3Q2MxbHct?oc=5",
-      "medio": "uy press",
-      "fecha": "2026-12-01T21:29:59.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Las últimas cifras que revela producción láctea en Oceanía, UE y Sudamérica",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzhGVTFuckEzcFJpYzhkV3dya2ZLZFFWUmVYYUdWZHBPNWktQnk2c0dwUnFKVC1iSUlHUTBfdXR0RHg5NlhsQUNPdllZa19aTFBhQVBZVjcwSzVNZVl5TjVNQ1lJUFZuYWhjSFpTRUVBVmFZa0VVa253VEFGd3U2RmlxSXNsQXNqVTJXamxrcWV6cjRPWUViRkEyRWFhN2hKNHBsUGlNVjIwWENzR1BxSjF3b2FLeVpkejNwNElZeXdUTjBGTjBicl9aNWdaV2NNZnhoUGVB?oc=5",
-      "medio": "Diario Lechero",
-      "fecha": "2026-12-01T21:03:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
     }
   ]
 }
