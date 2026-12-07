@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T10:08:53.214Z",
+  "actualizado": "2026-12-07T12:28:41.687Z",
   "total": 90,
   "noticias": [
     {
@@ -15,9 +15,9 @@
     {
       "titulo": "PLANO TANGENTE",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40TFBHV0dWdjNaZkM5MF9iNGtEZmlrdEtvWGViaGhFa0hKRW1mQXNhVGltYjNZd1U2eC1meTZBeDFTT1NuNW5OZkdqREd2ZC1OMkZEeHdpSVRUSXhxZFFXWks0NTBrNXhHUXBITWMwZy3SAXBBVV95cUxONExQR1dHVnYzWmZDOTBfYjRrRGZpa3RLb1hlYmhoRWtISkVtZkFzYVRpbWIzWXdVNngtZnk2QXgxU09TbjVuTmZHakRHdmQtTjJGRHh3aUlUVEl4cWRRV1pLNDUwazV4R1FwSE1jMGct?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ON3NyQlpWMDdvSGt2Z1NpakhGOFRnT2N6dmtubmpkZ1hKSUJkd1g4dlhaX3ZDZUE1VG1JS0hnMno1RTlkZnctWnFDcEhVRUt3cFhPdm9aRjVDeXBfOWJzX2JHTlloM3lzRTVJ0gFwQVVfeXFMTjRMUEdXR1Z2M1pmQzkwX2I0a0RmaWt0S29YZWJoaEVrSEpFbWZBc2FUaW1iM1l3VTZ4LWZ5NkF4MVNPU241bk5mR2pER3ZkLU4yRkR4d2lJVFRJeHFkUVdaSzQ1MGs1eEdRcEhNYzBnLQ?oc=5",
       "medio": "Diario Presente",
-      "fecha": "2026-12-07T06:05:00.000Z",
+      "fecha": "2026-12-07T06:08:24.000Z",
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
@@ -100,6 +100,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "El campo debe quedar al margen de la confrontación política",
+      "resumen": "Señor presidente, le propongo conversar sobre lo ocurrido en Valledupar y lo que podemos hacer juntos. Escuchemos a los productores de las regiones más golpeadas y acordemos con sus organizaciones cóm ...",
+      "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/07/el-campo-debe-quedar-al-margen-de-la-confrontacion-politica/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-06T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EcXEyfPvHr0T2pBduEngQA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "¿Es más caro mercar en Colombia que en Brasil? TikToker colombiano comparó precios y se sorprendió",
@@ -569,7 +578,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-04T17:27:19.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Colombianos fueron aprehendidos en Carchi por presunta extorsión a ganaderos y agricultores.",
@@ -635,15 +645,6 @@
       "fecha": "2026-12-04T11:15:54.000Z",
       "imagen": "",
       "tema": "Pastos"
-    },
-    {
-      "titulo": "El campo debe quedar al margen de la confrontación política",
-      "resumen": "Señor presidente, le propongo que conversemos sobre lo ocurrido en Valledupar y sobre lo que podemos hacer juntos. Empecemos por escuchar a los productores en ...",
-      "link": "https://diariolalibertad.com/2026/12/04/el-campo-debe-quedar-al-margen-de-la-confrontacion-politica/",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-04T10:54:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.lm3wVQ6wGhkLOaxGNgSJ6Q&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Índice de precios de los alimentos de la FAO",
@@ -734,6 +735,15 @@
       "fecha": "2026-12-03T23:33:19.000Z",
       "imagen": "",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "FEDEGÁN fortalece su presencia en las zonas rurales y acerca los servicios del Estado a lo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXBjM1ZzR081QVk3NlhfOEx6Y2lheW9QNlRzZ1dYNFJWM0pxUXBpWXBVdEo3T2lxODJLTjlMdXM4b2Z2bUFPQjZNcmZ2ZXhvT21xNC0yV0RoaG1vWF9zZndTdEpST2tSSnp2V3JIVG5EM284Z0U3V3lUTXFqcGMyV0Q3RzQzWXU3QjBId3FBSE91Nlg1STA2bENWNmpxcFI2WVhwaVB6dVJqQ1gwWWZoNmU1STg4VHU0WVFNVENvOGE?oc=5",
+      "medio": "HSB Noticias",
+      "fecha": "2026-12-03T23:31:20.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Pérdidas económicas afectan a ganaderos al no poder exportar a EU 500 reses mensuales",
@@ -842,15 +852,6 @@
       "fecha": "2026-12-03T18:30:22.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Mercado Ganadero de Muzo impulsa venta bovina directa",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODRDWFlHbkFRV0FjNTVsVzRqRVI4VDRvSDNLYTlEb0piTWtIeW9ZYVFjdXVvb3BfZGFQUnVxOVVrRFo4OWdmRFl3Z19fQzFlMUphUGY4aXo4bjNLYXd0M0p1SFd0bUN4Yy1BdWVwZjhwOXZ0LWxnNXVNWmU4Njl6MTRhLXdzTHdDX2RGaHpTcEZKV09mTUNWcG9ldkZUQQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-03T18:22:26.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
