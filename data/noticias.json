@@ -1,7 +1,36 @@
 {
-  "actualizado": "2026-12-07T01:23:32.228Z",
+  "actualizado": "2026-12-07T10:08:53.214Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ganado de levante arranca diciembre con precios al alza",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUVZaW5JM0ctRkl5ZEwtdjNWVXZsX1pJd3FsV0lEaHBVc3ItcGJ4Z0oxZTBJS1BoY0VoSUs3V1hYTlNXZGszX3k2RkNvTi12ZW5XMVNBdGhVT1FLQm5KeWJZdTk0cDFIUXUyM0ZVa0M5RU9oanF2Vm54Zmd6YmNCeU14ZGlSLVFpUnBmd3RUNEs1UFhpNmROLTJ0RUpNZw?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-07T07:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "PLANO TANGENTE",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40TFBHV0dWdjNaZkM5MF9iNGtEZmlrdEtvWGViaGhFa0hKRW1mQXNhVGltYjNZd1U2eC1meTZBeDFTT1NuNW5OZkdqREd2ZC1OMkZEeHdpSVRUSXhxZFFXWks0NTBrNXhHUXBITWMwZy3SAXBBVV95cUxONExQR1dHVnYzWmZDOTBfYjRrRGZpa3RLb1hlYmhoRWtISkVtZkFzYVRpbWIzWXdVNngtZnk2QXgxU09TbjVuTmZHakRHdmQtTjJGRHh3aUlUVEl4cWRRV1pLNDUwazV4R1FwSE1jMGct?oc=5",
+      "medio": "Diario Presente",
+      "fecha": "2026-12-07T06:05:00.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganadería en crisis: Precio bajo y altos costos golpean a los productores en la región oriente",
+      "resumen": "TIZIMÍN.— La ganadería de la región oriente cierra el año en medio de un panorama complicado, debido a los bajos precios del ganado, el incremento en los costos de producción y los efectos que ha ocas ...",
+      "link": "https://www.yucatan.com.mx/yucatan/2026/12/07/ganaderia-en-crisis-precio-bajo-y-altos-costos-golpean-a-los-productores-en-la-region-oriente.html",
+      "medio": "Diario de Yucatán",
+      "fecha": "2026-12-07T01:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT._EDPPKhNgn2Bo4b7kIP0pA&pid=News",
+      "tema": "Precios"
+    },
     {
       "titulo": "José Félix Lafaurie lanza advertencia sobre la polarización: “Al país lo fracturaron”",
       "resumen": "",
@@ -10,6 +39,16 @@
       "fecha": "2026-12-06T22:49:53.000Z",
       "imagen": "",
       "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ayacucho: Identifican becerros nacidos por inseminación artificial en Putacca",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTllZRVFvM25kTGRFMkdWeFBpc3BMaUtSakwta3QyVm1meWlrdi1wT1ZiVkhoTnVGWlNUWVZXT3NSMklIaFFTVmtnam4zR0xVNE10UnpNdWVsdE5sMlQ5Sk0wa2wxQ0lid2Vld2dEVlRpQW5IbmlXUVRiRjVaU2xySW15VHVpUkhXTUp5dEk0NU5EREs3ZDdaM1VzeEhqSFgxQWFj?oc=5",
+      "medio": "AGROPERÚ Informa",
+      "fecha": "2026-12-06T21:41:59.000Z",
+      "imagen": "",
+      "tema": "Pastos",
       "sinFoto": true
     },
     {
@@ -26,7 +65,7 @@
       "titulo": "Carniceros mantienen precios para generar ventas este diciembre",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY1F5bkhaUjBOdE5DR2hadThSeU9fNnM4a3N2MGlsdW9Rd1pfbjZOVjdXQ1Y1ZmpzQktHdFFjOVdmb2ZTdy1ZdHFYc1d0TkZJOXVLLTJiR0xTNWhLNVB6eUhSbzdKb1VWM2kyeWhscFFsYUh1NDZtbUdqTDJ6YXU2U2FfNmR0bldRaW1CTkN3Vk12eXJ4ZU9aMXVyLVJVTmVwM3JYZ2VLMFNxVG1vRHJaUzY5S2xCcTJ5MXYzMnBNbnExdw?oc=5",
-      "medio": "www.debate.com.mx",
+      "medio": "Debate",
       "fecha": "2026-12-06T18:35:39.000Z",
       "imagen": "",
       "tema": "Precios",
@@ -107,6 +146,15 @@
       "fecha": "2026-12-06T12:13:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sAtaDyZcV0291WUqUNAdSQ&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Primer contenedor de carne bovina colombiana salió hacia Chile",
+      "resumen": "MinAgricultura anunció en Córdoba el primer envío de carne bovina a Chile, que reabre ese mercado a la ganadería colombiana.",
+      "link": "https://larazon.co/primer-contenedor-de-carne-bovina-colombiana-hacia-chile/",
+      "medio": "LA RAZON.CO",
+      "fecha": "2026-12-06T11:42:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.J75vYAVTYD4MHkeZPZXXXA&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "\"Enemigos de la patria\": Cabal lanzó advertencia a De la Espriella por polémica con su marido",
@@ -521,8 +569,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-04T17:27:19.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Colombianos fueron aprehendidos en Carchi por presunta extorsión a ganaderos y agricultores.",
@@ -559,8 +606,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-04T14:11:04.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "MASTER LP: protección prolongada contra parásitos bovinos",
@@ -805,51 +851,6 @@
       "fecha": "2026-12-03T18:22:26.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Son 13 mil zootecnistas en Colombia: ¿quién los representa?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUQ0QlhhejZ5Y1paQ2N6YTN6YUFhdVBuN0RsQ00yeXRzdjd3Y1huVnQzYWs3Z3Z4eVlJSUVpOW0xSGJJVk9NNWl6UVJQVzFGWE5sM1RpeVE4dGRTSWdmX1ZEZzR5S2l5YmItZlBWQW5NQVh6LXJReXo5TnZGSDJCQzdQOE9LVW1kSWJwSUZ6M01hc1lQS3pZc2lWS0hfQW8?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-03T18:02:39.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Influenza equina: señales de alerta en caballos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXdaTzM1ZzNmQ3RaVzk2N1hFSjlrNjdqWS1ZYnJHNjFLam80c3QzdW1DcGI3RDNGbUZ6RFVIeENNbDFicDNWMWgtN3NITV9ZUW5BNno1VVpWQkdqQ3I1VlRiaEhmZHRaM1dYc2daaXc4NlZ5dGRHSHZBM1E4YjFDcTY0dWo3ZU9ldlc5Q2dyRFFTYlFWYzRFRnFma2JHNzRyUHRTenBrRkhvUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-03T17:01:23.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Precios pagados a productor en Chile superan a Uruguay, Estados Unidos y Nueva Zelandia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3B5eHJnM0VXeDFQSlVuQk41WERiT0EwSHNRSFRhVGNlX0dXd2p4NkV0eDJjVkZaYXlWOUNVZzhmZzNZZTlBbWk2SktzMXlkYzZJbjFWSjY1eU8tQVF4QmtDMFFvaHcxc2xTc3BhcE9HdGhxYU9GU2Z2WDBvTE9QUVlMZVY0X3dsbWZ2ZzU2bmY5NXFzeU9DSW5teHVQNDlmQlBRZ0RTREc2QzAzQ2JZelZrSFhMYnZReDRiTlVtNmt0OEFkc0pXZHJoYlVVdl90MmxKWkVCVW16UQ?oc=5",
-      "medio": "Diario Lechero",
-      "fecha": "2026-12-03T16:02:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "España sacrifica más de 3 mil bovinos por brucelosis: que no le pase a Colombia",
-      "resumen": "El sacrificio de 3.050 reses en España por brucelosis resalta la urgencia de vacunar en Colombia antes del 16 de diciembre de 2026.",
-      "link": "https://www.contextoganadero.com/articulo/espana-sacrifica-mas-de-3-mil-bovinos-por-brucelosis-que-no-le-pase-a-colombia",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-03T15:33:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.pv9Q-6jq5cMV8LzDOv64Cw&pid=News",
-      "tema": "Sanidad"
-    },
-    {
-      "titulo": "FEDEGÁN fortalece su presencia en las zonas rurales y acerca los servicios del Estado a lo",
-      "resumen": "La articulación entre los gremios ganaderos y las instituciones públicas se ha convertido en una herramienta fundamental para llevar servicios, asistencia técni ...",
-      "link": "https://www.diariodelsur.com.co/noticias/fedegan-fortalece-su-presencia-en-las-zonas-rurales-y-acerca-los-servicios-del-estado-a-lo",
-      "medio": "Diario del Sur",
-      "fecha": "2026-12-03T15:32:00.000Z",
-      "imagen": "https://gec.hsbnoticias.com/uploads/articles/4c190f3e-32d2-460b-b282-76043681257c.webp",
-      "tema": "Fedegán"
     }
   ]
 }
