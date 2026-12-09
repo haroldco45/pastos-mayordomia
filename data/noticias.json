@@ -1,16 +1,297 @@
 {
-  "actualizado": "2026-12-09T06:19:17.018Z",
+  "actualizado": "2026-12-09T21:29:56.587Z",
   "total": 90,
   "noticias": [
     {
-      "titulo": "Ganaderos del Tolima se recuperan de los incendios, pero alertan sobre extorsiones y abigeato durante diciembre",
+      "titulo": "Juez descarta desacato contra Fedegán tras cumplir fallo",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4weU1Id283akNFTDY2Nlh3Q29XOHFBakZsWDNmVjExU2UzOWRkOFBrUHpXb19GU0ZEc1dfRTJ6UzZKcDNkWFpMMWZJY3FaU0dELVJ3LWwtVERDTUVMdTFsdnV5Tzc1YVZCZW1HWTkzZw?oc=5",
-      "medio": "Don Tamalio",
-      "fecha": "2026-12-09T05:02:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1ZzZXB2MEhfdnZWVVJJRWN2Ql9iZGl4U2ZYdi1yb2ZaVmZwNnBLZTBuN0hvT1gtUmZvV2ljS2o3WmFKdlJvYzR0cTJBRlkzeW51VFBkZFE3UHNfQnBtUml2bzhaSXRMRDZCdWNsX2UxLVRlSjh0SFJWM1Z4UlNIdHpiT29xU3hhUEVKZnViUE03RVB0WUQ2eU5rRDdvNzQyWXV5NkxIVFdVS0cwY2VkWWRYbG8xbUlLN1ZobktoVERGeUVa?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T21:19:36.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Adiós a “Ximenita”: ciencia y calidez, su huella en Santander",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMW5hWXdfZjhUNHBJcEJFbDhoU0Ytakg0cEZCYWhRUHlsWGI3bVczTEVLb0xBTDkwUGlhd1RiNTZhRm52UE9RUl9IWmpDWE9TNktoaHU3WU4zM19FRHRDdlVFajJRU0l5SFJ1VnJ1VllBSlBQUmdMRVNmeEFZdGZ1bkN6MGZDbG92Y3JSZ1N6SF9HN183ZnJRYmhDSzUxY0hV?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T20:18:17.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Culiacán reportan aumento en el precio del becerro; cotizan hasta 80 pesos el kilo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObUxlUVdrV3JSd0NULXBjMzBLUEt3Y20tZXExMGVSYTdGa0dlSkFmcjdidW1uWE1WWG1tNE1fYl9Cank0SE95a2hHWUhCTEptQnlSWVNYVk5xVDVuc1hiUjU3OFQzaXlRN0FlWG1tMkpmaUZJRkxFYXJvd0tGU2lKNk1zTWVSek9Xa3VycmxJMlB6RkwtQkpjODlreWNWRmVUV3JIVHhNc1czUG15dTNGVHFCaC1PWDJjcHVmTXlZUlMtcHZBSDFjNkZNZzRSUXdHam90QnNVVl94c3Z1aE45azE2dzF3VGct?oc=5",
+      "medio": "Línea Directa Portal",
+      "fecha": "2026-12-09T19:03:24.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Comercio de ganado en Centro-Sur ligero el martes: 113 cabezas a 335,00 - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ1d4THpRZE9DVlU2MC1KSWg4M1IzNnVSaGhnV1VfTXM1TWhGemg4cVdlUGcyMUJvQTJTd19hVTk3SDByLWxocV9XY1p0SlhfNUdVS05YTVBYV20zazE2Y0tWd2hocDByaGxBcGo0WjU1aVM5Q04tSlhwWHVzVk9adk9TNDNXSzB6QmFPR0VUMmRTYVU?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-09T17:40:30.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Importaciones de carne presionan a la ganadería de Aguascalientes",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOUNNcFBKYnAyQVVHeVR2ZTdYRUdrUV9fTFlIX1Q3WU1uaExfZ0tLUlAwNEM3SFhQbEM4NC1VdGFvQy1USmxWU3hIbmNhb2lhOElacTRQTjRzX0dZUkpQRjBYRVhBY1QyRHA3NC1MMFR6YUVUR3RsQ25vWlhCMGw5RFhHNUdWMlc1eFZMM3JtX3I5VWswNmtIV3JHQQ?oc=5",
+      "medio": "Líder Empresarial",
+      "fecha": "2026-12-09T17:33:06.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Comercio de ganado en Nebraska, de ligero a moderado; precios en canal 10,00 más bajos - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRzV1UU55VmZoUWdwSzNELUt6aThtXzFvbkFkQjZTeFIxdFdNNHgyTU45Rllod3hwajJPVEJlVmVRQzBTMUtOcUprRGNqZkNzY1NJQUJQMjNUNUpTWkRiZlpYS2htVW9RVTh5OWh2dzd2U3VaakpRV1dPcWdpWXFCbWQtTTJjRFJrV2VxSGx2VDg1MXltbkdEa0FqYnh4MHl3RlFBRU1R?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-09T17:30:25.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Resultados récord para los productores ganaderos y dificultades en la industria frigorífica: Las dos caras de la coyuntura del sector cárnico uruguayo. Con Florencia Carriquiry (Exante)",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPNGQwUVktRms1WXpCQkxhdlE4NElFUzN6dExCdDNibFRhcDI4NV9xc0gtMllqd1B6V0IzSVdyY1p2NmUtUzIxaDUwMDctQmVkeVo5SVVNX0tKc0pOUXdxRzQxTzN4RlJTWlFFTzBHSWxaMDVULUZ6a2E2VlAyblV1N0NVWHJBdzBDQS1vRG5QQWt5cU51RUZiT08zR0p0OFpXWE5adV8tWmYxNU1YS3owcUk2RC14ZkJuZnBpRTdkYkwzajdfLV9rV3M4bHRETE5YMkFyMjBpcWl5QTdEZ0lpVGpOeHhDUGwyVG1yQ3AyOUUxRW9ub0c2eFpDOEtXVUh4RUhuNXlpQ0xPRGd3MmdhdFhyQllDdUlwNWxWOVBzMmh0T1NsQlh2LXV5OTJrVDZjLU4taTloVTZPZlNYZ3lsMzNObW51QWJPOWdvXzhpRG4?oc=5",
+      "medio": "Radiomundo En Perspectiva",
+      "fecha": "2026-12-09T16:56:11.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Embajada de EE. UU. reunió en Yopal a expertos para impulsar la ganadería de la Orinoquía",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkVXOXVoMGN3aFA0TlJoT1FmNHg1d0VQYS15MTF3aUozSXZlNVcyTUJfblZ1eWtDWEoyRjVzNVYySi1obDYtR29GVnZFeklPTXNYUVhndnNseUJWbUJRMWhOLWFFb2xsaWpCWXFUdklKUS1EY25icE1ZTTMwMlJwNFN1Tjl3ZHhBTTZybFBrY0h3SU1pRXJvdnBYdGNsWTd3RkdLc0RRQllMeHRXV3A1RzFTbm5JRk1rbXplSGdn?oc=5",
+      "medio": "Minuto30",
+      "fecha": "2026-12-09T16:21:52.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Exministro de Hacienda revela la millonaria suma que estaría pidiendo José Félix Lafaurie para renunciar a Fedegán",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWHA0bng0a3IwTGZCeHB6V3NNOGNLc0k5RHRCRVV6eEYtWFp1emtscWhRbVZjM3UxcC1CTXpnbFRlaFFsb0huSnM5T3FjMlJoMDdxWVN2bHNnU044d0FjSGxyOHZuOU03SmptcjRMT2o5cWZ4ZWo1MkNCcmFXYl83NUVzN2QyQlQ4UWJNUTFYc1FmeGxHRThYb2ZydjBSMVZXTnVtdjN2aTBMWDhSX25KTHRKaGR0WWlwNDBzbG1XUl9GeERrQzdndUowVWlCT3NtMXBHTmVWZkJ3Tkk5em4yN0lMLXNtcVBoU2wzQm5iNHRPY0tiQXFfOFRnM1hfd9IBgwJBVV95cUxQd1NFTldYM05Ndk9ZdDdoZWhNcENHX01FQmdhZHpQSHVkQkNPWUdlWVIxcnBKNFhFMXM5WFN4dGU5cVhxLXlJQzV5dm1iS3NadnZqX3RXbGYybEgyb09OUG9GcFNOeVFzeHJmNV9JVmEzbTU5cGFxVlh6bzVRS3FKcDBmRFNxR0V3QU1JVmROaEhuOUJrSTNxWk82eVp0Z0ZTMDU0djhVQWx4YjlaMDA1MTRhZGM0eEpYYTBPSHp2VUdRejNuTGp5dmdsa2hTWElPekk3aXVRc2Fmb2YxZXBfUWNjVldVa2ozNWZyX3l4YVRsbWdSeUR5WWllak1hQXNrVkJB?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-09T16:12:02.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Cuánto dinero mueve la exportación de ganado mexicano a Estados Unidos y qué cambiará el 10 de diciembre?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHlTSS05R095YTU3bXB6OUh5cmNpU3FKeXBsX3k5T2Q5OGR6VTlya2dqZVVUMDJFc21VcG9nTm4wcUZfZElqSnpDOGZaZ3BDNHdueUgyUURaeVROREU4Y1JNUHVqMEZLaEU1bUJUb1ZiaHJqbTZjdDFWX2NpcENYVEZjVWtqQ3ZreUF2UEVRTXp0cFRkUDEzamdzMFNYWmpFeVpkekV5WDhsWVFNZFVRUkFJdVNDVzJLeG15TzFsZHI5QVpJRGZldUJIVEs3M1ZWaUJwcQ?oc=5",
+      "medio": "Líder Empresarial",
+      "fecha": "2026-12-09T16:01:03.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Bombardeo al Clan del Golfo habría dejado hasta 12 muertos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3daNDMwenNQRVJXd3EybkxWTTQ2TUFqQ1h5VEI1OU13ck1VQXRZbHJ0ZFRsNm9qYnJGYnM0S0FyUXhCTHprM192YkhNQ3NHbUJYb0RlVXY3Z3RkNkR0WHdnRWV3R09PY0poSnpfMUJIUDhyeEdMQXQ2d2p2VEU5dVIxNFhFOHh1LWdtSXlkazhOX1YzTF9KNXdHcUVtQi1OcGc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T15:53:36.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Esta sería la millonaria bonificación que exigiría José Félix Lafaurie para dejar la presidencia de Fedegán: solo cuatro delegados lo apoyan",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUDQxRjZmd1l1RndBYnlvUGxnRVBnNkFpM1k4d1VyS0pXb1FIbDNuRzJJUUlfbnpzZXdPYTVqRVNBXy1vNEJlOGR6cVNFdGc5ZVF2U3hJc2NKckxaSzhvM2UyaWhtUlJ0V21VNlQ1U0NjVjQ5YV9DSkFhZ2dXcVQ2WXNNVF9ZUkNmV0JFaGFrbFd3b2pWQlk5UHQwRU40aXlDVFVWNjM1NkJRTGhQaTVnYXFRR1VERF9SUE1GZ21zejZYS3JWWi1jMU1MR083RWREajVWSUxDbmlEZFJvbENlenB5N2tHdExLS2ROdTBsTlNHblAtZ1h0Vl9MZmlITVZTSEhtN1hXdFVkOVlaYVVRMWJR0gGsAkFVX3lxTFBYVXdWT2dqYWFtTzhNdUE4aTkyZ1NWMVlCNVc3Q1dKX0xiTE00VnhQNzR2WXI5eDZxT1NpM3lrUXYzSWpOLVAtU2lITTBDNC0tdE56NjhlMnJlc1VMaWtpWnZrZGhFanVsZmtuUWdXOTF4M0pwdm1xRW1kcERORWE4QnlPU2RreG1xdW1UNndCVjJHdDNTRi1WMWVyQ1ZkUUtPX2FpVTkzY08zUlRaODhhcVNQMUZWR293S1VFNkRRUnp2ZkpwUHdDeHpMSUtCakpDLVhZcDVvcDJxc2U5X1c1ZlRHbE5iRnFYV3o4MktGUkk3X3F4QTUwbzBWbXBTZ3hhd0ZnejBjVkNQOGJYd01feFlkemZQWHV0NG1qN2dsRjMtZjJiT1VHTGlFVQ?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-09T15:47:47.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El número de productores lácteos de Gran Bretaña sigue cayendo mientras se acelera la consolidación",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejVYODVVSDdCS1RycjJRRzd4ZHE0aGZYV3hRWDBTMm9seGpuSWRnT2V0RDJMaUJLOHF3bnlYUDkzR3JUdmFiNElBVGdtTUpxLVhrMWh5Nzh2Z2hrcDUtN1ZaOENSTGhWVlBvQjdSMzJJaGtTc0tUM1ZKVUdUaklBeGhtSHM2dWd1d243UnJ4T0lDeWtGWU9YNExMMmM0WEJqWXZoRU5PSQ?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-09T15:32:15.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "22 años, 22 logros",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vSzdDSThoNUhKLUFZNTdMaU5ZVHMxNlg1cVdpaTNnb3hXUXJMdjluMzlGUV84eGhfem9uYlR1d2s2TGRpbXE5WTdEU21UelV5QklXQm4tYnB5eThfLUcySTNqUWY2WURGTDNz?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T15:22:14.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El sello ganadero que podría ser reconocido en 113 países",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzdEUTZhYTdNVGN1VFoxTms5VFhDRkNFdmVMYmpnWENTREJ3STRKWkJVMGtOaG5yNS1CWW1MajVzUml2MmVndGcwS0VBbTdYcDZwTHdKVGNDQ3NBWFhkVFdHWnc3emZTMFBqQkRWYUNLOGFRdV9UdndieFpLZTBhQmFZRTdvRVZpQlRYaU1NRUozRUt0UTNiV1NDTFZqY1d3?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T14:22:30.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Construir sobre lo construido en la ganadería colombiana",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kcWlmbEtBQl9VWkdKczdLNmFvY2ZMS043MDJpT3A1QnFnOEZDc3o2LVhPd0hMVHhiLVk4OVRTd1hTdmtYaFBtV1FmX1ZBVmdxRWxCT21WM0JrQWg5bWZkWXJ5dmJuaW02REkweWp1bnM2NllpRUZOMnhn?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T13:20:37.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alto desde 2023",
+      "resumen": "La inflación en Colombia volvió a acelerarse en noviembre de 2026 y evidenció las presiones que enfrentan los hogares para cubrir sus gastos básicos.",
+      "link": "https://www.elcolombiano.com/negocios/inflacion-colombia-sube-precios-alimentos-energia-CE44620882",
+      "medio": "El Colombiano",
+      "fecha": "2026-12-09T12:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.jzBqCnvDgNLSpV_v4sInLA&pid=News",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "José Félix Lafaurie desmiente que haya pedido US$1,5 millones como indemnización por su salida de Fedegán",
+      "resumen": "El dirigente gremial aseguró que no ha solicitado una compensación salarial ni ha sido notificado sobre esta.",
+      "link": "https://www.msn.com/es-co/noticias/otras/jos%C3%A9-f%C3%A9lix-lafaurie-desmiente-que-haya-pedido-us-15-millones-como-indemnizaci%C3%B3n-por-su-salida-de-fedeg%C3%A1n/ar-AA2jdKtB",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-09T12:05:53.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.f_Tv8sW5LkkZw-pvt2YzfA&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "¿Cuánto recibe José Félix Lafaurie por dirigir Fedegán? Radican solicitud para conocer su sueldo",
+      "resumen": "El precandidato a la Asamblea de Antioquia, Santiago Alvarán, radicó un derecho de petición para conocer la remuneración mensual del presidente ejecutivo de la federación.",
+      "link": "https://elpilon.com.co/general/cuanto-recibe-jose-felix-lafaurie-por-dirigir-fedegan-radican-solicitud-para-conocer-su-sueldo",
+      "medio": "El Pilón",
+      "fecha": "2026-12-09T12:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1rUDvfJ6jjMQ9To13WwOMg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "¿Descansamos de los cuatreros? Pero… ¿Dónde están?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmdJblNEMDdCWURla2RfWXRTZEVXMTU5RUR3WC13VFNoVUVGNV96U0RoNnhKVzh2dDNIREhyZ2tqZTU5Y1c2Y1hTbGdwektXZ0FybldSa0RuNXg0c3dsWVJzTEhXMzd4eDNYRkEzX0IxLXJtd0h2NUk1NDNrVnJUSG9FVGJSUFdkM0Zqc1Z5OA?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-09T12:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Precio de la leche a productor en Europa sube 3,2% en octubre, pero sigue 8,2% bajo el nivel de 2025",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNTlqTDJFeW5NOW93bGZhdkRUYjdNdmZMVzhBcmhTNENCalpKYnQzMkx2UkZOZnFQUWJLRHA5U05KOGhDOEJ4ZzZxcFkxWWxuclZUYUdmNHQyblY4d1IxMlRKVnBaSVZ3a3Foak5TdHg3elV0LVFiMjhSbEdXaFFsSzJBLWl3ZExNbGpIbUszNkU4Y1MzR2Qybl9DMXhwcmJFQ19Dbm1RREt5Vkhjd3d5R0hLODZNMThHa3d0cno0QS0yYy1rel8xeUpybTZsTE5QaEpZQjJ6NTlPUXhKcnp5YUZ5X01wVG1wZ3c4eDYxU1hNdzQ1NndxNlhMLWNvODNMQnFiT0pFQQ?oc=5",
+      "medio": "FEDELECHE F.G.",
+      "fecha": "2026-12-09T10:31:21.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gremios lecheros de EE.UU. respaldan a Colombia en solicitud de alivio arancelario",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOU9QMENNR2tQSlVIQUtKUmhmay1faVNxNGRWczBJYVJTMDNZb1RZRWx2bERCQTNzbHB5RFF4eWNBWWR5M3AxWHZFUXI1bXRmUkZCTUZod2FXUkVlRnR0Z3owWGdEbV91dGh2X3MyQjJxWXExTXNQblVlT3B4aXhxejJtYmlLVFNpeTA1aFFVcGJyM2FabURuRkVhempnejZhQnJpNHY2VmJkTkM3THNCSkVCZmJ6M0pHZE5Fb194U25KdzNQNUtSeENoaElaX3F2a3cycmZlY1JUMk5sdTRaeHEtM05rQXRPR3p3SEx0Q3QxUQ?oc=5",
+      "medio": "FEDELECHE F.G.",
+      "fecha": "2026-12-09T10:30:39.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Nariño reafirmaron su respaldo a Fedegán y pidieron transparencia y diálogo frente a tensiones con el Gobierno Nacional",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaDNOb2NtZ05EdGVpZ1liWVhYVDZ4ZkRUSVMxVHhwOG5SMWRGYlg4dUZCU3pnendpMWRQdTQ0QmNzMUhGekphTEJqS0F6d1doRU1BdFpLSDhKR0dDeFhEQ2xuN2xNTmhfTE0tNzNKOEdyTnNQaldBSThEMjlDZW1MWmkyODRGeUZ2QnRpa0JXLXZtUXBNWEJVWjFKVG5hM1pFVVplTmFaUXFYMVFMYXVKczBCcUd3QUpyLUZRbXdCU2drZlV2d194NHJ0WjBxSmFzU010NmRDVUV5ZXFVNmhxamc2alNDV0t4cVhjUndGMFNEQ2pLczVhYUR3?oc=5",
+      "medio": "informativo del guaico",
+      "fecha": "2026-12-09T10:29:32.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Cuánto vale dar un paso al costado? José Félix Lafaurie estaría pidiendo, presuntamente, más de 5 mil millones para renunciar a Fedegán",
+      "resumen": "Las versiones sobre una eventual salida de José Félix Lafaurie de la presidencia de Fedegán continúan generando reacciones. En medio de ese debate, el ...",
+      "link": "https://lalenguacaribe.co/2026/sin-categoria/cuanto-vale-dar-un-paso-al-costado-jose-felix-lafaurie-estaria-pidiendo-presuntamente-mas-de-5-mil-millones-para-renunciar-a-fedegan/",
+      "medio": "lalenguacaribe",
+      "fecha": "2026-12-09T10:28:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qb3AkFOANNRLw842a6M7Ow&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "16 de diciembre se cierra el segundo ciclo de vacunación contra la fiebre aftosa, y la brucelosis bovina",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRC1JTWM0b2RlNzhHMmlQb2pBNXBqMkhvZklBVmFFblozSUQzZ1pKdmpBNGw1c2duTVJDcFBncngwcFVOYlR1YnZ5N3B3Qjc4RXg3UzRUc1B2STlHQkFnVUQ5Z3BKd3N5LVFZejFVcUY2VFNrRXBLbkt2M1lobUlSTXdnNDNnSjV1WmY4LU13NWNQVVdCeTJqZVBjbnN1SEhITFc2YkE2Qk1WSVJTMVN5QXBBcVBPek9zTmJ1Qm1qSF9fY004WXhPcjhRWW1UNUgtUkpNUlltNDFyZUgtUTk5SVhjc3Q4bms?oc=5",
+      "medio": "PRENSA LIBRE CASANARE",
+      "fecha": "2026-12-09T10:13:51.000Z",
+      "imagen": "",
+      "tema": "Vacunación",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Lafaurie mete presión a Fedegán por su salida: revelan millonaria indemnización que pediría",
+      "resumen": "José Félix Lafaurie pediría el equivalente a 1,5 millones de dólares al salir de la presidencia de Fedegán, según reveló Darcy Quinn en La FM.",
+      "link": "https://www.pulzo.com/nacion/cuanto-pediria-jose-felix-lafaurie-indemnizacion-salir-fedegan-PP5375824",
+      "medio": "Pulzo",
+      "fecha": "2026-12-09T09:44:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.agXH0ZZzHAcIGD8fZSymSQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "La vacuna que sirve de pasaporte a la carne colombiana: así se protege el país de la aftosa",
+      "resumen": "El segundo ciclo de vacunación de vacunación, que cubre a más de 30 millones de bovinos y búfalos, termina este 16 de diciembre ...",
+      "link": "https://www.las2orillas.co/la-vacuna-que-sirve-de-pasaporte-a-la-carne-colombiana-asi-se-protege-el-pais-de-la-aftosa/",
+      "medio": "Las2orillas",
+      "fecha": "2026-12-09T09:10:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT._P9pg9PpXOnvBy2FCpYkxg&pid=News",
+      "tema": "Vacunación"
+    },
+    {
+      "titulo": "La millonaría indemnización que estaría pidiendo José Félix Lafaurie para abandonar la presidencia de Fedegán",
+      "resumen": "La polémica en torno a la presidencia de la Federación Colombiana de Ganaderos sigue dándo de qué hablar. Esta vez por la millonaría indemnización que estaría pidiendo José Félix Lafaurie para ...",
+      "link": "https://www.elpais.com.co/colombia/la-millonaria-indemnizacion-que-estaria-pidiendo-jose-felix-lafaurie-para-abandonar-la-presidencia-de-fedegan-0934.html",
+      "medio": "Diario El País",
+      "fecha": "2026-12-09T07:26:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.4lA1dlwloun4C4w_ezZZyg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "José Félix Lafaurie pediría US$1,5 millones de indemnización por su salida de la presidencia de Fedegán",
+      "resumen": "La junta directiva habría solicitado su renuncia y los abogados deberán determinar cuánto le corresponde por ley.",
+      "link": "https://www.portafolio.co/economia/agro/jose-felix-lafaurie-pediria-us-1-5-millones-de-indemnizacion-por-su-salida-de-la-presidencia-de-fedegan-507997",
+      "medio": "Portafolio",
+      "fecha": "2026-12-09T03:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.fw_VH9bGFgS-6SvT-vNUog&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Los que suenan para reemplazar a Lafaurie en Fedegán",
+      "resumen": "Luego de la petición de la Junta Directiva del Gremio de la renuncia del presidente de Fedegán comenzaron a sonar candidatos para suceder a José Félix Lafaurie.",
+      "link": "https://www.ecosdelcombeima.com/economia/nota-198970-los-que-suenan-para-reemplazar-lafaurie-en-fedegan",
+      "medio": "ECOS INTERACTIVA",
+      "fecha": "2026-12-09T01:40:00.000Z",
+      "imagen": "https://ecosdelcombeima.com/sites/default/files/2026-12/fedegan_1.jpg",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Crisis en Fedegán: Qué está en juego para la ganadería colombiana con la salida de Lafaurie",
@@ -18,6 +299,25 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUVNTlBudDdqM2U4SnExLVQxakZZSGZzR3JKaGlrNFhkTFdSb0NNeVBNc0F1cjZTdnp4NEQ2cjdlX0tXTERLVGNseGZyNE51NDBCdk9LekFqNUNpUGdrSGpNYkpqOV81d2dUV0tiSHhDS3FzOFdFTkpLRlh0THVqLWRwQmVqdDJubmNOMlFvVWV6allZNkFnZkJ5djR6ODBwUjF5UnU0WE9hcUxPUmJYMTZoaVZMc2c?oc=5",
       "medio": "Llanera.com",
       "fecha": "2026-12-09T00:34:52.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "José Félix Lafaurie habló sobre su posible salida de Fedegán tras conocerse carta de miembros de la Junta Directiva: 'Los liderazgos se ganan'",
+      "resumen": "El presidente ejecutivo de la organización precisó que 'cuando se ha servido bien, merece respeto el liderazgo'.",
+      "link": "https://www.eltiempo.com/economia/sectores/jose-felix-lafaurie-hablo-sobre-su-posible-salida-de-fedegan-tras-conocerse-carta-de-miembros-de-la-junta-directiva-los-liderazgos-se-ganan-3608054",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-08T23:52:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.03YngrHaYhQRtYbMoxnbSA&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Logros de José Félix Lafaurie tras 22 años en Fedegán",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ib0t3QWd2NGVqVlJjUDlhUUcyUGRDWjFnNE1xVEwtSDNidlk5dTJ6aVdyeC10cDllM2paX053eGV5VGVGb0h1R29nUWhKbWRsb3lDRWFIUjRIbmRjY1FSTWMzZllqLUdYVGxOemlEeVpmWjF1ZWtfblZB?oc=5",
+      "medio": "Estrella Digital Colombia",
+      "fecha": "2026-12-08T23:29:59.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -39,8 +339,7 @@
       "medio": "ELHERALDO.CO",
       "fecha": "2026-12-08T23:26:05.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Lafaurie, entre dos décadas de gestión ganadera y una disputa que sacude la dirección de Fedegán",
@@ -49,8 +348,7 @@
       "medio": "Diario La Libertad",
       "fecha": "2026-12-08T22:04:46.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Política y economía en el agro: retos del plan de Dangond",
@@ -59,8 +357,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-08T20:49:08.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "FEDEGAN : INSOSTENIBLE LAFAURIE!",
@@ -69,8 +366,16 @@
       "medio": "Diario La Libertad",
       "fecha": "2026-12-08T20:19:20.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "La millonaria indemnización que pide Lafaurie para dejar su puesto en Fedegán",
+      "resumen": "La salida de José Félix Lafaurie de la presidencia de Fedegán estaría acompañada de una nueva controversia: el monto de una posible indemnización que exigiría el dirigente gremial.",
+      "link": "https://www.lafm.com.co/politica/la-millonaria-indemnizacion-que-pide-lafaurie-para-dejar-su-puesto-en-fedegan-419617",
+      "medio": "La FM",
+      "fecha": "2026-12-08T19:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.6nHdmtczjSF5oNoPJIK4iQ&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Inactivo el lunes el comercio negociado de ganado en Iowa-Minnesota, 7 de diciembre de 2026 - Noticias y Estadísticas",
@@ -79,8 +384,7 @@
       "medio": "IndexBox",
       "fecha": "2026-12-08T18:11:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Inactivo el lunes el comercio negociado de ganado en Nebraska, 7 de diciembre de 2026 - Noticias y Estadísticas",
@@ -89,8 +393,7 @@
       "medio": "IndexBox",
       "fecha": "2026-12-08T18:02:27.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "USDA: comercio negociado de ganado en efectivo más ligero el 7 de diciembre de 2026 - Noticias y Estadísticas",
@@ -99,8 +402,7 @@
       "medio": "IndexBox",
       "fecha": "2026-12-08T18:02:07.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Lafaurie da por hecho que saldrá de Fedegán: empezó a publicar el balance de su gestión",
@@ -127,8 +429,25 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-08T14:27:30.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Ganaderos del Tolima se recuperan de los incendios, pero alertan sobre extorsiones y abigeato durante diciembre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4weU1Id283akNFTDY2Nlh3Q29XOHFBakZsWDNmVjExU2UzOWRkOFBrUHpXb19GU0ZEc1dfRTJ6UzZKcDNkWFpMMWZJY3FaU0dELVJ3LWwtVERDTUVMdTFsdnV5Tzc1YVZCZW1HWTkzZw?oc=5",
+      "medio": "Don Tamalio",
+      "fecha": "2026-12-08T14:20:23.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
+      "titulo": "Inflación en Colombia: estos son los alimentos que más subieron y bajaron de precio en 2026",
+      "resumen": "La inflación en Colombia superó el 6 % anual y los alimentos acumularon un incremento mayor. Estos son los productos que más cambiaron de precio.",
+      "link": "https://www.msn.com/es-co/noticias/otras/inflaci%C3%B3n-en-colombia-estos-son-los-alimentos-que-m%C3%A1s-subieron-y-bajaron-de-precio-en-2026/ar-AA2jbaJC",
+      "medio": "Valora Analitik on MSN",
+      "fecha": "2026-12-08T14:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.YM5FQDTfBJS17tBr6abUzQ&pid=News",
+      "tema": "Leche"
     },
     {
       "titulo": "La carne colombiana vuelve a Chile y apunta a conquistar nuevos mercados",
@@ -137,8 +456,7 @@
       "medio": "AgroLatam",
       "fecha": "2026-12-08T13:01:09.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Representante ganadero del Magdalena, uno de los que firmó la petición de renuncia de José Félix Lafaurie en Fedegán",
@@ -183,8 +501,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-12-08T11:34:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "La Junta de Fedegán podría cambiar a José Félix Lafaurie el 15 de diciembre: ya habría un nombre para reemplazarlo",
@@ -202,8 +519,7 @@
       "medio": "Periódico Zócalo",
       "fecha": "2026-12-08T10:00:09.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Junta directiva de Fedegán solicita la renuncia de José Félix Lafaurie en medio de divisiones internas y auditoría al gremio",
@@ -243,6 +559,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Mayoría de la junta directiva de Fedegán pide la renuncia a Lafaurie",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUUktaU41QjZ2X3BhUndzTmY3MjVJSzU1S2hmb2xPdXViaWo5YUEwVVVFTU1saW9ZYkZZMzd0X3NGX1FRQklvYXBxVGVfSnVaaFZSM0RET2l0WHRkR1pVcmpDZGh6ZVhVclI4emt0d2YzVmxBVEM0b2tER3doVV9PdjRUSFlJV2FrNlV3NkMzX0xwQnl0bGUwZ3pra3BkUjJhbHczMUlka0lWNmc?oc=5",
+      "medio": "El Nuevo Siglo",
+      "fecha": "2026-12-08T06:01:26.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Nueve directivos de Fedegán piden la renuncia de José Félix Lafaurie tras más de 22 años en el cargo",
       "resumen": "La continuidad de José Félix Lafaurie como presidente ejecutivo de la Federación Colombiana de Ganaderos (Fedegán) quedó en entredicho luego de que nueve de los 13 integrantes de la Junta Directiva le ...",
       "link": "https://cesarnoticias.co/nueve-directivos-de-fedegan-piden-la-renuncia-de-jose-felix-lafaurie-tras-mas-de-22-anos-en-el-cargo/",
@@ -258,8 +583,7 @@
       "medio": "Diario El Telégrafo",
       "fecha": "2026-12-08T03:01:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Las preguntas que dejan los ‘sexocontratos’ y las tensiones en Fedegán",
@@ -268,8 +592,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-12-08T02:26:46.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "“Ahora sí vamos a trabajar con Fedegán”: el ministro de Agricultura lanzó pulla tras petición de renuncia a José Félix Lafaurie",
@@ -278,8 +601,7 @@
       "medio": "Infobae",
       "fecha": "2026-12-08T02:14:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Pacto de Valledupar, Fedegán, Café y Política",
@@ -288,8 +610,16 @@
       "medio": "El Espectador",
       "fecha": "2026-12-08T02:05:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "La salida de José Félix Lafaurie de Fedegán es inminente: presidente de la Junta aseguró que “la decisión está casi que tomada”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLXNBZDYyamMwZnRybGVhUklIdUhQUlppTnI3ZzFoMEpMVzZhenRyMHo3aUUwdUR5QVkzc1BHcDFhR2tUNThLYlRNV1k4dWtEMi1rY1dGTm5VT2NfQ0NmUTg0QXBaWnVmMG5RYlRtT09QRTdjLXRPTlJnM05YaU9tSFlkUE9aT1ZjUzVYMkw2UDNpN1pTLWFoVlZvVUVROG9mYVRuQ01UV0M1MzNadTFNUFFEQm1pd2NBNWNYTHcweERoUS1xZ1dCczlhRU1Md2V1V2tucEVBeXR5ME52MDZiR1JoRmlVNmxXYm5FVXVqZ0R5TVZLWEVETmFXMWY4b1XSAYQCQVVfeXFMUGw5LUo2VENjWmZ6bEh2VTl4Wl9GbUtOMGpBdTA3eElBUFpnSk5UZmw1eDZra21lZjZ6Wk94eTNxM2NGdWU1V3lfOEdRNE5JTmZpMlNvSUFIM000UHVNd20wWkFRS0VoWndHX3hoY2VKODZ0eG1Ec01oNkZralZnNWFaVzR1ME4zdFR6UnlpZS1aVTN2SzQzdlJCTmFTYzdHTHdwa2NyM2s4YUpJQkxmV2lZNVVScFhBUWZTTDhiQjZCZkY2SXQ0bnpZZVBXa2Q1d3ZHWUd1QVpLd0JhWmRPVUNIdGt1b01fZ0ZDdUVxUDRyTGFvVnFONzVIZ1JqeVlPdDJrblk?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-07T23:36:54.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Congresistas cuestionan distanciamiento de De la Espriella en Fedegan y choque de Lafaurie",
@@ -317,8 +647,16 @@
       "medio": "Diario CAMBIO22",
       "fecha": "2026-12-07T22:27:15.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
+    },
+    {
+      "titulo": "Lafaurie tendría los días contados en Fedegán: ya hay fecha y posibles reemplazos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVdkWW5venhwMWtCRnItZ1Z3Z2NRZE96UHl4VnVaT1VuQXdqRTRKV3FJOHIzNGt3Wl95ZDJtcHRlX29tYk16Q1JDVlQwdFJVeFBna2M5RFg0b3p0ZXhFeFdvMU80LXAwNUdpaDV5V1BJb0dwUlRLYl95Rm1WbUlNVjlCSXNBUE9zSU1XVWZ6VzNqcHAyRUtDZmFvSHRoYkZFZkRnV1FWZ3lEbHlF0gGyAUFVX3lxTE9wcC1kS19GMEFFRFkzZlVjWFJfU3BOZ1diT2pjRnh4dFFrQ3U5d1NKQXNTeFZhczdoX3FPOU5xLWQyOWR2Y1JrY2x4clI0Rkphb2dwb1V0S1FTSWh3RjZ3R0UtVF9mWTNJMDhpUmc2bW9IVFl6SGlPcFdOdDRhTG1oV0RzbVFwS19TSnE1S1k2UWxzbmVXa29ySERxa2h6Y1o4YlZBSldpZzJZbF9Mb000aFE?oc=5",
+      "medio": "Pulzo",
+      "fecha": "2026-12-07T21:51:41.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Nueve integrantes de la Junta Directiva de Fedegán piden la renuncia de José Félix Lafaurie",
@@ -327,8 +665,7 @@
       "medio": "Risaraldahoy.com",
       "fecha": "2026-12-07T21:46:18.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "María Fernanda Cabal habla de petición de nueve directivos para que José Félix Lafaurie renuncie a Fedegán",
@@ -347,8 +684,7 @@
       "medio": "La Silla Vacía",
       "fecha": "2026-12-07T20:51:16.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Minagricultura reacciona a petición desde Fedegán para que José Félix Lafaurie renuncie",
@@ -357,8 +693,7 @@
       "medio": "Noticias Caracol",
       "fecha": "2026-12-07T20:45:10.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "La violencia sigue desafíando la ofensiva de De la Espriella",
@@ -367,8 +702,16 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-07T20:44:37.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "El 15 de diciembre se definirá el futuro de José Félix Lafaurie en la presidencia de Fedegán: ¿saldrá del cargo?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMFY1b2RUbkdFSVhlYTcxMGpQMElMMG5MbGdNUVk0SGxLWXkyQXd4YlRIMVluVzVxdTk1T1hLTGVRMkNoWktVbzJZZDVOZEJ6VDZaUUZpNEVPc1RZa0o3OHVRM0gyajZnYm11dVI3bnlVNUZ3M002Z0ZuelFSWlpwOTJwb0NEemVRbTlFQTE3UUtja3pqM0NjRzBhb1RFc2w1c1RNYUhOdzN4YUEtOENmTERsdngycVlQdl8tbDVJUWhPU0RGOS1MUzZlWUIwTWVfUGxjdnNOeGJuT240eVBpMVFuYmliNlc3WGfSAe8BQVVfeXFMUFZxZnkxTmc0RkdBcXN2aUdyaUc0X1dFZTIxSVRuT0ZCODE1VExzM0U4MzMzZV9FNmd4VGhBS25QVFljbmpNMUVLSnEzaE1SRlhUYk1KeXN1cDQ0OEd3cUItR0w3LTZmN1BYYTBqNWZYOTNGbDVIQzZDYXBSU011eTViSlNXVktkNkxuSXhNR0dGTEZqN0lORkpDc3dtcW02UkJERVFRNjdPdGdxakVCTldQV0FfZ2RseWc1Sl9CTENIeC1VQ0xYWkROeThhdFpVU2VkRVRTbkxkTk9lMGgwTVpVS0UzYUVLZmVjY0dFOHM?oc=5",
+      "medio": "El País",
+      "fecha": "2026-12-07T20:40:36.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Crisis ahoga a ganaderos",
@@ -495,348 +838,6 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlFtRE1zRWNldGhtRWV5U0NCTWI2THFCa2psc1JTakFZNUtVSkJoMU5qWnVmR2tzbnVoTXVPRWltUk5GWmZHZFVrVDk0STRHVG9MRXpyYlBtQUVhTVpfb3M4LXgwc2UwcExtNzlIN3l5b2xhN1BuTTk5dHo1ZHZvZ3JyckhLc1NjaHBXVUxTazZjQ081d0VOQlRacXJKbG9wQWRxLVhHczR5dkVxeFYzRk5tdWNSZEp5WVcxVDZCbHVmQ2Jrb0VaOA?oc=5",
       "medio": "Ecos del Combeima",
       "fecha": "2026-12-07T17:40:13.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Colombia reabre exportación de carne bovina a Chile con salida del primer contenedor",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdXZON0xhSnpmOVhhX2hUM1oycFpCU0xiRENEODB6LV8xNjEwVFV6YlpiaHExMTM4U1JIM0dMWlJiZVdBYnNJdWprdmxPSEc1X1hZRmFaSmk0Z0R3WDAxRTgwY29jNDdrN2pBbEVyY1lZcFYyTm9HeHRaaDE3TF9kRXc0NHlpT0JxZzFVcVBzelJhREthTzBHaDRnall0UWhjbEsweUFtcDFWbkZTcUtCSnphTQ?oc=5",
-      "medio": "BusinessCol.com",
-      "fecha": "2026-12-07T17:33:44.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Mayoría de la junta directiva de Fedegán pide la renuncia de José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOVNaTVdMMmVWc2FENzY0aEVHQmdXSkNhbHZVcTNQY0hUc0daVUQ2dlNHVVh0emNMWWlwMnI1Y3NTN3NLR3VsM0ROSTI0cGJYal9pWHFKYVBzdklOLW9zN3h6SC1YZXFJbXg0M2dBVmVYbGw0dUlvbE9ISGxralhfNi12MjFGbW05RW80amFfUXjSAZABQVVfeXFMUHRyTC1xNWswS2tPQkxuekNzdHAtVi1Temh4RWZBTXlKbl9lYVJ0aFdjaVpkbldLNm5Qb2NTUklBVFU2c3VGa2lqTTBPekc4T19hR3RlcmpodDRPYk51dXRwajRKSmstM2hTSlNEMTVwMkJTVGdKS3ZxdkpVNWhZbjU5cmRaSUF4WUNjeEg5ZEY3?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-12-07T17:15:04.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "XM advierte riesgo en el suministro de energía en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY05Hbkp3SWZ3TW5kNThoclo0SFd2VkxHSUR5dXNIbWltRl80ODRvYmdSS1lLYVEta3pXaW5HeUl3dE5Rd1pWYWIycEtQMFJDWFdMMm1ucEVZNUJMdW5Tck5PMGtHanVmTVB3WnlrN3ZtZ09XeTJTVFQyWHR1MVhNajNrOUZmUjZWSTBjUktPOEtYSHNsUWVHUU9XWlJ5cjdmWWc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T16:54:32.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Capitales con mayor riesgo de incendios en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDZaVHpkaGt4UlJDalN3UlRzM05yR3M5Mlo3OEZfSHBCN1phUTdvM3R0N0tzeFhGWTEwdnVfbjF1MkxKVU9tQklrWHlSTDJaNkphVktqYzl0QUVtQ2VJQzE3VDZkNDI3bDNCaWtPTEtoN1cza3hkUXRQZ2tGSzhYY2s2M2pEZUlNaFh3cFRRWXBzdS0zS09IVg?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T16:52:34.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Nueve directivos de Fedegán piden la renuncia de José Félix Lafaurie en medio de tensiones internas por polémica con Iván Cepeda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTVJPVTE3RFE3Z2tLcWd1Zmt5ZXgtNmFYaWdScno1QmtYaS1QRkRxcWxSOUNRS0M1bW9NQndWV2EwazFEQjVHUlIwT2xkdHBtQlZqeV9OaDRhUTRJa0tNQ1lOczczLXA5Qnd1Z1dtZ2JYNW8tRlM0UUViLWhOdGh3enFFWDRQZEt6a21aQVVqU2FXSDdfcUdGWjF5RTl5LVRnQnFGeGxwVUhEWG02eFdlcEZEbmE0RlRMQ2tXcnAwM1l2QXRPSDNSWnFudEllZ3YxYVdPREZic1o5Y3A4Qzl1S25abHNmSG1wRy1Z?oc=5",
-      "medio": "Focus Noticias",
-      "fecha": "2026-12-07T16:47:34.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "La solicitud de los integrantes de la junta directiva de Fedegán se produjo tras la controversia con el Gobierno, que comenzó con una discusión con el ministro de Ambiente y continuó con las críticas del presidente por la presencia de Iván Cepeda en un congreso en Valledupar",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMl9yRXE3WGtYYVlic3pKRGg5V3lZNVUwdTJ4QVBHTmhUeVNPR2RVc0thelBCcnQ5cU1jdTZtOU9oTFlKd1dDb285Z1NrMFZ5Mkt4XzFLRFZJbDRDdFJISWl5cUFwOEJyN18tYlduTlZRMGpPbzM0WVFhNFI5UGVoRDZhOS1RQm9PNzhuV1BFWjBteFBBMVQ4VTVzVFhnQi1TZXNxLU41WXFmNlN0TU1uS0ZsVnBudHgxV3pteW5nMHJQY1NrZ013cGdaYTJXTlJJRWtTa2ZZNlNLWjZpZWcyRVA5UWpBUQ?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-12-07T16:45:21.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Congreso debate futuro de la dirigencia en Fedegán tras distanciamiento entre Abelardo de la Espriella y José Félix Lafaurie",
-      "resumen": "Crisis en Fedegán: piden la renuncia de José Félix Lafaurie tras tensiones con Abelardo de la Espriella y el Gobierno. Detalles aquí.",
-      "link": "https://www.pulzo.com/nacion/renuncia-de-jose-felix-lafaurie-en-fedegan-debate-en-el-congreso-y-tension-gobierno-gremios-colombia-PP5374717A",
-      "medio": "Pulzo",
-      "fecha": "2026-12-07T16:45:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Oyakh3umcddwP5hEOMExLA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Pidieron la renuncia de José Félix Lafaurie como presidente de Fedegán: esta es la carta que le enviaron nueve integrantes de la junta directiva",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRGJvYjVnc1E0U1BWUHhDLWtRc3hGa1JhR29lRjRYQU5CZ2R1ZjlJVV82VzllV0RseDVfX0tBeFNqc0dfejBtTk9mdW5iQVRNd2cwWVp0QUpIRlRfaUxmTG81WGZYcTNEY0w3b29WSUVybmhRN0twWExSMWVTTFlOYVNfa0REcUlESmxEcUxueWNzNGJOVGs4RWNKT051eVZBZnJqTTZtc0x2MlB1TEtWdzllRjhiYnJRSkxmbzdXWS11UnNWdHdFVHdrYU9HOU1icHR1X1I2R2NsM01Kc0N2YVpEVmFHZFBreF9zdVFnTF9PMUpfcTBCTkNNUlVUSUxqald1R01MTTJqNjhWRk94VWlUeUtxMGPSAbICQVVfeXFMTndGekM2OThsdWNFdEpGUDdVaktVcnRPSUZNVlBHUGRSbTduUzN1ZWVuSEMwOHNpbGQ2RnJEMmNOMXk1YUJhZ19ESkR5Q0RoZ1h5a1VjdHQ0QjFSTENoSnVtUHY5SGhNcVdpWEk0TUJ2cTVuTUswY3VjRHJUemsyRnIzdk1EamQ1QWRlU2hYZEVZNTEwNkpNelpDb1lBSC1JQTdNZncxU0xJak9NOElGZ09yNlR0YmUzNnluMTVZOWQ1MkhESTZKXzBZU09sbjlzeEVobzlQSGtxUTN4Mk1fb2dDdlBoUmx4c2NUS3V6VXZYNFJuN3h0RFcwSUVXVGRlUTNrRDQ2WlJOajdoUjF5Wkllb3JMVHF5eG1JUk5HVnJVQ1o3Yms2Ym9RUTNaaS1KM21R?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-07T16:45:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Directivos de Fedegán piden la renuncia de José Félix Lafaurie tras el choque con el Gobierno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0Q3eXpXU19YRzZPeTAzQXhjaVVLdEIyZTBOaXR2MjItT3UtLVZJWFBZdWpMd1VhVk0xQ2Y4eHc4bWhvNGJFRWlTX3VmMzF5c1EtUG52MTZhY00wS1IwbHBkbjN2bEVSNWpqa3dFRDJubTJSXy1QRzJyYk4td2MtdTJ1RDBNUkw3X09EekctSlVWRDVmWDQ2ZHZ1UTNlWFBaNTVDYnQ0UENBRE5vRHRySk9oTXJMam5DcFR3?oc=5",
-      "medio": "El Expreso",
-      "fecha": "2026-12-07T16:45:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Golpes al corazón del crimen: caen cabecillas y cargamentos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUVFJclE1c0ZmSWZZa1JBTGlzajVDUTdESk5rTkhMN0ZJeGJNVkNmNHFDRllXUTdvb0J5WEhJYnRCOHBoZlJRSWVidDZiaGltNExHN0RIT3Jyb2xFUkJEekZZREEzOFN0TUlMaTFvcmZhMDkyQkw4cG80YXktTkwxdHlCSzFEMFFtTXFOLW1JSXZNR05WVzZDbXhHU0pOS05Qenc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T16:25:50.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Se acaba la era Lafaurie en Fedegán? Nueve directivos le piden renunciar",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXhqUmdnVzY4WGd6bmNDNjRUZFBJUHZnRWJBSzZ0WEJ0bDJWbi1JSVRQbW1fWlZGNEx3eUNUX25kX2xYTUpsanFQY1F4cF9VRkkwV3ZFSXhnRTBCQVBJamplYkF3NUF6bWFjRy0zcWx4WTFYYnlBM1g1dUkyZHc3ZHZOOF9zTGhmM3M0ZkhfNk9lbi1COVkxSDZ4eURGckt4VmtLRlRhSQ?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-12-07T16:20:48.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "“Ahora sí vamos a trabajar con Fedegán”: ministro de Agricultura tras petición de renuncia a José Félix Lafaurie | El Colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZTJuSGZYR1J6TzVfa0Q4VUU4RHFfSTQ4VHJDdHI5RG02YjMzSmNoLVpKVWx3V1d0VnVxMXJlMTBiV3dGTndiM3Y5aG5VWnVPcVl1WHBVd3Q4NEtmSnpEVVdxcENDYmxxaV8wbGlqZExJTmhxLVNucE52RlRYbTJxNDZ2OWR6NEZWSUM4bHdJUE52MkVaRjN6RUJsbE9yRENMaEN2RVBON0NsVENkaktheHo2bDhTd0hPeVZoSXM3WVlqZ9IBxwFBVV95cUxQVzFtUi1jYXZYVUxRN0R2WGZYQTRZNl8xWXQwYTNKYy10b1B1enZvV2xrVV8wUkxKb0RhYW1mSGpwc3BQV3ZnR2htbi0tSkZkTjZEZHc1VDFsbl9RdTM1d0xLZG9PRFo0QTY5VzlhbE5pcC1QVENDWkdNZ3dNd19IdXdlcVNpX1QtemNaNjhnZ1BKNWVDOWZZdnZiYmFsMFdtWkZOSWtjdktSeEZSbHBBU3JoaDJhODktd3BfcHBTTXpWam5Mc05V?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-07T16:15:25.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "“Ahora sí vamos a trabajar duro y parejo”: MinAgricultura a la Junta Directiva de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWR2Q1I1ZW1sbW9WYlpzWlY1VFZLdXFXQXlLc3lrT0ptN2lfSG52TWNVbzI0SXIydFVMNGRQNXlxcnpRTkZZa05rTlVaQXFQR1BJRzh6RDV0azZPYUs1Y2xTUnQ3OExqMGdSSVFhUW5GQ19SRWUyNDBlZW4yaVVqc2tTRjdoV0FxeG85aUFSMjlpRHVsUERZRDVodzJ4Y0JqQmo0S3JNUWhfQWJuZzY3aWxmbkc5MElTTVluOW5R0gHSAUFVX3lxTFBDZGg4dmYxSGJDeTdZYVA5ZVpsSEdwbDkwOE5BY3ZscGwtZ3pfcUg2SXFrVVAyeUs0Smo2b25hSDkyTnZrazRFN1Bra1NsTW1MX281NGpjdzVGVjVsZlJqaE5vdDlCMlhKdmp5M3Z6NWcxd3haTW5LQTlRaWpBc1JHamgtWWswcWY5UFd3OUNRUWJEVGxRY3RNOVBmcTdhZzQycnF5YWJWY2hGNWxnNy0zMHVGMXdiYnZSZTZRRnVYd1FMQi0tT3haQWVHTXlIVzlLZw?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-07T16:11:02.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Crece la presión sobre Lafaurie: miembros de la Junta Directiva Fedegán piden su salida",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSG5iR1NmMWo1SVl5Mm1EaDAtc2NMbDV3Qi05T3ZmX2V4a0hvVUQtZFJZYWN5aDhwRUJBU2ZRTWFDbWkzQkxabklNY2JLeGNpaXVZVTI5bVl0Zi02cW9iUlFPMnlObGc0T0lzRklsZE5VR1F6MkJIdEo4TDhhazlCcl96eGlnUlB2RUlYbXRYeTRDZE5Kb200NWpvcy1QV0p1OFQzUXItN05NNDBYaVRRVTlaWTJ0MmhTY0tTQzBUZXJ5WWfSAdcBQVVfeXFMTTBya0hpSHFKLWtHYkJQU194Qk5OSzN0SGUzeE9ZQldORkFTM2Njc1BON3dId28xUDJyaXlkUmxKT3FzalN5NG1tLTI3dExFVHJ3c2NFUmxxVzdVZTNtZThRcUpaa3Z4YWVxdzBCNE92RzBCdnpqaUwyS1dRcHZ2U3d1MjdXS1FyWFV4akU2MmVjbThxaEU2bFBTRHprS3J3UURGODNMVWUwTWV4cFVGUVl3SnFxSUs0aEhBbTltaE1ZVnRpTi05MF9vamRBTWhiVjM5QTFYcTg?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-12-07T16:03:16.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "José Félix Lafaurie, el líder gremial al que buscan sacar tras 22 años al frente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNFphTkx3QXhMTXJqQUttbHdoSVJMbWlSSWcxbmxPQk1LRDBnaGRKV21yTEcwQWFOR3QwVVNsNmJTeTBFeWhSdEdxRTV4ZzJJZDRZbm5ORFU1TWFTc1JuSlRaZV9lQ2VqWXBfYUdHVktlNUdyajBzZnd1akNlMU1HQlluYXNDbk9hSWRBYnNLRFR0ME1GakVEcFl4aFc1UDhrOTNTQzhJOUxyOXJmWXB6eEpFc2dMNFBuZjVOcTlReDg3QlpQYXlEVzlOb0Y2Uk1RVVl3cEh6bTTSAd4BQVVfeXFMT1ZFQVV5MDNoUUktcGswQ1VNMUxTYVdGMWNuU0NkWkNiejVOTFFibWpmZnJjX19nRXBGWkk2bnJNcVgzZl8zZTR2WUNScHlrTi1MN0Y3R2ZRS3ozRjVqTTdDeFRvb1RON2xjb19FakY2M29BR1pIY3hpWGxTWnlXeGNabmpmdjl2blNnOXQtU3dybzk3RjhLam9Ta3BrcTYxWlh5TmZiaEp6U3ZqVjQ0c1VYMFdlOXExUFRxejk1Rk9zV2xKTzJlSUdQbXpLWDREOXlFQ05WMXhWbGZxUDF3?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-07T16:01:18.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "La mayoría de la junta directiva de Fedegán exige la renuncia de José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVk9QemN6SlpBZnZzaWlnQURIX3E1aXJUZTF5eV8tZTNzbEhneEtSYloyc1U5V2c1a09JR1hBQzlZcnRaUklYY211V2ZWd1ZzRzRTS1VHRDBaQXVkdVZoQ0RVbXU2S3l6aXVPTDE0Tmt3UDRBUENMV3h4SmpLdG5DZWxDOFVCdFVJUjZVMmtPblJUWUZmZWhrTE9jS2txOGdNYnRnNzhEOW5GcF9uZlVXMl9BQW1xMV9xVTN0Vmtxdk5PQQ?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-07T15:53:13.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Crisis en Fedegán: Mayoría de la junta directiva solicita la renuncia de José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVpMYS16YmxodGhZNXhQVXA0X21nWEZBTUJ0MDZETXJGcXA5bVo0ME9NVHoyLTJXMmtsaWprdDliUzZ2WHpzSGM4ZkNpaGtCZGw3aHJsaHBIQjBVQTZiU2RuaC1ZZHdXUGM2M3FZOEt0UU5vT1RJRjc2LXJTWjYwcm1zY0lSTUZXa1BtZHBzNlhqLVR6UVFHSVNudERKd1JvLXdMcTV5eFZKZ0lXcVRYMmZ4TGVVSnFUY1h6alpLRTg3ckE?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-07T15:47:22.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "El negocio de las velas se enciende con la temporada navideña",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVgyVGFIVW9LT3hSZmEwa28zb2RQN2tEdTNJVTdVaExER0g5Ymx5TlhVUnZ5UTNiYng3RVlUYUhEX2JqaGFoaHVNaDJjczRkM19ZOWtmRWItekJiUjd1QzFYZVl1blg4N2tpX19TR09iR3QwTXBFdklsSXZfczdhZHpyQTlEM2gzWGJiZ1RvX1UteHluUC1hZ05tSG1tYTZaRVJNYnZB?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T15:43:45.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Nueve miembros de la Junta Directiva de Fedegán piden la ren",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZVdmM1pnYndTS2R0eHpLSXV0dG1BWF83UWZwNnQxcVBNZmlrODZHZ3Zvdkp0S2V6Wl9SZWZHd3NSM3ZaT0JfUmJWajFtY05kTFJQalN6RHo2NUxkTGk5SVhMN051QTVnVl9iaFF4T002SVZRbnNtLTdGb3BIR2dEZGE5YzlxZ1FEUU40MnFrdnVjUU9GOVBfRzNLMW1EOGJCNVdvS0d2MHI2RkFXX3dmT2ttc3RzY1VkLXB1YTM0N0pJOHJTTml4OElKOA?oc=5",
-      "medio": "Diario del Cauca",
-      "fecha": "2026-12-07T15:38:55.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Día de las Velitas: la historia detrás del 7 de diciembre",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1A0d0QzLTVoWHltaHRZUXB2OG1sQmVYQUszcW1QbEZSWlFCQWdIOXV2WmpXaGQ3a2xYMkFFdlo0RHNsZlF0TVY0NzJxZWtMWWpDTjB1UU1NOGhWdFNkWWxEekN0MG1POS1xVFZJNHZ6S2V6Q296YU9ZZHZxNTJpRGhnZ0lIMFoyTDFMZHRnOTA1Y1MwbThzTGV2dUYtMWc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T15:38:10.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "La mayoría de la junta directiva de Fedegán pide la renuncia de José Félix Lafaurie tras las tensiones con el Gobierno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWXZXSFF1V3docFpadl94RHhPZHgzek92UzVqaUlrX1NPUThIN0IyNnBxQVo3OGhkbVk0YnJqRHhmYVBpX3RNT0loYjgxN3FRMmxGN2RoQk5zNURpdlp5X1U0VllfTlZ5cFpvcDNNU29JVWlfZTNZckdlUWpzekhDdTZhdThVUXFGalRuR2FUTzRXdW9ZY1hIeGo3Qk16ODlEOHFLdWs1YWplZUtINjBlcG5oYnAyN3UyQ3NuS1l3OU9jb0FzODhBNzU5UXFvMVU3MktxMXpWV2ZrMzRfeDZra1NnZXF5VHoxYkNYbmFzLUVMRWFmdHJENlZOTG5zQ1HSAZMCQVVfeXFMT09BVXYzZGhId2c3Vi1zb0hXUTBBdG5ad0ZPVlR0eFBYemtjU2RsamVLbm0wMnF5dlBRV0lfS0oyMnBiOHRuSHhZZjRtTjk4a1VPaENBTUxXaFJsV2xUNWl5SUQyWUpkekZfZ21BNVB5eDhtR1ZTdXFBM3RxanB2QUlST0Zka2lWTUFLZVk4Z29nWEVmV2FfOEpGUXJxblJXNXFWMUF5NDMtclZib193dDByaFZoY0xEVVYwb1hHUGlKU2U1c0U4N1dneW1LUHZyNXZfVS1DbWtwbldMODZYVkFzMU5iY3pUanM5bnc0Q0xXbW96ZmlmbGsyZXViVUE1Rk9xNlp1S2I0Rkt2eEFncVdFVmc?oc=5",
-      "medio": "EL PAÍS",
-      "fecha": "2026-12-07T15:36:45.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Juanes y Carlos Vives convierten la actualidad en parranda",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1MxX24tX18xLTlxZ1FRMDd5NEwwcWFGVUM2OUw3bDJXOGFYM0tsSUtxX1MxMWFKeVQ2V0pyd05uNk0yQnZIeEpLQlJNemxWZjgwMEtxOEIwdDVrZDN2NmtIcGhMMjFJd2lSbnhpb29pQ0gtXzM0cXhZekViTlVaWEIzVmpxc1JKbFRxeVlIN3Q0UkpJeV9DZVNLRE1FVGsyeFE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T15:34:26.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Japón y China, en la mira: Gobierno Nacional busca nuevos destinos para el ganado colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc3JTTFFsVG50UGQyTzRVa3V5YlVvaUxpUGdPVllfUDhzWU9mRWhud2V6ZEZfckJ2MFM5eDFfUWdNT1FYVVlteWlmekh3LV96NlpBNkR6eDA4STNHemhlUkFXZkU0eEppOS1sdWVwTlpRT0t0UWRFam9Nb3Rxd0FiNWU3SFVGeUtFd0pBd2FERUhncUdtOFA4UklXYjBhbExmT1BHRW9SUkdrc1F5WV9V?oc=5",
-      "medio": "LA RAZÓN.CO",
-      "fecha": "2026-12-07T15:32:01.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Este regalo de navidad puede cambiar el futuro de 20 familias",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRGwzNEpOSEpnQktHNUZ6am9kVTBvQ1hrU2Fvd0Q2M1hZYlNlbV9zTS1zblJUSVlndWlMVVo3RkpnaW5ybE43dC1idUhwUVhBSnM2STBpdjBsTElXM3Q4bFNrX1k5OGV4X0RpX3h1T3Z5cGkzZ0paMG03cjQxdmd3MTJEdjUwTkhnaC01cG15dVBTeE1hUVZLQVpqV2daRklGSVNGc0Rn?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T15:25:14.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Nueve integrantes de Fedegán solicitan un cambio en la presidencia de José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdzhuMzZhcnRoUXpKRkJtaEVlb1ZtQks3a2JiZUlJS2ZQYlRnV2JWLVRWcTRrSUE1VmJMODJCLUk3VjdmQndTdmJYQXB3YlMwbGRIQzBOYjdrTlFMbl9xb1NPU3luLThLZkhXTm9CclE2dVZBUWE0NFY2WHZTSXl3eUVhUGdIeGJha3h6TWsxTW1SSF93ZUEwN2xadnJtZGxoZ2dqWERYSDRTMGNVOHEtUTNGRk90MnZGalphclFvY24tMm40cU1ZdjBUdFN0cEFXcTl6NkZSWQ?oc=5",
-      "medio": "Crónica del Quindio",
-      "fecha": "2026-12-07T15:24:42.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Miembros de directiva de Fedegán piden la renuncia de José Félix Lafaurie luego de choque con el Gobierno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQczVOZk1BUFBKbmxkT2R6aGRyU3pkU0RSNnVMQkNaMWFNTWFLeFUyRmw4cC1LTWRubnpjYmNzMFJEM3Q0bFJVQ2h4NTZDSUZlbXVNZmNNNURDbWZYaC04WU5USFBMV2c1c2laMGg5NFRCVEc5QkNXNFFSWmhnbzZvaFhnWDVVWVpXUGVkTURCM3Z0eV9fM0dPVmt4RldzdEJJV2lZdzU5cFRoQzIzcV9HdkNqU0U5d0JkTUNIVkxFd2NISjN3UElJZjQ4OXBMNjJTRHhjOUE4a1BweEVGbGVjRzh4UVVBSnhTQlp6cnF0NWJBMnNJcEQ5R0FEcUo?oc=5",
-      "medio": "El País – Cali",
-      "fecha": "2026-12-07T15:17:06.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Miembros de la junta directiva de Fedegán solicitan la renuncia de José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGdxbzZGQ3pQS2hBYVNqcU5OUy14MjRBQXQzamRoUnhjS2R4dmxWbGZhdWk3dE13YUJRRU5qNW5IN3FNZHowemxUeTNIT2VjcDc0WGhUakI5UWdCOC15NFY3REVWQkFtQ2hsdVphLTdwclBUemZHNnA2VC1raWp0YjJrZE44TzF5cmhSUmNYUzBjY29yWDd1UWFKbDVzTFRDbkViYWpzeS0wb1JMVXM4R0hTV0paQW0tYmFta2JROXJaUm00S1JFQUpPOTBvWWM1UnRiTVJKUG03TnQxM0E?oc=5",
-      "medio": "cablenoticias",
-      "fecha": "2026-12-07T15:10:37.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "“La ganadería necesita unidad, respeto y gremios fuertes”: Sagan",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd09tZ3lkeVZjLUdUUlVuUGQ2Q05fZ0VjeTdXVlBMWTVkbXVDWEY1d3o4emtNVWxsMEVwdG45bmhxOE5HZ1JHOVd1VEVfckgyZFR1MHRJQmNIeXFoYXFkT204dHp3elhEV2VCMnM5WjJRUk9ncDJjNkYzNVJVakxYOEFlZDVJeVBqc1FCZUtfTE5OY1JBRDdNdUtrR2lUYTVKbkR6VA?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-07T14:57:27.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Adiós a Lafaurie? Piden la salida del líder ganadero",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON08xUzMxNlNSYmVvYUdZR3ZVR3RJNWhPLWtMX3k5MDhMemo0N0dsRXhzeVJlVEdpN2J6LUx4aDFPdFNNN0Y1aTBfc0R6c25yLWxIelFOTmVxV3hIWkRxN1lKVlRrMUotSUh3UXFaMC16cV80M3N3aVJJeVZpbVRaaVdSb01aTG8?oc=5",
-      "medio": "Nos Cogió la Noche",
-      "fecha": "2026-12-07T14:54:19.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Misión Crecer 4: avances y desafíos decisivos para el campo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xMG1uOXlHWkNFVDFKbDI1SDlQc3l4alZMR2JLcHBkdDVrTW4yYU9FZXJ4eEVIYnhGN08w?oc=5",
-      "medio": "Howl.Link",
-      "fecha": "2026-12-07T14:52:12.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Nueve miembros de la junta directiva de Fedegán piden la renuncia a José Félix Lafaurie tras quiebre con Gobierno De La Espriella",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS3JoaFV0TGZjcENUMS1hcnVRaG04NHlpaW9XMG1GTEJsZXhpal9xaE83LTZKR1dIU2l2V1ptaE1NRGdNRkx3bmlqZFVydGR3QkFjVEF0R1ZoTzJ6cjJLVVJnQklQSzF5SHhPY3lCM3ZSS3AxcUFWajhIVFZVRTk2OENaS0NwRHhCM2xXQ3dWRzhDUml3bUp4X0xCUWZWcWhuRTQ1ZEtIN1UwckRZbkVMUlhjeDZSQkkyelhieWhZbWQ0dmZja3ZfbzA0VUwzT1BIZ0hoZG9JOXd4Ym9iaHdVcWtMZ3I1ckhudU1Fclk4dXZKT1g4dzFGaUxIMlMyQVlmUXN6Y2hIakdyZw?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-07T14:44:46.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "“Las actuales circunstancias institucionales obligan a iniciar una nueva etapa en Fedegán”: Junta Directiva sobre Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakVEX1Q0dE85b0NZTldIeHY0ZHFVWVh3TFItNmg0emxDZTRZaW9HVHFJN1N5VDFlNEVicUJsZENzY1BpNUZ1Z0t3QnhkLXR4bTlRcG9wV1pUdGk1eVFxOURlUVZlZFZobXF1U1JfLU0ya3BYUEViUVNqaHdlaHZzeVlnS2R6OUVBTWRVak5ORW4tTmdNNTlWUmI0OUFCeWo2ZDhRQjFlYTZRMGxyS2ZCMUFfMHJ4UVM2SXc?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-07T14:41:52.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Un pasto de Santa Fe llegó a Florida en los años 20 en el lastre de barcos: hoy sostiene la ganadería y los céspedes del sur de Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUEdZdzZSMzN0M0tGV1VQYld6Vlp1ZnhaNFM3TG9xSTAxMVBCaVQ2RzI4eUQ0S1RKWXVia0hMcmlra296WXNlY1lTbkQxQldNTzJzSkFuUktreG5LRTN3OEhYbVVyZGhoWW9jZ3d2SGl1OG9VS0U0bGdDdUl0WU5yNmQ4OWdyX0xxeFQ2R1V3VFU2NVJUd180YXphSmtFclBQNlJtZ0o5Uy1obW5US1h4RzVIa3BnYzBqWnhUSHNnTnNyMzJhdkZvRjFnMEE5V1dEb0ZDNHN3bzNqVlhSUVpDd2pzaWJYT1loZ0ItbFllcEEwSW50aXUzdTRFcWdGVlpyU1QwdDNybWxuWkRxLTFz?oc=5",
-      "medio": "Radio Mitre",
-      "fecha": "2026-12-07T14:35:13.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "¿Está en riesgo la continuidad de Lafaurie al frente de Fedegán? Nueve directivos piden su salida",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EdWF6UU5TVVNaQUZnQ1JwTmxlclhyTjFmNGpVaENjT3RDODd3OFFsUVlFOVowWU5sVkR3bkVpY09ja0VsTFlDdTRrYUFfLWdJcVFmZXlpTVBaTVVi?oc=5",
-      "medio": "Boyaca Radio",
-      "fecha": "2026-12-07T14:33:07.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Nueve miembros de la junta directiva de Fedegán le piden a Lafaurie su renuncia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNDNfSWtEbjZINHNlZWdkaXYwMHRXOVJGVHpGeWNtM3dzYWRiVk1wMjFCaEpoaldYakdnMTVmVGpYWXRoMzBaTEJPbVRXdHN4ZmFiLWlvd2wzQlVKcDFTZU1ycXpTZVAwdXBKSVo4UkhYcEo2TnZUb01UTXZjaFJldW5CNkpLOHNOX3FjUjZiUkd5MTVnTFVWcVJaV3pscXVfNGlvdWNIa1VjY2t1cy1pSWxMcUdwQ2huSXdyb3hxeUVEMVHSAdABQVVfeXFMT1VtandHbktjbFF3dXRpM1VMbklHZGdQdWNoVjM0OEVIUDBUcHFkU1dORFpYZDd5TGs5S2trMTk1YnlOS2tKcXAxY0tmbVRZRTlLMy1pSlZDeDFoaEZTWU1ScUFKaFpjbTlvdGpKOEVkS202UG9WM2NyTmRMaEpfNXJreEpBbC0zT1BZNXY0bHQtOUEwdXFmTHNBemRmSGJQanA4QnZQVUVVVTJNVFFoM1J5Ty1EQ0czMWdyZVZ5Q1NLcHFydXBBNlR4cTRMbk92OQ?oc=5",
-      "medio": "Noticias Caracol",
-      "fecha": "2026-12-07T14:28:06.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Nueve directivos de Fedegán piden la renuncia de Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVHJoSDBFbGlhMlRWZ0wwb3dWTHBnVFIwekZaVG9pR0NZc0FwbEo3VkJGRGZYc0NJN3hWVGVOMzdXaXV5ZjdQLWhDX1hiS3ZUcGxfbXlzTk9IUi12TDRkWWZ3cjR3T1o0SzhnTUhUWGJNdTFZRmV4cW40R2FiZlBhRTNPbGlYRTBhLWZwQlJkRjQxcTQy?oc=5",
-      "medio": "Proclama del Pacífico",
-      "fecha": "2026-12-07T14:24:12.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Nueve miembros de la junta de Fedegán piden la renuncia de José Félix Lafaurie tras quiebre con Gobierno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLTduUW1pYW1YaFRJUXFjNzlEajc0Y3FPUmswTWxKZkdiY1NWa2pfTTQxTGRFTFRONk1lcVpQTmI2Z3J4SnJrSkY4OHNmS0dpMjdXMGQwYV9PTi1pVm5Ddlh0ckNBa2dGYUg3U2NfaVhzQkU2S1RwTy1kZWVQV3pFaTR4Y1kyMzFISnJSNjQtNTQ0VXJsZVN0Xw?oc=5",
-      "medio": "ABC Economía",
-      "fecha": "2026-12-07T14:20:18.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Nueve de los 13 miembros de la Junta Directiva de Fedegán le piden la renuncia a José Félix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFpybWVBeWM1bUFzNzVqRGlvZ2RWRFhjejFReG02UU4weFc1Y2swTkJaOWtWVE92OGplNFlnRjFFSEhja1VyWUplTjY3SEZVeUtEZ3I2UjhaYlVLMXNwUElxYTA4ZEk2Z2I0cGJvUHZERnNPcnVEZ3ZPVTBvMVV5WjRpaDVEX3Z6RndQbmcwOEFFNnpKYzlLMDVMdzZtTXBJOW4xUFpkSjRHQWc3NmFjc3JWM0JLMVZlX05WNHFoOUk2dFdt0gHSAUFVX3lxTE1QcUh6X3dISmZaMU1LUWNDUXpmekpPa3ZCeTV3V3l3V1NacndEQ1loQWc4eS1wZzZ4Mm14aVh3Q0NDMWd2NlY3NTZsemRLU0JGc2VtbjRwUVN0WEIxZWtVRWRhNlRndW01dDZWYW1TUzdSdlpmYldGS2JuSEdkczZWUnpYbXZUNjJtTlBpMmV5TFlyNlh4dUFFWEI4N1JaWFJlMllneEpOR2t5dmlGZmVMcDVNbGdNVDBPT05DT1QwWHpmWEJoM3plNDh3TVhsR1AwUQ?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-07T14:17:35.000Z",
       "imagen": "",
       "tema": "Fedegán"
     }
