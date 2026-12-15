@@ -1,7 +1,181 @@
 {
-  "actualizado": "2026-12-15T03:04:10.178Z",
+  "actualizado": "2026-12-15T23:35:11.193Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Fenavi prevé caída del 6,2 % en la producción de huevo en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnZQbXR6M1RNRnBPS1hDY3F2Wl9vTUlKLXRBUmc2cU9sN2ZvSHFFejB1ZHd0NFNYQkhTYm80ZzJnSUFlN0JQQjFTTFVYaHJ5VmpZMlg3MTRjX0I1SWJxTVNaUVlLaGhMQmZJNGNYVm02WUNubzY1c2t1TW80b2Q4UUhxTkt5ZUx4c0hUWE1fQ2ZLUjlCTFFoV3RtTEFfdlBHVHRWTA?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T21:24:42.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Durango tiene 126 mil cabezas de ganado listas para exportar a Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXZrRkRNeUJMbVJYR1Y1bjYyZ3hTQ0hFV3JOV2ZpajA1RlhRM0hDbE56cFZPNmRlWGc0M2ljTWJ3cnU2VGhleHFKSGkydWZuVkdndXhwMml0T05hYkMwSjNsbi1BcUhoRTYxUXIxVGdkaUNUSktPck5LX1FxRUFDQWJHbmNBRHhw0gGIAUFVX3lxTE8tdmtGRE15QkxtUlhHVjVuNjJneFNDSEVXck5XZmlqMDVGWFEzSENsTnpwVk82ZGVYZzQzaWNNYndydTZUaGV4cUpIaTJ1Zm5WR2d1eHAyaXRPTmFiQzBKM2xuLUFxSGhFNjFRcjFUZ2RpQ1RKS09yTktfUXFFQUNBYkduY0FEeHA?oc=5",
+      "medio": "Milenio",
+      "fecha": "2026-12-15T21:03:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Humberto Lora revela cómo Fedegán fortalecerá las regiones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTRwQ2dDTUJuNUZCM1lGMkdMdEN0SWJ3ZjNLd3lPNzdpWEpCYU9RT1NkR3RfMUNLSHNLLXl3Qkw1bTNzVllxdXRhYzAtcnJidnJVcVYzazJUS09hdV95RHpVVDhQelRreWtvTkQxYTlvdEhxLXhoTGp3MUoyYWJ4c19MZGRuT01uOFJiTzYwYjNGUmlYLWlvTXVoWG1lWlM0Y2c?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T20:33:33.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Salario mínimo 2027: acuerdo histórico y aumento del 10,1 %",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVMzZG16QzItR1c3UzZTTlhLTkNzR09CX2p5YmxEemRvdWg0Y1ZrOVhOb3JCTGx2MGl6ekE5WlVqNkxCbTFfTzZmNi1XbDFQTFVYN1RSZEM1Z25ZOTc1UkhHRHpoNGZVUW1HM3RiQTdWSzlqRVk3WDRwdjlYeVhiLWE1TEFScGRwUVppdzd6RTE5OGRoVjJGN2NYLWw0SVE?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T20:22:26.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Universidad de Cundinamarca obtuvo el Sello Ambiental Colombiano por ganadería sostenible",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUUzV2xRSUxyTExVVHVuSFNjZmJqN25hNGhjcE1jWmZuNHRSZHQyYlE0LUszenRreUVjdDYtWFFKVmdUbTZoaVplY1YzcjlDTWRhaVlKZnVPRzlYaG1Ja1FwSkJtei10UGdYQjl6dVpnbUpOSDZJUGdaSElueWh1U2JONmdBNGRQcFJJdU9zN2ZjaWx6TWM5cFcyeHJ2MnB1cnBudFM4ZklJRXlUdllzdVVkZWE5bTd5eDJGeTBvSWUtZW1XRDBDNEJubTlFd1d6Z2NJ0gHTAUFVX3lxTE9CNlpQMEMzdE8wWHBhMVhDLWtVbnIya2hOem9kR2VscjdUdXZlMXBNNllJbTFXRFd4RkQ5NXcwNXk0dnNiaVZBdXliNGN3WG9kVENiTnFUX3RXaWNaUDZxQmZaRlk4ZTFGSkMwcy1tLXBjMG9zdzlJZFVLOGZxOW4tREd5SzJURWV1OTdwV2dwQjRTLWdVci1Hakg4amxuRkdaVElsa3Zud3hpekZvdUtMYmFQdDdCUE9wc2lYT1lyc01Ia214UjM3T3JSZGZWV0ZuTGM?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-15T19:30:40.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Carne bovina: retos para diversificar las exportaciones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWRKbFdNNXZYQ0lPamZ0Uzl0Wk05d1B6bXliNDRTSTRjOUtMb2Q2NHdpbzNXZ2JDMXRHTF9DemJweWhlVDNUc1dGWURUMG5ib0ZiNmxtb3dDZmw0Z1UzN25kV1NITVlrZzRuZ1pLVVFsN0tJazUtM2lpbFRQeDBuMUVuN0N4TkJOUnkxQUVpaXBoWWFqU3R2UVpaQ2VSaFhSa1NienhoYXc4Zw?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-15T19:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Marruecos necesita tres millones de ovejas para la Fiesta del Sacrificio",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmUzT1FZaDB2RUNSaUtBNnNaNDNsbHNwU3Z0a04tMUpoMk9sV3drLXN4Tng3ZVotc3JmX0NmR3lZcldfTjRMenB2QTBqVjVBY3Bkb2VEODZVSEpVYks0VV9FRGo0WExtTDJqWHdzMEVtazB4alBxVUV3NFVqekZmc2xFdDRVZ1pzc0ZRMmxPWGdyOEVEU0JydGM0eWtFdm9td0diMThZdjRIZHp6cnVNNXFlNi1kMnE4VXZ1RFVnSGZQSThlTDZZWE1R0gHeAUFVX3lxTFA0anZYdFFUcURWUk9VVmZNaFdKX2RYSEpZNzJObDdXa3ZZazNLX1FpTXdsM1RqbHFtSkQtRWdhRE9XRlFwRU1uTnl2MW40ZXdKbm8wUzl6Z1JxZWMtYnlSZm1GY1lRTUtYMDBxUkVUNFVwdTFNcVFMQzQtd2ktd2xRWGtwWEE0OFlrUHhKMUs3OG91VHJ3ZUlGeVFTREs5LWZtbjB0dnBoZzlITlRGeVNJUnNSclJxTHp5RTNqdl9yaGE0bU52VUljSnV2cGRrOTVtWl9ac2FXR3ctXzVkZw?oc=5",
+      "medio": "La Razón",
+      "fecha": "2026-12-15T18:17:01.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T17:56:16.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Arete electrónico, nuevo requisito para exportar ganado de Durango a Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGZzdXgxOUIxV2xUQzJIbk1DSUNfMjR1U2w3ZF9WU210djlMLUVVOEpJdDhqOG8zLUpzS2E5cXljWkhUbTlkRzNlcDlBaFJ1WXNRbF81ZWc4RzRRWHI0eDdMZmcxN0pNWFkyb1ZhMkk1WEhRTmRxbFFMb1hNWUJjYWRPYTBfTWdjcnUxcFJsUlkwSE1EX1ZoVW4tT2VkdjMtUUREVmtpTkxFc3l2bmZiX2pqV1VSWTdqeHp1b2F2bUd5MEx2cHdKMWszZEt0c2JsYVNsajNEYS0?oc=5",
+      "medio": "Notigram",
+      "fecha": "2026-12-15T17:49:29.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "MinAgricultura impulsa ganadería sostenible en el Atlántico",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXhpSGM0TmlqZGFVY3U2dzEyTEpUZmQ2MzJNalpKVi15TXNhNjc5V0JLUTk3UWFhRDQ1bHloVzRWOWxYUG82Y2RUN1MxVGFIazdNTlczV2FURDNhNlFidnQ0VmhKR0JZSFRKZENkNE13M1JxcThicHlfWllmQjYtVmZuQVdrS1dLbTYzOWhhUjE4N1UxV0xOUHk1aGxjVDhjV3lB?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T15:23:24.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Diez proyectos de ganadería y agro ganan premio ambiental",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2ozSW1kM05xbEJTY1FnbFg4bVJvME5kY09FYkdzTGp6OU5tdlRXb24zbWlQQVBzb2R5MllDNzU3ZnlTUHlHZEZoX0I4eVVuajFnS2lIZFNoQU9mWUdYVk9vTDhwRDNISmVUMlhEOVgzWFNHTi1jN1laY0k3ZlRNWTB0SUZFTmpIcHkxZmEzVmJibjJ5dV9TdEJaRWU4MUdZ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T15:08:45.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Deudas eléctricas amenazan suministro por El Niño",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcmFlM0FwZDhTZW1IQnJveFJkNnZtbzBPcjg0LWdOM1paRy1HenRGbmJRRXlSY0pJRVFDVVJONFdJd25xaDhXSHFKb0hlT3ZBOHdTdFJDWnNlczItdFRYZ3psU1NybFMwcVRteDBRam1NUVV2b1UwZ1MzR3o4Nl9way14X2ItREtHdktSNG9fTXFsRlZVQUROdUxSUERjbW8xSHBPWmtMeGQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-15T15:06:15.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "200 juntas comunales reciben capacitación en sanidad animal",
+      "resumen": "Presidentes de las JAC en Caquetá recibieron conociminento de Fedegán-FNG sobre salud animal bovina y vacunación contra fiebre aftosa ...",
+      "link": "https://www.contextoganadero.com/articulo/200-juntas-comunales-reciben-capacitacion-en-sanidad-animal",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-15T12:54:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.crBzl5v3XdNBVnGOAJcKOw&pid=News",
+      "tema": "Vacunación"
+    },
+    {
+      "titulo": "Ideam anticipa lluvias en Urabá y el occidente de Antioquia hasta el viernes 18 de diciembre",
+      "resumen": "El Ideam prevé lluvias intensas en Urabá y el occidente de Antioquia el jueves y el viernes, con aumento de precipitaciones en la Andina desde el miércoles.",
+      "link": "https://www.minuto30.com/ideam-lluvias-uraba-occidente-antioquia-diciembre-15-18/464500/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-15T07:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.FmUVv9azz92Ve8RIs6UqHQ&pid=News",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "ibis llega a Montería para impulsar el turismo y los viajes de negocios en Colombia",
+      "resumen": "Con esta apertura ibis suma 12 hoteles en Colombia, con presencia tanto en las principales capitales como en ciudades intermedias que ganan protagonismo económico y turístico. La apertura en Montería ...",
+      "link": "https://www.technocio.com/ibis-llega-a-monteria-para-impulsar-el-turismo-y-los-viajes-de-negocios-en-colombia/",
+      "medio": "Technocio",
+      "fecha": "2026-12-15T07:17:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.y2jLkgdZ4jUuaKSEAH5SWQ&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "\"Son cuatro años, no creo que sea más\": el nuevo jefe de Fedegán se pone límite tras los 22 de Lafaurie",
+      "resumen": "La llegada de Augusto Beltrán Segrera a la presidencia ejecutiva de la Federación Colombiana de Ganaderos (Fedegán) abre una nueva etapa para uno de los ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317031/son-cuatro-anos-no-creo-que-sea-mas-el-nuevo-jefe-de-fedegan-se-pone-limite-tras-los-22-de-lafaurie/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-15T05:19:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Adh-S_a93-HB4YfY0FBJhA&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Fedegán buscará llevar la carne colombiana a 60 destinos, incluido Estados Unidos",
+      "resumen": "La Federación Colombiana de Ganaderos (Fedegán) seguirá apostando por la apertura de mercados internacionales para la carne colombiana, con la meta de ...",
+      "link": "https://emisoraatlantico.com.co/economia/fedegan-buscara-llevar-la-carne-colombiana-a-60-destinos-incluido-estados-unidos/",
+      "medio": "Emisora Atlántico",
+      "fecha": "2026-12-15T05:15:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.A86XgJXuHETZCxgrmt4-1g&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "¿En qué departamentos se esperan lluvias este martes? Este es el pronóstico del Ideam",
+      "resumen": "Mientras el Caribe, la Orinoquía y buena parte de la región Andina tendrán una jornada mayoritariamente seca, las lluvias más intensas se concentrarán ...",
+      "link": "https://www.elespectador.com/ambiente/en-que-departamentos-se-esperan-lluvias-este-martes-este-es-el-pronostico-del-ideam/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-15T03:51:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8-S0akrJoj_nh3UaGNT7Ig&pid=News",
+      "tema": "Clima"
+    },
     {
       "titulo": "AMEG pide posponer al segundo semestre cupo de carne importada",
       "resumen": "",
@@ -20,6 +194,25 @@
       "fecha": "2026-12-15T01:19:18.000Z",
       "imagen": "",
       "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Cómo estará el clima en Bogotá y otras regiones para inicio de novenas? Ideam lanzó alerta",
+      "resumen": "¿Lloverá en Bogotá durante el inicio de las novenas de Navidad? Consulte el pronóstico del Ideam para el 15, 16, 17 y 18 de diciembre.",
+      "link": "https://www.pulzo.com/nacion/ideam-dio-pronostico-clima-para-inicio-novenas-bogota-regiones-PP5380095",
+      "medio": "Pulzo",
+      "fecha": "2026-12-15T01:14:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ddR-wyYvg0zelnNA24teLg&pid=News",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "Apertura de fronteras beneficia a la región",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tUkxtQ3oyQnRBb0dkc2VZdDRBR0RLWDFEOGJrRzlwbDlNdWQ2VlNURVd3dDJRYnoxVVRITllNVUtXMkxkM0syOUJXRVFCYTBETVhISkRNTFNvLThqX1pCemo4cnhVVGlITmpZZUIzWWU5X0lTSmRpUnR3eFdVZw?oc=5",
+      "medio": "monclova.com",
+      "fecha": "2026-12-15T00:56:59.000Z",
+      "imagen": "",
+      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -48,6 +241,16 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3lKeXBZdTZqVU9WZ2o4Mk5JdnRLcDZFdGFBRmp1cnRPUXQ0UVpfdFVGZHdUdVVValViOGxSb1ZWNktaaTRuNlMxMVlxQ3YyTFFoU3BvblUtWTdTWEExa0tiVEg4blZ5THd4dFlPNjRCZ1l4RGpLMW1iX0lNT3R2MTJSZS0wNVRtVkxJcEhxRGR0UmtFV3liclRrRkx2TjJlTGRrWURwbDY1Zno5YlpB?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-14T19:23:22.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La hoja de vida de Augusto Beltrán: así fue su ascenso hasta la presidencia de Fedegán tras la salida de José Félix Lafaurie",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOGtEcUM1emFPakkzSkNrRVFPenNFTkV4cVZ0bVpkdl9LTFVhSkVBVzF3NlhnT3hVNTQ5ZTc2ZmVFenE4dUpCNTdBcnAyNDN0WFRkdVgzMVFKUEZHZy1IMGY0MlpiMGpFaEJMZFdXaUtXQkplWHhoNGlCUF9sQXhzSWVHZmM4WHBFeW9jZG5KQmhDNDFWVFFfY1BSdFJkbC11NU9RU1lmYzc0czZPeWhYd1NxOVpOYlVON2JXNXZ2ZUdDX3dTVmNvSE1QNE9MQ2k2WTd6aUpQS0doOU1zZjNxWXpSNVphQWpqeXdWUzdKbHdiTzV4LUh1MUVmM3HSAZcCQVVfeXFMTjFnMGFudHFZUjBTNThNOUY4VXZLSGtWOUU5bmhRNHh2R1cwZFNfMmd0c1pHRjQ2MWxzRFhYaENxMUNjVzZIOHNPUVJGNFZ2S2RlVTdob1ZQdmlCYVZNU25Sdi1BT1hwcUdPMHZDWlVPZlZ0N3ZWajAzaGQtZjVCNm12OXZKX281REl4Q29VSmVaWktnR0NtUXM3bWMtSk9hZVZYMms3bHdpMUJLN1VDZkVlTnZmVWFYWVEzZHpFS1BZRnV4U3djazdpcWpibXgxRHpxeEx1WGFkNXV3S3pwUThzcjlnb0oySUFfanFhcmJodVhIOWFoRE5WQVdMQ2FnS3lWOVE4cUVDVUpGVHZPTThCVUxuUG5N?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-14T19:08:35.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -119,28 +322,25 @@
       "medio": "Infobae",
       "fecha": "2026-12-14T14:29:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
-    },
-    {
-      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVRVE9SSmFUVnoxdHN2T0NyU2pjMXIzR2N4bkpZdU1JMFNCYjZQTlowVWs2Uk8zNHU2dmtIS2JJcGs1TDhaUl93bjIybmkySV91YzhyMGNBU1VPcnhqMzdUV184enNMSUlpT0luYXZIT0JEY2F5c0Q3YTJ3MDEtNjRiMHpDcV80M0tGRFB2R0s2dDVYdU16ZWFNZkI0Wk5PdmVNUTg5VXhsM3A5X3pCcVJkUDdleDJBaEFVc9IBvAFBVV95cUxNbElyMDhkaEFlSkV4cVNHMzRFTjFCdnAwVHRrb1E0S3U4eENQV2tST1hFNEF1cFhPQzN3OTk1MnJJSHpsNmNITTZHSFo2RkRZYTdQanU0MVJ2cE1Xa2RLa1JoMEUxN1ZRWHkzYmtKSlNmX1JodTBZa1U0NGNaT0dNaHhzNFRCUVhycUUwdTN3d3dQYTR1aEhPMklqVzRaVldycjZzU3FCakhDUV9aeThjeWVCRWQ4Z1RJdjA1Vw?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-14T14:25:00.000Z",
-      "imagen": "",
-      "tema": "Vacunación",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Nelore, red sindhi y bonsmara, razas bovinas extranjeras que se abren camino en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnFQcVFGWkJwUkFfRkxvWDFXSUtlWGJqOVlsNEtaV1JnZlNkaU96Wm16VWEzVGI0Zlo2aUh3RjdqanpkTGNYVDdJenYySTdhRnEwWU83V1A0MnptTU8yb1ptQ1VZT1hPTlNLQTc3aUNqUDZpUVN2Zl9LdDJqY2otZE91VzhWWGhlZklJY1VFSXV1QXBzd2Z5cmsxZ1JLTTVHRV9CWk02R1Y3THo0aVp1VEZLeWd2Skc0N3dTZkFBNmxaeXlvSGVLTzNWdlrSAcwBQVVfeXFMT3UtSVlFQ2RTSmQzZ0laalpyUHktMUo4V1EwaGk0cWdvVF93eTEzcVR2dF96blNxNFZCdTdCUEV1SnZVbnhXSkZZcDNraHgzVUNwbEVOVThBajNMR1BtVEM3RE8tZE94anRzRk5penJaYkI5YWhRTFdxSzZPUzNoX2g4aHJZYUZtUl9nUEdVS2pvY010OTZ4RUxNa2tWUlNqOTBOS3dzdGVFcUMzc3BPQXJDQkdqMUhFYWpsbURYNTNfc0JRVzF0eVd2eWc4?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-14T14:18:49.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Los precios del ganado en pie suben, pero los operadores de fondos buscan salidas -- Market Talk",
+      "resumen": "Los futuros del ganado en pie en el CME cierran con un alza del 0,4% a 2,2035 dólares por libra. El ganado ha logrado mantenerse en el nivel de 2,20 dólares por libra o cerca de él en las operaciones.",
+      "link": "https://es.marketscreener.com/noticias/los-precios-del-ganado-en-pie-suben-pero-los-operadores-de-fondos-buscan-salidas-market-talk-ce7850dedd88f023",
+      "medio": "MarketScreener",
+      "fecha": "2026-12-14T13:28:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News",
+      "tema": "Precios"
     },
     {
       "titulo": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
@@ -150,6 +350,15 @@
       "fecha": "2026-12-14T13:23:39.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.302hDpL2W9OQBK4-Y3ZbYg&pid=News",
       "tema": "Clima"
+    },
+    {
+      "titulo": "Ganadería en Santiago: menos forraje y rodeos más reducidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaU1Qa2wzbWxwS3VXdHlYN21UTjJRT1FYZ2pNX1R6c3RHcGIzR2lSc0dIQm5nZjBtSU1zQ0J3Vm1fMEJjVzFnTXV1ZzVlaGROSEVJOTFhQXdwVDMtN1VsajhGSlRQNFllcHhPX3VkTVJzb2pnbVhtMERPeVBVT3RxdTNkdVE4VUZLRndvWnNoU1NldWNTWjI4SVV6S2NsUVlYcDhJdm9UWHQ?oc=5",
+      "medio": "Agroempresario",
+      "fecha": "2026-12-14T13:00:00.000Z",
+      "imagen": "",
+      "tema": "Pastos"
     },
     {
       "titulo": "ICA realizó piloto de trazabilidad en Córdoba para exportar carne hacia Estados Unidos",
@@ -167,8 +376,7 @@
       "medio": "Infocampo",
       "fecha": "2026-12-14T11:30:14.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
@@ -177,8 +385,7 @@
       "medio": "Valora Analitik",
       "fecha": "2026-12-14T11:20:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Último pronóstico del IDEAM: clima el 15,16,17 y 18 ¿Seguirá subiendo la temperatura en Bogotá?",
@@ -205,8 +412,7 @@
       "medio": "Vozpopuli",
       "fecha": "2026-12-14T10:26:51.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ideam advierte por lluvias y riesgo de incendios forestales en Colombia: estas son las zonas bajo vigilancia y el pronóstico para los próximos días",
@@ -224,8 +430,16 @@
       "medio": "El Observador",
       "fecha": "2026-12-14T08:00:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
+    },
+    {
+      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
+      "resumen": "Lee nuestro artículo sobre El ejercicio se llevó a cabo en Montería y permitió evaluar los procesos de identificación, movilización y seguimiento del ...",
+      "link": "https://www.agronegocios.co/finca/en-monteria-se-pone-a-prueba-el-seguimiento-del-ganado-que-pide-estados-unidos-4546295",
+      "medio": "Agronegocios.co",
+      "fecha": "2026-12-14T06:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.E7jIt3IvDu62OOomSYzCvA&pid=News",
+      "tema": "Sanidad"
     },
     {
       "titulo": "Augusto Beltrán es el nuevo presidente de Fedegán, tras la salida de José Félix Laufaurie",
@@ -234,8 +448,7 @@
       "medio": "El Tiempo",
       "fecha": "2026-12-14T04:35:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Los tres ejes para repotenciar al sector ganadero: Beltrán",
@@ -244,8 +457,7 @@
       "medio": "El Nuevo Siglo",
       "fecha": "2026-12-14T00:58:05.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Augusto Beltrán, nuevo presidente de Fedegán, se pronunció sobre la auditoría al Fondo Ganadero: “Estoy esperando los resultados”",
@@ -254,21 +466,19 @@
       "medio": "Infobae",
       "fecha": "2026-12-13T21:24:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
-      "titulo": "El Concello de Muras organiza una jornada sobre gestión de pastoreo y prevención de incendios",
+      "titulo": "Jornada sobre pastoreo en Muras",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPelAtbkxNRWxjNng0ckdsUy1EWGNYRFVUcWVfLXdaLTAwXzF2XzR3MmZ6N2dVTmVvV252bmRqd1RHNG9HRGpEamhIbHBxLWRfa2xBRVkzN3l4XzJtV1lzQ1llaUJLMUhuTWItTjBtRXZ6RnBqeGF0ZU1XdDJOU2lDd1lxRFpiSE9sWVUwLU0yTVl6NEhrNUJMTlNiTnd3anNQV0FSUF9hU0NFZWdSQnhna2JmQ0dZa19nRnVQUmlOWnlReEFqQWFvdTZ6SllNRndnZG5j?oc=5",
       "medio": "diariogallego.es",
       "fecha": "2026-12-13T20:46:57.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
-      "titulo": "Jornada sobre pastoreo en Muras",
+      "titulo": "El Concello de Muras organiza una jornada sobre gestión de pastoreo y prevención de incendios",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPelAtbkxNRWxjNng0ckdsUy1EWGNYRFVUcWVfLXdaLTAwXzF2XzR3MmZ6N2dVTmVvV252bmRqd1RHNG9HRGpEamhIbHBxLWRfa2xBRVkzN3l4XzJtV1lzQ1llaUJLMUhuTWItTjBtRXZ6RnBqeGF0ZU1XdDJOU2lDd1lxRFpiSE9sWVUwLU0yTVl6NEhrNUJMTlNiTnd3anNQV0FSUF9hU0NFZWdSQnhna2JmQ0dZa19nRnVQUmlOWnlReEFqQWFvdTZ6SllNRndnZG5j?oc=5",
       "medio": "diariogallego.es",
@@ -297,24 +507,13 @@
       "tema": "Fedegán"
     },
     {
-      "titulo": "María Fernanda Cabal cuestiona al Gobierno por salida de Lafaurie de Fedegán: 'Quieren controlarlo todo'",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbW1COW1ZcnBsU1pPTm55ZENsRndQelpsR2ZselRJYW8yTzJaSVBaLWl1aDVsaENXVWRURFNfNWFVVTFZQTNtelBoN050dnFkVzU5eC13YWhNejFJbERidzhySGxIN0I1eVgtVzZJZ1ZYS1NrWFFxQ3JuUkV0VTZVOUlNaDhBZzJ0MklydzVWOEpCcUU1SDRad1dKaVI5Um4waGlFSmZiaVA3bmx0ckMyZ2czdEUwUmlxdlg3dUFxSmc3UXoyTGN6aV9FSTNoMG1xN2tpUmhMb0FxaUxuSVNRLW1LUV9raUXSAewBQVVfeXFMUHRGSUItMzBIOFhLc0dWeW9fUTgyZkhxSnk0eUhPc0NuN182WlNadFRrTTMxYjE5Z0dHTG5lQnBsTXh6cU5yVXRhN3I1RlVGMVpqeTdNXzN5SlNSMGVWTlFldU9BOGdXWkZjaWN6UThlcnhkdWpwcW8tRXlMZ2llSVNNSldLdVRtX0NULWFFNW1zaWo3UEl4M05tOFZ5cjNIUkV2NWR1SkxPNzA5dHJHZWNEcWRYU0YyeEFTT1kxeUc1eHAyV3o1aUN2cFdNZG40c2RMaWx2N2dYSk53SjRybzhfN0t2QUxRbUVJWkU?oc=5",
-      "medio": "Portafolio.co",
-      "fecha": "2026-12-13T15:01:57.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
       "titulo": "Cundinamarca: Apoya la alimentación ganadera con bancos de forrajes ante la temporada seca",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMU1iMHQzdVViZWFEdE5wRGlqcFQ4cHNnTy1fVXBMU2tOWnZULTZ5ZXdyUlVCMWFqZG56cEI4UGdDTHVZQ3ptQ25fR1BIVEl5Z1dybkVEcXhHb0JpSWszMFJJOGpjRnJIWkhjbzh1Wlk?oc=5",
       "medio": "Noticias Día a Día",
       "fecha": "2026-12-13T14:40:14.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "José Félix Lafaurie: el legado de una gestión ganadera",
@@ -323,8 +522,7 @@
       "medio": "Chica Noticias",
       "fecha": "2026-12-13T14:26:42.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Fedegán conmemora 63 años de vida gremial en Colombia",
@@ -336,12 +534,21 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "¿Qué hay detrás de la salida de Lafaurie de Fedegán? Analista advierte sobre relación con Gobierno",
+      "resumen": "El analista político se refirió a los recientes cambios en las directivas de varios gremios económicos y explicó por qué mantener su independencia es clave para la democracia.",
+      "link": "https://www.bluradio.com/politica/que-hay-detras-de-la-salida-de-lafaurie-de-fedegan-analista-advierte-sobre-relacion-con-gobierno-pr30",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-13T12:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.01mBBiiPj5r_iQ7J58J-5g&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "\"Mis expectativas más grandes son la apertura del mercado de los Estados Unidos\"",
       "resumen": "Lee nuestro artículo sobre Augusto Beltrán, presidente de Fedegán explicó los retos que asumirá en la presidencia del gremio para los próximos años, entre ...",
       "link": "https://www.agronegocios.co/agricultura/entrevista-augusto-beltran-presidente-de-fedegan-4545964",
       "medio": "Agronegocios.co",
       "fecha": "2026-12-13T10:44:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.TGgwakdiS5PoQRKg0XGzoQ&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.yQd5lj57Al2HYlquTL6MaA&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -354,14 +561,22 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "María Fernanda Cabal cuestiona al Gobierno por salida de Lafaurie de Fedegán: 'Quieren controlarlo todo'",
+      "resumen": "En una entrevista con EL TIEMPO, cuestionó las tensiones entre el Gobierno y diferentes organizaciones.",
+      "link": "https://www.msn.com/es-co/noticias/otras/mar%C3%ADa-fernanda-cabal-cuestiona-al-gobierno-por-salida-de-lafaurie-de-fedeg%C3%A1n-quieren-controlarlo-todo/ar-AA2jsQOB",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-13T07:01:57.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.jBPpTYBOo4k6dKs8Wc2p9w&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Especial de Ganado de Reposición de New Cambria: resultados de la subasta del 12 de diciembre de 2026",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnFtRVM5aDF6OThCd0tIRC1pY3hIZWR3RDAtR3VGem5ISkd5R2Z3ZjJSWlRUTzVSaTFJbTJEOFY5LXZpZ29MRnRmWGlJTkdqbnF0SlhPQWVxd0dPSW1pTHh3MzdkdnJzR2tNTnFSeWRIZGVNU1hYOVMycXRvNTlQVF9FQlNpbVhpRmhCT01pd3hwUmhJRUlZV29ramV6ajRWdHE0?oc=5",
       "medio": "IndexBox",
       "fecha": "2026-12-13T04:01:22.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Informe de la venta de hembras y toros de Southern Oklahoma Livestock Auction, 12 de diciembre de 2026",
@@ -457,6 +672,15 @@
       "tema": "Precios"
     },
     {
+      "titulo": "Última Feria Comercial Ganadera del 2026 en Fusagasugá: fecha, lugar y requisitos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtUDh5MTRISWJQUV9GRVgxTlpmNkNmYXhOSVI1ZFM0eVFMMUhTMktxc2J5WWZQaGFScURwWTRud1JUc1d1a0lydVRWSmFiZ2FCQVdJT2pzVkVpNXFUYWg3NmxueHY4OTNTbFgzYTdSQlB2X05VcDd2RHhVbkhzZw?oc=5",
+      "medio": "Emisora Nueva Época",
+      "fecha": "2026-12-12T17:12:50.000Z",
+      "imagen": "",
+      "tema": "Sanidad"
+    },
+    {
       "titulo": "Leche de Bienestar llegará a Mazatlán; planta operaría en 2027",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFgteE9oWi0wMGw4QzZQVzR2bDQ3Y0VYVUNDXzVnajItYzk4NVRTNHZXZ3lVODExNFByVmw1UFhEZU9BdHZDcTZkTDVYejY5eWRIcUQ4RTg2LUo3dlVka29raHlpdHl0ellJaXpoSFl3bHcyNFJscHptSzNBaDNncnRxN25lMjVSOFo3ejRfZS1JV3lvVzhJRW8yLXdQRFlQb1pqbUx2TmxObjZvYTdsMHk5bEdwUVRsSFdyTWNSaw?oc=5",
@@ -509,7 +733,7 @@
       "link": "https://www.hispanospress.com/escasez-pastizales-crianza-yaks-butan/",
       "medio": "hispanospress.com",
       "fecha": "2026-12-12T15:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Jnovu6vh3QVPdA282Q-KmQ&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.Cj-WJCV2CZrR-g4oJA2yZA&pid=News",
       "tema": "Pastos"
     },
     {
@@ -537,6 +761,15 @@
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-12T07:27:21.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.f47b4ddc10db4d3358ce7b877db47c1e&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "María Fernanda Cabal habla de la salida de José Félix Lafaurie de Fedegán: ‘Hay una tendencia a acumular poder’",
+      "resumen": "La exsenadora habló del choque entre el presidente Abelardo De La Espriella y José Félix Lafaurie, que terminó sacándolo de Fedegán.",
+      "link": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-habla-de-la-salida-de-jose-felix-lafaurie-de-fedegan-hay-una-tendencia-a-acumular-poder-que-hace-mucho-dano-en-una-democracia-3608913",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-12T06:21:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.W_UkaTzFhg-qlGQVPQ0a2Q&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -611,244 +844,6 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera asume la presidencia ejecutiva de Fedegán, tras renuncia de José Felix Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTUg2QTduVEJEOF9ibzhoOVoyUEpPMmtiSnBuNWFDdk9sOE5PR3E3SkhVekVuWTl0Ykh6WWIzUllzM01GZ3o0akFVNE1jZFRDYm1UTi1XUkJWNHZnM3ZUV1g2T3dyUG8yamQ3ODAxVEgxTjJXOWtTYXd6VHJUZEJwTmZOMHZUUUd5d0UzMUpUS0g0TWQ1RG9rT19NWER2aHVqQ2ljYnZCM0JZaDU3SFZsUHdvMFFrLUdSSERtcXgxNm01bWRHR2VOOThCeTZyWXc2cklhYQ?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-12T01:03:14.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Augusto Beltrán será el nuevo presidente de Fedegán; reemplazará a José Félix Lafaurie, tras 22 años en el cargo: “Reconocemos su experiencia”",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSi0tdlRmT2w0d2E4aVpFWDNqRlFYWkJQZDJsMVVDTVptbEdlSkowNUkxeTZkTjZhUmtFeHpIS0FybkNVZmZlb19EbWQzVEI4Wm9UWi1lUDRFanA3anhvNXItTC1xa2hkSFRvWVZuenhrSkg4dDJ1LVBYNjZkZkFzb0NmSWp2bkxJb0FESjh6cXpqTFlhdEtFdWRhMVptTFpiQ01odzBENEZMZ2tETGluZ1R5elZXbmp2VDlYTXItQUxxUlRzR3VfanVfMVFtVzVyeTVhbWMzZEtQX0ZpM19oZkhiYTNFTW9SNDdz0gGGAkFVX3lxTE51XzV2NUxHODFibVZNaTY1cTBIQU5LY3hkaWFXcGxIQnlPNXBxTUF2VkVVYUpaaUNiY3ZtLXBPUTM4ZXhDVzllNGxZMmNZVi16a2FLRnhLR3pDN0RzTHAwOWpjVndXWG01SGwzVkx1X1JVQTJzWi0ybGpPc21aUFJYRDhBTW42NWtTUU5uWTVFV25IUnZITlVxemJKWWJiN0N5bjJFSG5hNVJEM0ExUGRKemhjOEtJT1FOLXRySXZoTUhYdGN2aW05cExVSjdhQUs4ZmZ3blkya2hia29RNEpYMjQtdTljcHY3RTlaWTNiNVZVZnJxUDEyS2RPNmVudllRSWZ3TEE?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-12T00:53:54.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera: del fondo exportador de carne a la presidencia de Fedegán",
-      "resumen": "Augusto Beltrán Segrera es el nuevo presidente ejecutivo de Fedegán: la junta lo eligió el mismo día en que Lafaurie renunció tras 22 años.",
-      "link": "https://www.minuto30.com/augusto-beltran-segrera-fedegan/1740270/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-12T00:39:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.RzBCNMBlZ2wLP7Ch8e_H1A&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Quién es Augusto Beltrán Segrera, nuevo presidente de Fedegán?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmJyX3BmXzdSTFJHS3hUVFBRTFFWeUZCVU5PSEtqeUN6bjMwN2FMeFAyZUZpREhrMmdsdE5zYmhkUGYtQXNLb0dULXVSMTcyX2NndjBBS2pkUmRfeWktR0ZReXVOQjVLSjJwbWxMTVBnY3VDUkZFWC04LUs1Y2tXYmNQMVh1bFdGb1Zucw?oc=5",
-      "medio": "Kienyke",
-      "fecha": "2026-12-12T00:37:05.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "José Félix Lafaurie aseguró que su salida de Fedegán estuvo permeada por un presunto“hostigamiento” del Gobierno: “Perdió las formas”",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMFNMLW55WE1wSjBicm1wcHQxWmNaaDB6Y3plMFV2a1UxczM1Z0V4bGZaY1NIcVlzVDA0bkdZNGFWejFRUi1PNmI2N1JfU2tKc1RQLTRGLV9nb1gwb3AtRVpsdXJqZjQtS2Y5X1o3YnRuUlEtM2ZmOHp4SnpwWHNiR1RGbkdqRTdMSXR1Vk1SbGYzcW55alEzOTBWRm92UmpRTXZXaW0zTEUyR1dqS0Q1NlpJSEFucHJkVnU0dHJWNTV5TmxLUkczd1dHTWNGN2o0OXVyNGxnNmw3OElZUG8tTmNSczJxem9qVEg5Sm9scU9lV2hiMEo5TE9RdUJuVkZjTjZj0gGeAkFVX3lxTE83WEFlOFNGa0pfeXBOQnB1YVVMaXNJazJwNlhmQ29sd1NSVHJ5TUVzVmxfZThGSHFCMFN1SmtSUEs1VGFNeHNBQXBHazJWNi1idHdSVmduU0R3YVpzejNjVFQzMkh6RzB4S1Z6cWxaRGdibVZIRU5IM2JxOEtBejkteTlWd3pCRk5Ec1QzSV9mTFgzbXd5Nl92R3lDd2JudElUQkxncjZxMWNRLTNHeldhbkZlQ1BWQ2IwbWFQX0t6UFFMYzRxT3lIbnB1Ul91OHE1LW5LVGlCTlo1NTU3bHYyeldORmtUU1E2bFY0a0ktQ3dSZ2xrbzZXRTVFbE9qQ0dRSzNxMVhZekdocFJpLU94NmdQNDZDQmtKM24tc0E?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-12T00:17:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Previsión del mercado de forrajes secados en hileras hasta 2035: la homogeneidad de las raciones lácteas y la demanda de heno de alfalfa impulsan el crecimiento",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZlN4LVpJc2dUWC11bDViSGVKQ0pLeUs3aFdMbzBPYlVBT0xEOEdKdHFua29nLXVNY1BwbWtPS1l1TmJQNE9HaGc3UlVvU29iZ0xaN2FwTkNtbUIxZWo0MUFDYUhncXJ0TnZZdlF6SHFjazl5UDF0X3JjWmtiMWItZHRGY1dvNnM3RU9JaU1NQnZPaUdvZHhUenZYUnZqM2N4XzRnUUp6d19Oekc2Y0lISGJoM3E1UUVQQWdpbGwtY09rbDRRRGQ1TkNqRk03VmFtOEJHbk5YUXd4S2pjQ0E?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-12T00:16:26.000Z",
-      "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Mercado de forrajes secados en hileras hasta 2035: el heno de alfalfa y la demanda láctea sostienen el crecimiento - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZlN4LVpJc2dUWC11bDViSGVKQ0pLeUs3aFdMbzBPYlVBT0xEOEdKdHFua29nLXVNY1BwbWtPS1l1TmJQNE9HaGc3UlVvU29iZ0xaN2FwTkNtbUIxZWo0MUFDYUhncXJ0TnZZdlF6SHFjazl5UDF0X3JjWmtiMWItZHRGY1dvNnM3RU9JaU1NQnZPaUdvZHhUenZYUnZqM2N4XzRnUUp6d19Oekc2Y0lISGJoM3E1UUVQQWdpbGwtY09rbDRRRGQ1TkNqRk03VmFtOEJHbk5YUXd4S2pjQ0E?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-12T00:16:26.000Z",
-      "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera es el nuevo presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0FwMFdEUjdQb0hXQ2c4RFd5bGRsMWtOZHFGOEdtRjNjdDVvN09DeG1iWGtsNlVSZGFFUXpKbVNqbm1SUDRuYUtFVER5QWdSeFIzcExkWmxsenR6anpVcTFTWXBGQU1YQnhxQlJRdHR0eF9RQXEwbU8yR1RXaGxOTnJOQnVaRjJwTkx4NDhGTXlSVkhQMVRJdEJfVTJCYnB2?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-12T00:16:16.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Junta directiva de Fedegán designa a Augusto Beltrán Segrera como presidente",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1ZyRWpqV2haSjJVV0ZRVlZMZkdWWDZyYjFhYlFFalZKQzE5UjhqM2pENG8xMUxBU0xtMEdrdmtOLU5seWFYRHhsUnoyMmFiUzlSYVpNY1hlWGlPbTBxel9adUR4SHcxcGNqXzBkbVUzSlhUSnpjZklJWDl3eFhuc2NWbmZQMXpsX1B4N3FyeVBienBKZFptYi02UjhjVlRqYXdqMWdlYmZfWWZq?oc=5",
-      "medio": "El Nuevo Siglo",
-      "fecha": "2026-12-12T00:12:11.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Exclusivo: Augusto Beltrán, nuevo presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNDRm45aWNtckJHZHYtOEFGRm9vbjluQV9zMmRsbzNWekhqb2pNRWZwUjBaOGJDekpxY0lGNTBtTlMyVjVUN0RlYWo0ZG9PeS00ZjFOVFg1UlNpS2k0QjBQamEzZnhUV3U3R0xtcDdMLWNvbXoxVW1qVjBicDRlTEstT29mZXRVWEU0Ym1Ca19DbVNQMGluMHNXTGpabnBISFZQbdIBqgFBVV95cUxQbTdEX3RUNU5YSkNsMk9sWEUzdlM1emRtbkdnTms4LTYxal9BY2VIVi1GUG51Uk96SU42N1Z0N3RFYnBLZXlORVVPc3VlOW1iTE15cEdQSnYtOE9uNk1PVFRZMXhabUtnRGxHQUVvRUhSOWYtSzhOMk04Z05BVndBYkcxTnNQX3ItLXA4dl9NS3hkNDJBb201emtaaXhuWmZmdTV3bGJxMXFHUQ?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-11T23:37:06.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Carreteras ilegales, coca y ganadería agrandan la devastación de la Amazonía",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmlTQ0ZHX29jQnNiMHExcUdfQTlYZV9UN3BYZHlzTmtwSnh3bThUaUp0NEVfWml1RlJTcE1wbVVOYmtCN1BzbzVZcThnQmlPYU45LTZEakdCb0w0UFVqWVNoRXVCY1Ayb1NkSnp3VGlkZjROM0c1QUc1bHNhNk9fd0lIQkRCSXVGbmxEQ1ZSSk9OVVd0Y2dwelc0eWkyaUFGZ1FxeWNKM0hIUDRz?oc=5",
-      "medio": "El Pais Vallenato",
-      "fecha": "2026-12-11T23:36:37.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Quién es Augusto Beltrán Segrera: perfil del reemplazo de José Félix Lafaurie en Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUI5NFZnY2JlTkZ3bm9GcVp0cTNCaEZnUEsweFNjc1lCdlNacXpGSDEzeFd4bWZ6anpibXRhejVmZ3ZoTnQxTmpwd081blhiVHd6LTYza2NYU1BjbHJnTlc0UjkxZ29ic3BOQ2x6clNTU25qNW5ETHhBUXZ1VWNZck13M1hscVRTYl9GSHhmQ0VQZkhULVVoT0M3TWxnYkRLV1N2SVpiemJjVmIyNTJaMlk3dGRVRUJtVUNRN0tSZ9IB0wFBVV95cUxQNG5zWG9wOEZyUnNIamxPRmVYWEtLUkVNOHd3Z1BTSEJYMzNFM1RYcWdlR0RvblFzYTB6S0pJd25icFQyMVlGS2xIRGFVaXlIeGtaTmxXRWFBWDZGZC1uX19VX0t2UjZNREQ4enl0VkF4ano1bkljbnZGTTB2d3pTN3JGZHo1ZGN1aV92NWp3TV9YSzFoX2VyWkw1U0pNSXRwX010b3FycWhZM0FXMENLa3p1ejBnZ250MFhVUjg3ZHJqREpHMHhId2w3YjdiMUhSaXlJ?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-11T23:31:51.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "De cada $2.079 que cuesta un sachet de leche, el tambero recibe apenas $555, señala un informe",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjZBanpqZWlCZTIzcTd3OGs3VGVfQ0JxazMxR3BiS3pSTks5YTR4NTFacUxnOXlrdWVuVHBoNkZmd0lVVFZtRzhpZVdPV2tkcHp0VjhqY0s4cXVFWUhPcU43LV9GcjdjWWo1TDFXUWloUkRJQklJZW5VT204M0VyWDQ1anJfb2haRUZ6RTBKY1pDeGd1ZV91czMtZ1VZUmdWV1dsYkFiajB6ZDF0OUQ3ejBLR3BEbHBFZEQ2NE43NmdRbFBo0gG-AUFVX3lxTE1Udm96bzdUNjlpWWQ5R1Z0OFRZZ2FUQzY3YzVlOFlrUDdBcE9OZkVUYkZKUFZ5TkZaYUZGOTlHOGFFaHVYcEY3dHdENGlRNXRFbFJUVV9uUTBlVTAzUHk2VXF5V085UWVfNGo5bXhibmtFZm5TelM0RF9DZEdXaFFFYmNqUFZpSWdaWXhtR3FERExhZVNQX1BETXd0Z1dEdDBlT2ZKTmxvNGsyNk5Bd1Q1a1RKX2ZIdGRfVTZmVEE?oc=5",
-      "medio": "Elonce.com",
-      "fecha": "2026-12-11T23:13:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "¿Quién es Augusto Beltrán, nuevo presidente de Fedegán tras la renuncia de José Félix Lafaurie?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkFtYzFxSVhJWXNZcjlPeHVTNU9kMXRBcEVXMUNyb0RQM0dXMHhZQkQ0bzJqUkVvaHlKb0dEV1ZlUFRVblVMY05oUTBDODVUam1GZG9yckdfY1doWTJqRWJ2b1NYTWdfdllYanZlX25uYVQ1VXJqb1lRRHZKY0FwSVJTTFpEY0hPTUpNWk1EeTZhdnpLaGp2N2txenhkQmpmbUZJeHFsdWVaSlcyV09zaXp2R1JaVGctV0Zj?oc=5",
-      "medio": "Focus Noticias",
-      "fecha": "2026-12-11T22:56:43.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera será el nuevo presidente ejecutivo de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFJyX3dEZ0g5dXZMYm9XeTEtMHZkX0x4MXN5X1Y1SW5XUzR3M3pxOENDcjhKLUhybGJtNXc4YzZvdXprcVEyM0RxZ19MQmtENVd5QVREdUVoMW5ibnk2NDk3OFRQLWZTdWNMMEFCQlNOd2xVVW5adlIyMnBxbERpZVRURHRaLTA0N3BITGJVOUs1WVpHVEI1MjFLQ3M0LWZyd2FzZnViYjNHd9IBtwFBVV95cUxPOUJCanBGaUlxTm15alZzaTBqNk5YOVNnLXRHeFNsQ3d0T0xvVmtlS2Qwb3hjai1ORFYyZ3lGZ2NuVFgyTHRyTGY4MFhZTTUtMzd6cTJJLURZYlFaR0l1Uk1MalNpVnp6X0I4eVNUcjIzTlJNbndCSWp3cTZuRlRhcGNWNC1rLVZtejRaNUdYZU1rbXdMUGdENmpzMFBUVzEwT1Uxdzk0X1JpNnlJLW42Nm5pTHMxT0E?oc=5",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-11T22:49:09.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Augusto Beltrán es el nuevo presidente de Fedegán tras la renuncia de Lafaurie | El Colombiano",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHhtR2Q4S0d3dWFudWhHUm8ySFEteHFMa2FOZGZKV1RrMjA5cWdtbHJPeS1DZkVQMWhyZ2xXS3dPR3hpVVRUV3VDbDNtV1R2X0tKc0s5WjUyU1dNYVpFSzlvUThLdG1sd1RKYkpOME4wTmpleWNwSEdPdU1IamZNOGJDNzBpdC1mSkh3aHA0c3hrcGZ0aXdtXzdGcUh2cjDSAaQBQVVfeXFMTlIzVWZ4MXB3bjV0azlJQUhqWDFoMTREeHV3enVTSWxBM0dXc1haT0ZhMVltUVg5WE14TEY0ZS1IanFHNGNpSDBRZjdJeHU3V2xxYW1icVQtd1ItS1RJYkhuUW1kMkZWZXZNQno3QmdzYXA4ZU0wejM1eEF4MU4zd0xVUk9NZ256enRjTXBXSUc0WHlqMGpLSXhBdEowd0ZmdjRqNWY?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-11T22:48:46.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "El cartagenero Augusto Beltrán será el nuevo presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2NQX19NWll6d2phaVFJbEx4bmozanBkNlNMRUxlUnhLYjV5Q1Q1NlgyeERucjctZ3pmMzRmaFdNdWlvdU5fR3paWWxwdkszYlBJc0FrUHh0S2ptdWZPTlh4ZUR1VUk5R21wbG9XV0JaVmh2eDRuS0xxTkxuT1lucTYzVlNKd2xvQ1hUYktIb9IBowFBVV95cUxPU2lhcFNSQ0hjN3E2U1hJWkhpckxWVkw0dEZldXJXQ2FjVlZMT25aMDhKUjJ3b3FISUQwZkI5cXJZNFZQdnBGT1oyRnFGM2Y2WmxhV3JucXpaWm1xWHpnRnNIdWdaZllfd2NvNlFTWV9kM3ctMnd3OHBtT1Rpb2V1SW5IeUVyOF83NUljZzNhUkJOUWJfdllTby02YVBpbUlNZ0F3?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-11T22:41:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Augusto Beltrán será el nuevo presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX2NQX19NWll6d2phaVFJbEx4bmozanBkNlNMRUxlUnhLYjV5Q1Q1NlgyeERucjctZ3pmMzRmaFdNdWlvdU5fR3paWWxwdkszYlBJc0FrUHh0S2ptdWZPTlh4ZUR1VUk5R21wbG9XV0JaVmh2eDRuS0xxTkxuT1lucTYzVlNKd2xvQ1hUYktIb9IBowFBVV95cUxPU2lhcFNSQ0hjN3E2U1hJWkhpckxWVkw0dEZldXJXQ2FjVlZMT25aMDhKUjJ3b3FISUQwZkI5cXJZNFZQdnBGT1oyRnFGM2Y2WmxhV3JucXpaWm1xWHpnRnNIdWdaZllfd2NvNlFTWV9kM3ctMnd3OHBtT1Rpb2V1SW5IeUVyOF83NUljZzNhUkJOUWJfdllTby02YVBpbUlNZ0F3?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-11T22:41:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera asume como nuevo presidente de Fedegán tras salida de Lafaurie - Emisora Atlántico",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb09yN1hVQ3M0b0drM1UwckFsUWVPN1NJc0szZk1qSWYwY0ExcVYtR2VnX2NhMnlneFh5V0NLX2FiUTAtOUd5a0IxanBOZ0FLSkE2R3cxZGpDeUQwUFFLYjVlbU45Q2pJbVRUaEVuVi1nTnAtTXRzRzV6MkZUWlNteHhCb3BLRHlOdmppQURGazFxTTduNDFMUi1LUnhrYUVFVEVvWFgtRGRxLXNaNEd2MmlDWHJfMGVBRVdDUXVwNVR5bnVGanV1dXln0gHSAUFVX3lxTE1iRlpqSUQycFVXV0Vpb0x1SE9pV25pSk9HdVBaVzh2N05iWWlic1BBb2NBdTN4ZHBhZ1RhdnBOamdKNlpKbGl2RDhkM1JNQzh5MVFsYjFKWndpSlZHZVZXM0Y4MkxSS0dDeUxzSmFvU2w3NUF6aVdfYURmcVJxYXdTSDFkWTRhUzBrM1hodTlSTS1WcHFnM3ZtQnJLbW54UC1MNS05RjIwLXRzY0EycXV2alQ3YTR5SWxnV2tsQ185ckhBNy1HSHhLOVNQOWZLN01Ldw?oc=5",
-      "medio": "Emisora Atlántico 1070 AM",
-      "fecha": "2026-12-11T22:19:02.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Los detalles de la salida de José Félix Lafaurie de Fedegán y el otro pulso que gana Abelardo De La Espriella",
-      "resumen": "Lafaurie duró una semana criticando a De La Espriella y a ello se sumó su esposa, la exsenadora María Fernanda Cabal. Lo ocurrido es otro pulso que gana el presidente frente a la dirigencia gremial.",
-      "link": "https://www.semana.com/confidenciales/articulo/los-detalles-de-la-salida-de-jose-felix-lafaurie-de-fedegan-y-el-otro-pulso-que-gana-abelardo-de-la-espriella/202651/",
-      "medio": "Semana",
-      "fecha": "2026-12-11T21:49:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.UOex--cFORkTUBHA9U4Krg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Carne brasileña pega a ganaderos de Guasave hasta en 20 por ciento",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDJYcnhldENMLUQyeWNNQVJEdmR1OVNDYlVpVUZRRnFHRzJmc2tvWEswamZnMFJFMzJ4WmRoZ0dhUjV2bVRmU29OVHVzVnEtd3k5TS05TFZ0UENqUnU2SEo4azctM01SUVVPZkk3N2tqaUJGZ2tjbTJQX211aTk3NEFXNWJQN1BiZGk3V0pNbDgwamM1anV5SW9fek5LbFR2bkM4ZFlSSUJkeHRyYTFDczE5a3VSSGcxUU5iUDZSYXBMSjA2U3c?oc=5",
-      "medio": "Debate",
-      "fecha": "2026-12-11T21:43:25.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera reemplaza a José Félix Lafaurie en la Presidencia de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNm1DNFFDekk5ck1CQTBLejN3OVdiNWxWUEkwcGRFLTRMMkdQS0VhYVNhdmpGWHE2QThkQ19XdEJ5VU1SbERweXc4TVVVdjVnQ1FYX1hDbF9pRnpSQmFQZmZxblNLQ1YtTi1TUXg1UUU0LUJmMlFxaFZZc1lSalM2dFVadWpKbS1FbzdNOWtHQ2VYNU95LXRVdnVpQnlCQW9lRlBkSG5UUlo5Z2QzWWdjRElfT0dZQWVDb1HSAboBQVVfeXFMUF9NQXI3eVhUN2thRVQwZERGaXN4bW4yd2RuUGhENlRjTTUxTHZyWTN2dDJnaFk2eUM4RkU0UnBMejI4WW9JSnZPRnVnM2ZkRXJhdnA0SnpQWHVHLU5JZF85VXBKT0F6Y2Z2QmM2TUNZRFptOFhEaTM3RXJ1RV9pdGZKY19sdms5MVN2V3pXTFRlMkoxNG1mR0Q2aHhkbUMzbHNOMldZTWtwVnl0OGtReWdmWmVXNWhCQUZ3?oc=5",
-      "medio": "La FM",
-      "fecha": "2026-12-11T21:35:23.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán eligió a Augusto Beltrán tras la salida de Lafaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTRNYWFKalBhTlRfZ3ZVQ1RYTzIxam1hRHVDaUgtV01KUEVUZmtNSEoxNGQtNGNtVkFxTU5JMVpZZ2x3aUlfUDRaTmVnTGxFa3ZMTGZmMkN6X05scElWd09UVjJvMzlqNXRmX0FQN3duMlJ0a05OSXZYM0psOUJwbVFyZUpNU2hVS21ScTNXSWNKZjZBUmkzdndlcW9HaHfSAbMBQVVfeXFMUEd6UlJuTFBsQVdiNVdPcWpfVHpabUlMOGhCbHBzakVHYnh3WTRtQUUtMlA2by1IUnpvaTlfVHUwelJYTjF0Z29hVXlRUk5KaFk2bXNJVUZuWVNfcFBRVlk0NW5JSG80ZFRvaDZwNWRqZkZGdU0tQV9QcTlpenJrdGpMN1ItVmIxWEFCSjlraTB2NXFDX0U2Vm5BVTg4bkVNTnNSSzQ5WlpucC1VaFEtNTl0NWs?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-12-11T21:33:46.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Tras renuncia de Lafaurie, Augusto Beltrán es el presidente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHl4LVFnVElGUEFNUDJ1Y2dnRXNwY3VZcDYzelF3eGhhSkgydTJXbkhRNlpqekcxZ0dpd2pXdFRnc0hEWTlKRFJhTEIzS1R3RHY5cGVJcS1wT0VMWU9GTTZnaXF3bk1ydVhoaWw5bG9ydE5UQ1FkRXIyanAteTI4WlZxaXp5M3B4WTJfU19CNVNzY2EyeEtUelctcDJYNGZ0cnRxWkJJNzhObVU?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-12-11T21:24:51.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Augusto Beltrán, nuevo presidente ejecutivo de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnBTaUMySGV5Um9TSnN6VHB6Y3U0ekFjM19EcURnYzRRaF8yQ09vbVg2NVR6Vi1xUGw2VzFXZ19tWG15aFV1S0NyeHRrSTYyMGQ0YndKMVZyaFAyTEtqV3R5QWNCd0R0RkNNeG5nMU1mZzRLbGNKZTNzb01ieURzbXNPWk5lb1RSRHBhVWljd0NyVjBqd3FSM2NBN3g?oc=5",
-      "medio": "Alternativa Caribe",
-      "fecha": "2026-12-11T21:17:46.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Quién es Augusto Beltrán Segrera, el nuevo presidente ejecutivo de Fedegán?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGxoYnAwSjcxUXFucTYxNWI1dlhFUHkzeEFmNzY4NXB6a3ZpQ0hzQVl4amxZRXI3cmd1SXplakJ2LVlUYmRVQWZmTXpqcDBRNGJXeV9jVmdDMTJVMkt2Z1E1QjlsaG1ucjgxQU1pckJBUGVEd1RWVHlJZkpFOG95T2pJR2JERzlnNVI0NTZGY2o2X0dxc0E?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-12-11T21:14:18.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
