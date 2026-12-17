@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-17T12:15:13.666Z",
+  "actualizado": "2026-12-17T14:47:41.100Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "El negocio tambero encara 2027 con cambios en las reglas de juego",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnPSAdIBQVVfeXFMT01LSVAxN2RHYzhsQTBHQlBRb2QwaXVsR3AxQXdqc3lLYUxEandfNGtOR29razkzVUU1QmpWR0Q4LVotWUwtdXIzQTR0NHk5LWh0WjE1bThNZkN6NkhHd0phQmplMHVLa1diVjhVOGJHbjFtSG9XWDEwcUJQWDg1dXEzQnpVRjkxclJjbE9fMWh3NFFQbzBJYV9FY29odms0MThCT3VZYmtZXzZjWTh6NEQycHV6VXF0cnp0eHBPeTFPbUJMTlBXWUtPNFJLOEE0ZnRn?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-17T12:38:00.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
     {
       "titulo": "Uruguay alcanzará récord en consumo de carne en 2026 con más de 104 kilos por persona",
       "resumen": "",
@@ -23,6 +33,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Lafaurie dejó mensaje de despedida en Fedegán y lanzó advertencia sobre el futuro del gremio",
+      "resumen": "La FM reveló la carta de despedida de José Félix Lafaurie, quien dejará la Presidencia Ejecutiva de Fedegán tras 22 años. El dirigente habló de su gestión.",
+      "link": "https://www.pulzo.com/nacion/jose-felix-lafaurie-dejo-mensaje-despedida-fedegan-lanzo-advertencia-PP5382528",
+      "medio": "Pulzo",
+      "fecha": "2026-12-17T05:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1tipnsyI22y6YWYjkdMZgQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Pide la CNOG vigilar reducción de cupo de importación de carne de res en 2027",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG5nR3EtcVJma3RYa2xTNVVJUHlxaVFlbndQRERvTGJ2dENab3VfTFgwLVJaSWJ5N21GQW5XaUZ2SVdrR21rOXJqWDRtdnFNWlAyUlNUSlplV095TWROclJtbVZtS0ZMQ3MwWDVVVF9IMXRSYS1BeWs2YUVTdWFNcFFEREFnblpXeHBFeTV1bE5lR0p0TFVlbEU0NXdUU3N3NVoxX3FCdFFFVlJ6TFBF?oc=5",
@@ -41,6 +60,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
+      "resumen": "El nuevo dirigente busca mejorar indicadores productivos y reproductivos, ampliar mercados y fortalecer la sanidad.",
+      "link": "https://www.portafolio.co/economia/agro/que-cambiara-en-la-ganaderia-colombiana-estas-son-las-apuestas-de-augusto-beltran-al-frente-de-fedegan-508517",
+      "medio": "Portafolio",
+      "fecha": "2026-12-16T22:31:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.O3DNoKI3l6JvRhoIWhhVEg&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Uruguayos logran otro récord de consumo de carne",
@@ -202,6 +230,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Cae el consumo de carne vacuna en Argentina: llegó a 44,4 kilos por persona",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEFLOW5WSW1BVDdKeDdXRUl4YjkzVWttN2lCREhzV2IwVktBNTFNY3ZaVU5RUV9ySjFidTFnWjFMbl9CQVVkN2x4VzhaWlR6amlVRlZ4NUp5Ykx0NjVLVUl3azBkLUpWbFl6Y2ZzT2hFY1JraXVYVlFrQzlvc0VnaHhJRFVMbXJMNGsxU2d6a0ZuMG1hd0QxVGxzd0pyS2NpcGQwOUNXbTROeDE1TGRZX0RwMVJJdVF0alpMUGlUTlBhNVFIZEdMZmlUUFrSAdIBQVVfeXFMTmNnODF4U2NJRWgzbnpfcFdDMDFBWENIbXgxWVlYaTJZcWMzUkd3WlhoX3B5TW5FbkNHcGtCamRlTTgxWnNOV29tM0dHcVF2Ym5jUVRrdkRlaVFHQk5NR3JqOVQ2RVNYTkVMb0dHRnp0cm15eDl3WWxDdVVrQXpFVklBRTFsVU4zVjVSdkRPMjY4R08zR2RaUVowZVZQbUN3Z3VRZ195dnRLOXNSV2NzVjdtazZXNkJmVEdzRnVRN3I3LUp0UmlXa0xMQVN5NU00VERn?oc=5",
+      "medio": "NoticiasNQN",
+      "fecha": "2026-12-16T16:57:11.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Este fríjol desafía el calor y la sequía en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlh3Z3FRbHI4M1U2MUx1RVJqX0lGSkVSWFJyM204RGZ6cndxUTBSSFdXN3VBLVZmZWI5em5DSW5IUnh6LUdJOEJOSmY5NGFvRjdKNGtDTkczWXJGZE9UX2xqaDcyWXpSQzJsTWtTbkRhY2p2YzVQa0tiVkpadHRWWkNmTzJ0T0UxSktyTHBqTVdFS2RsdmFtSnh3?oc=5",
@@ -219,6 +257,16 @@
       "fecha": "2026-12-16T16:41:00.000Z",
       "imagen": "",
       "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Precio al productor continúa sin mostrar señales de recuperación y presenta caída de 1,6% a octubre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSExodW5uSkR5eFRodUl2R3ZraVdhcGFxdmFnbm1waHExSUxHeDU3YTBHSXIzS3E0R1NhRVdoMDNXQVA2N0xSNDR5NGZZZ3puVGNBLWNpLUJST25TaUxydEYxWjQ4N2pXbWlGRG5lNzhWRzJ0dzZoZEdXVnQzSXF6ZUp5NGs2SFktb1lZVkEzNjFyRDRZV0JDcUVuYkZXc3lvdjFQRWhyNW42b0VVZHB1dDh6U3VoNWlsLVcwQW9PdF9UTnZMdURTSmphSERXVXN1dnVSbzF2WGc5RHliQjUxcFlrRksyT0pI?oc=5",
+      "medio": "Diario Lechero",
+      "fecha": "2026-12-16T16:03:00.000Z",
+      "imagen": "",
+      "tema": "Leche",
       "sinFoto": true
     },
     {
@@ -323,8 +371,7 @@
       "medio": "MercoPress",
       "fecha": "2026-12-16T04:14:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "La ganadería colombiana, por encima de las coyunturas",
@@ -342,8 +389,7 @@
       "medio": "Dairynews.today",
       "fecha": "2026-12-15T23:38:00.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Augusto Beltrán Segrera, nombrado nuevo presidente ejecutivo de Fedegán",
@@ -352,8 +398,7 @@
       "medio": "Eurocarne",
       "fecha": "2026-12-15T23:00:00.000Z",
       "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
+      "tema": "Fedegán"
     },
     {
       "titulo": "Fenavi prevé caída del 6,2 % en la producción de huevo en 2027",
@@ -756,6 +801,15 @@
       "tema": "Leche"
     },
     {
+      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVRVE9SSmFUVnoxdHN2T0NyU2pjMXIzR2N4bkpZdU1JMFNCYjZQTlowVWs2Uk8zNHU2dmtIS2JJcGs1TDhaUl93bjIybmkySV91YzhyMGNBU1VPcnhqMzdUV184enNMSUlpT0luYXZIT0JEY2F5c0Q3YTJ3MDEtNjRiMHpDcV80M0tGRFB2R0s2dDVYdU16ZWFNZkI0Wk5PdmVNUTg5VXhsM3A5X3pCcVJkUDdleDJBaEFVc9IBvAFBVV95cUxNbElyMDhkaEFlSkV4cVNHMzRFTjFCdnAwVHRrb1E0S3U4eENQV2tST1hFNEF1cFhPQzN3OTk1MnJJSHpsNmNITTZHSFo2RkRZYTdQanU0MVJ2cE1Xa2RLa1JoMEUxN1ZRWHkzYmtKSlNmX1JodTBZa1U0NGNaT0dNaHhzNFRCUVhycUUwdTN3d3dQYTR1aEhPMklqVzRaVldycjZzU3FCakhDUV9aeThjeWVCRWQ4Z1RJdjA1Vw?oc=5",
+      "medio": "agronegocios",
+      "fecha": "2026-12-14T14:25:00.000Z",
+      "imagen": "",
+      "tema": "Vacunación"
+    },
+    {
       "titulo": "Nelore, red sindhi y bonsmara, razas bovinas extranjeras que se abren camino en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnFQcVFGWkJwUkFfRkxvWDFXSUtlWGJqOVlsNEtaV1JnZlNkaU96Wm16VWEzVGI0Zlo2aUh3RjdqanpkTGNYVDdJenYySTdhRnEwWU83V1A0MnptTU8yb1ptQ1VZT1hPTlNLQTc3aUNqUDZpUVN2Zl9LdDJqY2otZE91VzhWWGhlZklJY1VFSXV1QXBzd2Z5cmsxZ1JLTTVHRV9CWk02R1Y3THo0aVp1VEZLeWd2Skc0N3dTZkFBNmxaeXlvSGVLTzNWdlrSAcwBQVVfeXFMT3UtSVlFQ2RTSmQzZ0laalpyUHktMUo4V1EwaGk0cWdvVF93eTEzcVR2dF96blNxNFZCdTdCUEV1SnZVbnhXSkZZcDNraHgzVUNwbEVOVThBajNMR1BtVEM3RE8tZE94anRzRk5penJaYkI5YWhRTFdxSzZPUzNoX2g4aHJZYUZtUl9nUEdVS2pvY010OTZ4RUxNa2tWUlNqOTBOS3dzdGVFcUMzc3BPQXJDQkdqMUhFYWpsbURYNTNfc0JRVzF0eVd2eWc4?oc=5",
@@ -790,60 +844,6 @@
       "fecha": "2026-12-14T13:00:00.000Z",
       "imagen": "",
       "tema": "Pastos"
-    },
-    {
-      "titulo": "ICA realizó piloto de trazabilidad en Córdoba para exportar carne hacia Estados Unidos",
-      "resumen": "El ejercicio se llevó a cabo en Montería y permitió evaluar los procesos de identificación, movilización y seguimiento del ganado desde el predio de origen hasta la planta de beneficio ...",
-      "link": "https://www.msn.com/es-co/dinero/general/ica-realiz%C3%B3-piloto-de-trazabilidad-en-c%C3%B3rdoba-para-exportar-carne-hacia-estados-unidos/ar-AA2jwXDI",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-14T12:56:23.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7npDk4LX761WpCm7JYlg0Q&pid=News",
-      "tema": "Vacunación"
-    },
-    {
-      "titulo": "Tambos en alerta: la rentabilidad vuelve a derrumbarse y crecen el endeudamiento y la morosidad",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVZJYWNLVURTb083M0dqM1NIQW9QdUk0cUxsZUNNTmwtb0t4QlVxS1J0emRGeExHSGJoVTdHTkFCYVp4VFhyY2JBdHRIcXJCV01JSmp2endhTGZJTFdacDFGWVM0b1pvY25IY2VlOXBpWEdrOVBDYi1JelBWSjR1WHZzVmUtY0o0czdwa1dvaUlxSk9TdG5GOUhVUlJXa0FJMnBuU3pEOFJsUWN0THJ1VWYyWUlEVmpPVjNNZEE2ZHVWdw?oc=5",
-      "medio": "Infocampo",
-      "fecha": "2026-12-14T11:30:14.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Augusto Beltrán, nuevo presidente de Fedegán, pone foco en la productividad y exportaciones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObG5ScG4zSDBmT2p6MENZRnhHcHZGNHk4VHFEZ2pydk5XYTFHVGxCRnNWa3pMMkNUaUJvZEJOTzU5RF9UNUtGSDlMUGdBWEJ0TzN5aVBMVzA4Nm9qYUlaWXZQRk12a2Yzb3c1Yk1ZMFl6UjRYbkRTZS1vZjNXN1VQdnRmd2lzdGJKR25fTnZjTmViT1poNVcxTlRtMWxxZGs2eDRncmJ2d3FNanZzdkJ4Qjc2ck9kS21lQy1zREVn0gHDAUFVX3lxTE1CU0RUTEt1RnZmYndvQW9IM0NLWWw4OGZ0a2RvY0VMcjgtWU82S1E0OTQtbXl6NVZOY3VNVG5rcDJhaTV4NEZYUW5Ga3BQc3ZiWHI1SkdIaWloVWotcVdvbS1md0ZVVUhZVWNoREFWTTFZVE80QjE1QklNamE2djFxeHpCTURBZ2dwc1VOLVlBcGE2YTJTZ2JtU1VCNHU2NHdhYkpMaF8wajQ5SEtlQS03NmdOeUVvcjJiYWJ5V3RmX2VSaw?oc=5",
-      "medio": "Valora Analitik",
-      "fecha": "2026-12-14T11:20:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Último pronóstico del IDEAM: clima el 15,16,17 y 18 ¿Seguirá subiendo la temperatura en Bogotá?",
-      "resumen": "Le contamos cuál será el pronóstico del IDEAM del 15 al 18 . Estas son las regiones con fuertes lluvias y sol en Colombia: ...",
-      "link": "https://caracol.com.co/2026/12/15/ultimo-pronostico-del-ideam-clima-el-151617-y-18-seguira-subiendo-la-temperatura-en-bogota/",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-14T11:14:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._eRL5yD0Anmhjyg5BSFaZA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "El precio del ganado bovino cayó 6,3% en bolsa en las últimas dos semanas",
-      "resumen": "Lee nuestro artículo sobre El comportamiento fue diferente entre regiones. En Córdoba, el precio pasó de $9.200 a $9.598 por kilo en la última semana, un ...",
-      "link": "https://www.agronegocios.co/mercados/el-precio-del-ganado-bovino-en-colombia-cayo-6-3-en-bolsa-en-las-ultimas-dos-semanas-4546546",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-14T10:27:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.rJv0kPu7ndoX1xIuC4bz2g&pid=News",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Este es el ganador de Ferrero Rocher: un bonito pueblo empedrado de Salamanca que encenderá sus luces navideñas el próximo 16 de diciembre, ideal para recorrer a pie y visitar estas Navidades",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOMmIweXFGNXNXaXVWZXZZN0F3NFB5d3AxYWNnd0pFcDNzZng1VW1Zc1lnN0ViVURrR3Nob2NWRHdKcHRRdEU3VFAtbmlEVzhDZW83cEFqSVZQYUJOU2hickJnSEtxbmZLSUdjNzZ2SUVZNDV6TEZQRVB4Y0NfSkdweW5VX08zUlpQN3F2dzI3RkwwVVVJWkRzRXVyT3IyaXZNTmJ0TU0tT1JGR0lrY3JlLXVYNmVrQlVOWU56QjZEcVZ5UXVJczNtbVZsXzBpamQtQy1ZSzlvOGp0YjdUeW9haGZRZjhiaGZCZGphTTIxZWVQelNOdzl4TWczYmpMd05uSnZsaEJjbklYeGkwSXl0MW82d05IWWdzOWw1LV9nSFAtXzFueE45N3ZCUlRvVEtlam0yUU1XckZySUc2RzRMdlJaRW45bjJsYnlJ0gHQAkFVX3lxTFBDVWNFZlpoVUxyQ1psYWRxbkN1aWlCU0R4cXE0N1NZTXZMWFctbVczaGdRMUlMaUJhU21uS0VRMEVQTktFRDFjcU4tN0xRajQ4blBHZ0s3am1zMXhvUWc2Umw5eHZIS3hyV3lWcndaNTdteGhpVXhfWEt2em9pTWtuSzNnM0VtR001OUxUYThpaUFIRm9NeE5DajBjZ3RENDBiN2xNelNlVHBac19zdFNnVUZaelFkV0RwTHJfVzJOZ2VIaU12WExnblFCeXBJdkxJdlpnZXAtQ0JzbmhKQ3hLU0lDeXZEUG5Eb0puQWM3U3BFNUFRNHBhNU4xX2piZzNpMTctWUY0TnlFeGdEbUNSMlh3eDBwRWJMVkI0LWxpZWFIcWFxanN1SjlnM1B1cnp3Mk8yWHJRZG9laXVWNWltY3Y1NVVzMVB5aVVnVlhKMg?oc=5",
-      "medio": "Vozpopuli",
-      "fecha": "2026-12-14T10:26:51.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
