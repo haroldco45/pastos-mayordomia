@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T01:29:54.097Z",
+  "actualizado": "2026-12-17T07:41:22.530Z",
   "total": 90,
   "noticias": [
     {
@@ -7,7 +7,7 @@
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG5nR3EtcVJma3RYa2xTNVVJUHlxaVFlbndQRERvTGJ2dENab3VfTFgwLVJaSWJ5N21GQW5XaUZ2SVdrR21rOXJqWDRtdnFNWlAyUlNUSlplV095TWROclJtbVZtS0ZMQ3MwWDVVVF9IMXRSYS1BeWs2YUVTdWFNcFFEREFnblpXeHBFeTV1bE5lR0p0TFVlbEU0NXdUU3N3NVoxX3FCdFFFVlJ6TFBF?oc=5",
       "medio": "La Verdad de Tamaulipas",
-      "fecha": "2026-12-17T00:29:35.000Z",
+      "fecha": "2026-12-17T00:33:33.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -46,7 +46,7 @@
       "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHdpOG9HNGM3ejQ0SDlEakFmOUlGMlMzMXdFWmNGZFYwa0xPbU1kMVROMWVUWXAyRlE3cHFkWGNINUNoeG5KYkFqWHNKUTlhbks1Q21OYzYyZHV1dEZ3U0V1U1laNFBDX3d6bTNrT3lKWWZOUTcyRndNdTVZLWFkNHVHcmVkSE0yTTFuOHRzWUZqTGpL?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T20:48:46.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -111,6 +111,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "Importaciones de lácteos crecieron 53,8%: leche en polvo concentra el 71,4% de compras",
+      "resumen": "Entre enero y julio de 2026 ingresaron 72.583 toneladas de leche y derivados, frente a 47.198 toneladas en el mismo periodo del año anterior.",
+      "link": "https://zonacero.com/generales/importaciones-de-lacteos-crecieron-538-leche-en-polvo-concentra-el-714-de-compras",
+      "medio": "Zona Cero",
+      "fecha": "2026-12-16T17:42:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Sb88BabwSldgTDyJm72MyA&pid=News",
+      "tema": "Leche"
     },
     {
       "titulo": "Un proyecto de ley en EE. UU. preocupa a la industria cárnica canadiense",
@@ -183,7 +192,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "Colombia realizó piloto de trazabilidad bovina con miras a EE. UU.",
+      "titulo": "Piloto de trazabilidad bovina en Colombia para EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdxME9ObGhNbGhPMHVENkk2T09kZ1YzR1BaSmg5QTdVcmFwb190M0F3LTBqek1ZTkRQNlJuc29VaUd0d3Q5R0NYaEQyNWN0UTkzRXM2VXU5YUNBd1VOc3A4LVZ4eExEbVRfd0RIYjNjRVNWbGxKOGtpQTNwRkhwZHBEZW5rOWZFNk5fdHdvMFVJM3cxVmN3azFidU5iYmhtVEtZTldaenlLUQ?oc=5",
       "medio": "CONtexto ganadero",
@@ -193,10 +202,10 @@
       "sinFoto": true
     },
     {
-      "titulo": "Piloto de trazabilidad bovina en Colombia para EE. UU.",
+      "titulo": "Colombia realizó piloto de trazabilidad bovina con miras a EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdxME9ObGhNbGhPMHVENkk2T09kZ1YzR1BaSmg5QTdVcmFwb190M0F3LTBqek1ZTkRQNlJuc29VaUd0d3Q5R0NYaEQyNWN0UTkzRXM2VXU5YUNBd1VOc3A4LVZ4eExEbVRfd0RIYjNjRVNWbGxKOGtpQTNwRkhwZHBEZW5rOWZFNk5fdHdvMFVJM3cxVmN3azFidU5iYmhtVEtZTldaenlLUQ?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T15:51:26.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -295,6 +304,16 @@
       "fecha": "2026-12-15T23:38:00.000Z",
       "imagen": "",
       "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Augusto Beltrán Segrera, nombrado nuevo presidente ejecutivo de Fedegán",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWWYxaHB3ZDlJUVFqUU8yX1VReXNxX2hYRGJpMGwzM3pvaHVnNGkwY1RRNUc1azFPcmc1WWRwdkszRVRwNTQ2anI3Mnc3bk1NZUtNVWpSR0FkYllTSlJ0UjNaWWVDNEUtUWRrUm4yX2pTLXhrWkM2endkVzRDRnhHOF9RLWp3YTlOM0I4cWlvdlFqSDM1MlhyWEpvNll1RGVTY0VseHY4bHIxOXJSVk81YnJGRTNaaG52TG9TcS1hRGFJRUwzRXVUQzU0U0g4blRiZnhYdHdMNTlydUU2Y2s1ZFhB?oc=5",
+      "medio": "Eurocarne",
+      "fecha": "2026-12-15T23:00:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
       "sinFoto": true
     },
     {
@@ -649,7 +668,7 @@
       "titulo": "Colombia amplía la identificación del ganado y acelera la trazabilidad bovina y bufalina",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2dFU3ZQY1dTSi01VkZMczFVQ2xaTVBTSWNLUTl6cmM1dFhLTkJUc29BRGxaVXZNdEVoV2ItRFpmZlk0ZXp3QjFPTGo4ZG5DdS1HM21SZTlJdzZmS3Zoek1oNkJkN0ZlckJrcVl5WHRVRFRpR05Ga0cxZUllejNiMmlPR0MyaDdyUjZzVDdQSnd3OExzNGthdXl3R0p5eDRjVVUzQ0F4RUkxY3d0ZmdsMENUdERQazMxQkJNcHNTNG5DRUdJTUZfVXRfZTVSaE9tYTRqNmVRclhldjDSAdsBQVVfeXFMTVRob180MVZwRHlfTW9kVzAtUkFDaTVHQlh3UUJiQ0NsbEZ0Xy1qcmlVclhwSkxOMk5vSl9UZmxDRTN6TnNrR0RxNXkwdGd4Tzc3bGhySlFiQk1ZakxmTFdHOV9odnVPTWVQcjFCR21PT3BadnZ4QXlRSWlYZnlJYmM0VU5ySi1Rb2pUSlFZVEFLZEFYaExwUUpHdHFPLWVQTFRQZkVDWkZLOHdGdXpaLTU0Yi0wX2xDb2ljX183Xzh2RU5FU3RwUE0yc1FYNm1acU9oLXJMQkpyc1lB?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-14T17:35:18.000Z",
       "imagen": "",
       "tema": "Ganadería"
@@ -825,24 +844,6 @@
       "fecha": "2026-12-14T06:25:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.E7jIt3IvDu62OOomSYzCvA&pid=News",
       "tema": "Sanidad"
-    },
-    {
-      "titulo": "Augusto Beltrán es el nuevo presidente de Fedegán, tras la salida de José Félix Laufaurie",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmNqamhIRHhreXZyVjVaOGtOaFA4OHVaTnpoTEJWbzVHMzcwWWQ3cnpHWHNqQkRPRXE3NmRuUFhubW5RSnV0UHpST2RpY2xIRjFCcm9ldGVFRkthQmpOQVE4eE1mVlMxSThDamRYZl9ZT1ZiN05XUnQxZDdZc3BSR3NiT3ZzZ3RBYTl2WHF0ZHh4R0dERGhTOHVNcFo0Ny1CVmpwemVabURqNDQ3NDVNZGlQUGN2TUZFNkZtZk9RZk1MV0VwVXpFVFZB0gHPAUFVX3lxTE9xWWl2UmR2eldZelhGRVFGN0hIblNGbzNUMEJUTzdCbW5yQ1o4aEU1djE5Unh1T0FpNlhyRTFfUDQ5THMxaHJ2WVhzenF0VnB2dGRzM21nUzRzMzZWbjBfN3J3TE9hcDNQWld5dlVEQTlneE01dTJPNnpWTUdFYWJKTFpXcXVhN1pIMGQwTHNkeXA4RkcwTXdObUl0c2VvN2pVUnBtLTVQdk9HVDhkaFI5cEFpVzA5TWk1RnlWUWpKZ0JxN01GYm1kdmh2ell1OA?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-14T04:35:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Los tres ejes para repotenciar al sector ganadero: Beltrán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFFvOHIyYjl2WkdOYzEzSE1mZ0YzX1g0RXZrai1XT1pIMjRDRE16TVV4ZTBWbkZUX1BteG1HZTEtMXRWdkc2ZFoyWWtCX0hqWklNQld2bURVZi00RmpmN0xyZVJtd3dfR2JqellLWmtCOEdkTmdSemdGZzJhRWMtSWZDbTVVamNyaGFoY2RITDFnam1KbmNab3pOTVZYMG1MSkE?oc=5",
-      "medio": "El Nuevo Siglo",
-      "fecha": "2026-12-14T00:58:05.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
