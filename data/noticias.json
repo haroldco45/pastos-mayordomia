@@ -1,7 +1,47 @@
 {
-  "actualizado": "2026-12-17T14:47:41.100Z",
+  "actualizado": "2026-12-17T19:29:29.258Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "La grandeza de la ganadería colombiana",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3psMGVfZmNXTUw1RG54cWpOcTBnWU9zZGJNYjVuMFE1eElSZ0RQdnVyQXdMeHdIeWhlM3A3eU9vdHFqVjhMckVGVVlnRzFOTnNZQm9INUV2NUUxdkxjXzJBTGlKa1hmT19NOXg2RlZ5ZzFnTzhTUjhwUkNIaWZ0NEpKb1hTQQ?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-17T19:20:55.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "15 mil productores afectados por la sequía recibirán heno y silo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzR3Vm9wem5iZEZMTzJuN19DOVEtWDNLSEVXa254M3EzME14dmZDWmxsNFh0Y1ZxRFVweXF0ZmIzUHhGQjB2Smc1UEc1UVdJUkVKM3FMNER6WnNDSTN0d2l4cXJLX0EwNU96M3ItRlRTMm1MTWVNc3k5cHlGNkxkZmdFLXFhRmc4c3dGSFRkU0dPdDBTbzF2WlJBSlZ5RGZ1NUF4MDI2bXFVUQ?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-17T18:43:46.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ejército incauta 15 semovientes cebú, avaluados en $45 millones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzRqbVRKOTlMUjVndFFvUldvcGxyZ0dKYkFPdG5tSHdQN3pvZTZRejdWZ0JtMnI2TjhDbnNlRFN2cEh5UjZESnBZOXJ1WUswYnJpcUtNTjc5Nmp5a2h2TC10NWMxUzgzMmhCUGx0WElZRzU3NFFZSG8tMnZwTW1uQVBxRVZGSjNtY2M3WVFWQnNnMk9EOUh1T0RoUzJvY1hZdUtyMG1B?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T15:50:01.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "EE. UU. quitará recargo a exportaciones colombianas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXZpdVVBal85TDJ3OGRMZkpzeW1BWkt6ZlN5YkFmTV9Pa2F5bGxicXBkMnRSNGJqS3FYNlEydE1YUG9xZmNLWDZZYVBhUG1LT0x0MzF3ZEg2eXlqNHpQaVJLRmFwNlhIZlNGclFaMEtEcEtsMENPbkRjMUtyRlNqYllfajJ4eWxMMHR3cWQyYkhKcW9KaUE?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-17T15:39:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "El negocio tambero encara 2027 con cambios en las reglas de juego",
       "resumen": "",
@@ -23,6 +63,24 @@
       "sinFoto": true
     },
     {
+      "titulo": "Centro Cultural de la Música Vallenata recibe sus primeros ingresos por arrendamiento: $70 millones pagó Fedegán",
+      "resumen": "El secretario de Cultura y Turismo del Cesar, Manuel Rangel, confirmó que los recursos corresponden al alquiler del Centro de Convenciones durante el Congreso Nacional de Ganaderos.",
+      "link": "https://radioguatapuri.com/noticias/centro-cultural-musica-vallenata-recibe-primeros-ingresos",
+      "medio": "radioguatapuri",
+      "fecha": "2026-12-17T09:47:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.kOYZYAilniQBacdJqnUvcA&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Greenpeace advierte sobre los desafíos ambientales de Colombia: deforestación, El Niño y crisis energética",
+      "resumen": "Greenpeace advierte que 2026 dejó deforestación amazónica y El Niño; pese a la Ley de Ganadería sin deforestar, 2027 exige reglamentar y prevenir.",
+      "link": "https://www.lafm.com.co/sociedad/greenpeace-advierte-desafios-ambientales-colombia-deforestacion-nino-crisis-energetica-420546",
+      "medio": "La FM",
+      "fecha": "2026-12-17T09:16:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Z4oa2rgCEwqo1jWKx0sb_g&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
@@ -31,6 +89,24 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
+      "resumen": "El nuevo dirigente busca mejorar indicadores productivos y reproductivos, ampliar mercados y fortalecer la sanidad.",
+      "link": "https://www.msn.com/es-co/noticias/otras/qu%C3%A9-cambiar%C3%A1-en-la-ganader%C3%ADa-colombiana-estas-son-las-apuestas-de-augusto-beltr%C3%A1n-al-frente-de-fedeg%C3%A1n/ar-AA2jNmnF",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-17T06:30:37.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.p4qd1tyfW6iAZ1-ed63Dgw&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Augusto Beltrán llega a Fedegan con el respaldo de 20 organizaciones ganaderas",
+      "resumen": "Uno de los respaldos más representativos fue el de 16 organizaciones de pequeños ganaderos del sur del Atlántico, que destacaron las raíces caribeñas del nuevo presidente ejecutivo ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/augusto-beltr%C3%A1n-llega-a-fedegan-con-el-respaldo-de-20-organizaciones-ganaderas/ar-AA2jMIpW",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-17T06:11:51.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.56a5460b13a27c44b5960b604540ccf2&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Lafaurie dejó mensaje de despedida en Fedegán y lanzó advertencia sobre el futuro del gremio",
@@ -60,15 +136,6 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
-    },
-    {
-      "titulo": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
-      "resumen": "El nuevo dirigente busca mejorar indicadores productivos y reproductivos, ampliar mercados y fortalecer la sanidad.",
-      "link": "https://www.portafolio.co/economia/agro/que-cambiara-en-la-ganaderia-colombiana-estas-son-las-apuestas-de-augusto-beltran-al-frente-de-fedegan-508517",
-      "medio": "Portafolio",
-      "fecha": "2026-12-16T22:31:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.O3DNoKI3l6JvRhoIWhhVEg&pid=News",
-      "tema": "Ganadería"
     },
     {
       "titulo": "Uruguayos logran otro récord de consumo de carne",
@@ -266,8 +333,7 @@
       "medio": "Diario Lechero",
       "fecha": "2026-12-16T16:03:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Piloto de trazabilidad bovina en Colombia para EE. UU.",
@@ -276,8 +342,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T15:51:26.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Colombia realizó piloto de trazabilidad bovina con miras a EE. UU.",
@@ -334,8 +399,7 @@
       "medio": "Debate",
       "fecha": "2026-12-16T13:30:01.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Alianza beneficiará a 70 ganaderos en Antioquia durante un año",
@@ -780,70 +844,6 @@
       "fecha": "2026-12-14T14:54:48.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Las prioridades de Augusto Beltrán en la presidencia de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVUzaTI0Y1FmcVVJbGQ2WXdfVmNHVGtLUWFIT1lGNnBhd3lmc3AzX2ZWX0tMcXpsUjVzRk9uOWZsVFRXUG55QUl1ZWJEOHFFaWFkcVMzcnhPYmUwenAzeGZIcVlQZEVYOFRVdFZ1VFpYUXlJenJxcU1reUZkSGpnemlPbGwyamkxY1UxTDU3Z3Y0VFFieXpJcHk4TFR3X2RjZEJuRlBEWVg?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-14T14:54:48.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "¿Por qué se descarta a las vacas lecheras cuando todavía pueden producir leche por más años?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGg4ZUxkeE1PX040WUVPQW4yWW9MRjMxMkdIeEVELWhlNVFUajFicWI5MlhFTUtuMnlBbWVUdDNjQzdmYTd0MzdfWXV2N0ZfWk43Q01LSzhJa2Fpd0VsZjlYWUxqX2RoMnpnRjZXcmJ2UDI2ZDU2ckY2T3FGVEY5S3J1bWRDWkVwYVBvbzRfYzNEZ3doNGxoY1hpMUh5TDM4OGNXZHR3N21udHd0MWhFWHpoYnhRZW8tTVdua0RITzRmdjVrV21QT0VCelhYT2JXSlpqMkFFcktadkxRYkF4YXU2bUTSAf8BQVVfeXFMTlR6MU9CbHZOWjRfUzBudTlVSndvb3RjRExJenY3SGJDa3pQVW41UDFrNkhzODVsS1ZPZjhrMDJWRTc4Q21NVXpkQ1VuMTU0RnZNdHIxUWRsME1fWTJod2VQZWtlbmt5aE9OVUdhRnJWbVNEUmFBRlFWQ3RyMHFybUszTk1XRXZzdGdzVXVGU3ZDMnBJVmhrNjlnQUhfZW5LNFU3RWlMSDBxa0xnS2Z4d0dmVDFsdl8zQmp5NWgwbjdBZS1uTXpfcXJ0WHR2Mlg2ZmN1cGRvMkRxS3VGNElLSmNTUlJBVFI1WF9zazlmUzVhcWN3Rm1ZZUQzR0tCak1B?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-14T14:29:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVRVE9SSmFUVnoxdHN2T0NyU2pjMXIzR2N4bkpZdU1JMFNCYjZQTlowVWs2Uk8zNHU2dmtIS2JJcGs1TDhaUl93bjIybmkySV91YzhyMGNBU1VPcnhqMzdUV184enNMSUlpT0luYXZIT0JEY2F5c0Q3YTJ3MDEtNjRiMHpDcV80M0tGRFB2R0s2dDVYdU16ZWFNZkI0Wk5PdmVNUTg5VXhsM3A5X3pCcVJkUDdleDJBaEFVc9IBvAFBVV95cUxNbElyMDhkaEFlSkV4cVNHMzRFTjFCdnAwVHRrb1E0S3U4eENQV2tST1hFNEF1cFhPQzN3OTk1MnJJSHpsNmNITTZHSFo2RkRZYTdQanU0MVJ2cE1Xa2RLa1JoMEUxN1ZRWHkzYmtKSlNmX1JodTBZa1U0NGNaT0dNaHhzNFRCUVhycUUwdTN3d3dQYTR1aEhPMklqVzRaVldycjZzU3FCakhDUV9aeThjeWVCRWQ4Z1RJdjA1Vw?oc=5",
-      "medio": "agronegocios",
-      "fecha": "2026-12-14T14:25:00.000Z",
-      "imagen": "",
-      "tema": "Vacunación"
-    },
-    {
-      "titulo": "Nelore, red sindhi y bonsmara, razas bovinas extranjeras que se abren camino en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnFQcVFGWkJwUkFfRkxvWDFXSUtlWGJqOVlsNEtaV1JnZlNkaU96Wm16VWEzVGI0Zlo2aUh3RjdqanpkTGNYVDdJenYySTdhRnEwWU83V1A0MnptTU8yb1ptQ1VZT1hPTlNLQTc3aUNqUDZpUVN2Zl9LdDJqY2otZE91VzhWWGhlZklJY1VFSXV1QXBzd2Z5cmsxZ1JLTTVHRV9CWk02R1Y3THo0aVp1VEZLeWd2Skc0N3dTZkFBNmxaeXlvSGVLTzNWdlrSAcwBQVVfeXFMT3UtSVlFQ2RTSmQzZ0laalpyUHktMUo4V1EwaGk0cWdvVF93eTEzcVR2dF96blNxNFZCdTdCUEV1SnZVbnhXSkZZcDNraHgzVUNwbEVOVThBajNMR1BtVEM3RE8tZE94anRzRk5penJaYkI5YWhRTFdxSzZPUzNoX2g4aHJZYUZtUl9nUEdVS2pvY010OTZ4RUxNa2tWUlNqOTBOS3dzdGVFcUMzc3BPQXJDQkdqMUhFYWpsbURYNTNfc0JRVzF0eVd2eWc4?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-14T14:18:49.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Los precios del ganado en pie suben, pero los operadores de fondos buscan salidas -- Market Talk",
-      "resumen": "Los futuros del ganado en pie en el CME cierran con un alza del 0,4% a 2,2035 dólares por libra. El ganado ha logrado mantenerse en el nivel de 2,20 dólares por libra o cerca de él en las operaciones.",
-      "link": "https://es.marketscreener.com/noticias/los-precios-del-ganado-en-pie-suben-pero-los-operadores-de-fondos-buscan-salidas-market-talk-ce7850dedd88f023",
-      "medio": "MarketScreener",
-      "fecha": "2026-12-14T13:28:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
-      "resumen": "Para el martes 15 de diciembre, el Ideam prevé lluvias fuertes en Chocó, el occidente del Cauca, Nariño, el piedemonte de Putumayo y Amazonas ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/ideam-prev%C3%A9-semana-de-tiempo-seco-en-el-caribe-y-la-orinoqu%C3%ADa-pero-lluvias-en-la-orinoqu%C3%ADa/ar-AA2jyiDt",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-14T13:23:39.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.302hDpL2W9OQBK4-Y3ZbYg&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Ganadería en Santiago: menos forraje y rodeos más reducidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaU1Qa2wzbWxwS3VXdHlYN21UTjJRT1FYZ2pNX1R6c3RHcGIzR2lSc0dIQm5nZjBtSU1zQ0J3Vm1fMEJjVzFnTXV1ZzVlaGROSEVJOTFhQXdwVDMtN1VsajhGSlRQNFllcHhPX3VkTVJzb2pnbVhtMERPeVBVT3RxdTNkdVE4VUZLRndvWnNoU1NldWNTWjI4SVV6S2NsUVlYcDhJdm9UWHQ?oc=5",
-      "medio": "Agroempresario",
-      "fecha": "2026-12-14T13:00:00.000Z",
-      "imagen": "",
-      "tema": "Pastos"
     }
   ]
 }
