@@ -1,7 +1,27 @@
 {
-  "actualizado": "2026-12-17T07:41:22.530Z",
+  "actualizado": "2026-12-17T12:15:13.666Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Uruguay alcanzará récord en consumo de carne en 2026 con más de 104 kilos por persona",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHowdjdjOGhyWXlZSXMyVnc2OGlaVEkwbDRLVmNqaUJmOFItR01neU1WWlFxS1hDbEVCWmhhbHhrb0hramJISWhJTlQydExBaHZZVmtoZ2RCNTNNWVFOVThzRC15M3dqZnVaUzEtNHl3dGE5QkxvbEdaaW9wVDBSY1FnWkxtRUFiUkc4YzFaWWZFTkdyRHRMS2VCVWJCejVCVkpGUTV4eUpIQ2dLSDlDb0ZGWks0N3ljNWZ0eQ?oc=5",
+      "medio": "Ganaderia.com",
+      "fecha": "2026-12-17T11:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T07:59:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Pide la CNOG vigilar reducción de cupo de importación de carne de res en 2027",
       "resumen": "",
@@ -20,6 +40,16 @@
       "fecha": "2026-12-16T22:35:35.000Z",
       "imagen": "",
       "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Uruguayos logran otro récord de consumo de carne",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFktYjBNVHJJdWlyR1J1TGFzclZSZ3l6VzBsV2kyZFBfNlk3SkpIaGpkTkNIcURROVBHU25jNlBGTGQ2cHl3dlExWGVWaThZS19FbkVISlVVaUlkVzBNNkZlX1Vtbm83WWhkRk13MTlMTnoyYTMyYjFyUHVMenlpdTN1emdLdTkzUzJQdzdtS1Mwd9IBlwFBVV95cUxPR05VQURhcnRGdk42TnpqT3pqbWoxRnh3ZUswV1k4N0RXTXNqU3J6NFd0SWRhR0lYTWNYWTR3QkU1RF9yNTlDRnBsdkNwTWFDN0ZJNkNpYzJIM1lwbE5fSWtFVUZzWldZcHNZb3pkdFJ3RkhNVURtZ0Z1UE9tRDN3TElvZE1nS0FnWmx5VWNMTEMxUmJ0ZmY0?oc=5",
+      "medio": "El Observador",
+      "fecha": "2026-12-16T21:27:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -86,7 +116,7 @@
       "titulo": "Al oído de Augusto",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUM1QS0yLTFlMllXNUI1N1otd1hXSGh4NmtJOGpqbGxYbl9RQ2d3UEFaVEpYdUQ3SjBuYTBWNm4tMTZiX05QYWtNRElISWh6UU1sNkNTbFc2cVZFdXp0MzlvVHQ4SzNRSHBKcFQta180VjNfVU9rWkExVjZ2ZFpmRHExeDBzQWlRM2k4T2ZIbDFtYlJQX1E2TnFPeWVxdGxyZUNz0gGjAUFVX3lxTE4ydHFhZGhMdkw0VWZjSVNYdUhyZWxDY2F1MmRWZlpQbENpaUpjY1hJa1M4VmpFbGVNZnNUM3dYT0laVmdvR0ZyQllUdlBZMTRSMW9HQTJidW82ZUFyM2c5b3pWd1NNNFBxaTB1YVlENUhsWnNiQVZsWGU0QmcxSi01YVJPQ1ZmS2x5YkszQy1UZXR3RVRTVXNGd0x4dDBOSjFEUnM?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-16T19:02:32.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -269,6 +299,15 @@
       "tema": "Región"
     },
     {
+      "titulo": "Opinión: Al oído de Augusto",
+      "resumen": "Por: Juan Gonzalo Botero Botero, exviceministro y expresidente de AEXGAN ...",
+      "link": "https://lavozdelaregion.co/opinion-al-oido-de-augusto/",
+      "medio": "La Voz de la Región",
+      "fecha": "2026-12-16T09:22:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.OFRISQD5IPSW4Gra1BECng&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "¡Huila protege su ganado con jornada de vacunación!",
       "resumen": "El Huila finaliza este 16 de diciembre el segundo ciclo de vacunación de 2026 contra la fiebre aftosa, la brucelosis bovina y la rabia silvestre, una ...",
       "link": "https://opanoticias.com/huila-protege-su-ganado-con-jornada-de-vacunacion/457448",
@@ -323,8 +362,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-15T21:24:42.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Durango tiene 126 mil cabezas de ganado listas para exportar a Estados Unidos",
@@ -333,18 +371,7 @@
       "medio": "MILENIO",
       "fecha": "2026-12-15T21:03:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Uruguayos logran otro récord de consumo de carne",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFktYjBNVHJJdWlyR1J1TGFzclZSZ3l6VzBsV2kyZFBfNlk3SkpIaGpkTkNIcURROVBHU25jNlBGTGQ2cHl3dlExWGVWaThZS19FbkVISlVVaUlkVzBNNkZlX1Vtbm83WWhkRk13MTlMTnoyYTMyYjFyUHVMenlpdTN1emdLdTkzUzJQdzdtS1Mwd9IBlwFBVV95cUxPR05VQURhcnRGdk42TnpqT3pqbWoxRnh3ZUswV1k4N0RXTXNqU3J6NFd0SWRhR0lYTWNYWTR3QkU1RF9yNTlDRnBsdkNwTWFDN0ZJNkNpYzJIM1lwbE5fSWtFVUZzWldZcHNZb3pkdFJ3RkhNVURtZ0Z1UE9tRDN3TElvZE1nS0FnWmx5VWNMTEMxUmJ0ZmY0?oc=5",
-      "medio": "El Observador",
-      "fecha": "2026-12-15T21:03:00.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "EPM aplicará cobros por exceso de agua y energía",
@@ -386,7 +413,7 @@
       "titulo": "Universidad de Cundinamarca obtuvo el Sello Ambiental Colombiano por ganadería sostenible",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUUzV2xRSUxyTExVVHVuSFNjZmJqN25hNGhjcE1jWmZuNHRSZHQyYlE0LUszenRreUVjdDYtWFFKVmdUbTZoaVplY1YzcjlDTWRhaVlKZnVPRzlYaG1Ja1FwSkJtei10UGdYQjl6dVpnbUpOSDZJUGdaSElueWh1U2JONmdBNGRQcFJJdU9zN2ZjaWx6TWM5cFcyeHJ2MnB1cnBudFM4ZklJRXlUdllzdVVkZWE5bTd5eDJGeTBvSWUtZW1XRDBDNEJubTlFd1d6Z2NJ0gHTAUFVX3lxTE9CNlpQMEMzdE8wWHBhMVhDLWtVbnIya2hOem9kR2VscjdUdXZlMXBNNllJbTFXRFd4RkQ5NXcwNXk0dnNiaVZBdXliNGN3WG9kVENiTnFUX3RXaWNaUDZxQmZaRlk4ZTFGSkMwcy1tLXBjMG9zdzlJZFVLOGZxOW4tREd5SzJURWV1OTdwV2dwQjRTLWdVci1Hakg4amxuRkdaVElsa3Zud3hpekZvdUtMYmFQdDdCUE9wc2lYT1lyc01Ia214UjM3T3JSZGZWV0ZuTGM?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-15T19:30:40.000Z",
       "imagen": "",
       "tema": "Ganadería"
@@ -439,20 +466,20 @@
       "sinFoto": true
     },
     {
-      "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T17:56:16.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "Arete electrónico, nuevo requisito para exportar ganado de Durango a Estados Unidos",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGZzdXgxOUIxV2xUQzJIbk1DSUNfMjR1U2w3ZF9WU210djlMLUVVOEpJdDhqOG8zLUpzS2E5cXljWkhUbTlkRzNlcDlBaFJ1WXNRbF81ZWc4RzRRWHI0eDdMZmcxN0pNWFkyb1ZhMkk1WEhRTmRxbFFMb1hNWUJjYWRPYTBfTWdjcnUxcFJsUlkwSE1EX1ZoVW4tT2VkdjMtUUREVmtpTkxFc3l2bmZiX2pqV1VSWTdqeHp1b2F2bUd5MEx2cHdKMWszZEt0c2JsYVNsajNEYS0?oc=5",
       "medio": "Notigram",
       "fecha": "2026-12-15T17:49:29.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
+      "titulo": "AMEG Pide Retrasar Importación de 63 Mil Toneladas de Carne de Bovino Hasta el Segundo Semestre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeG9GNjhpSHJYbW50bG55aW0weExERkJ1aVFaQTVXOTNiQlRaaDRmN2htSWJRNW9tSWViLVgzc0dEUy00ckZvYnBEalVXRFcxSXVJLW1NdmRuQ1duakdoamJUMXZHSUZGSkxoblY0cGVLSXNzcHByZDd4ZGh3VG1JNHpCZ0h0a0YtYUIwMFlZSkRpRXJ2eHU3S0NTcXNFOFJEaTRISkpfRTNlSkFIa2JsTEtHdlZvOEpjWjhDejVUVQ?oc=5",
+      "medio": "Diario CAMBIO22",
+      "fecha": "2026-12-15T15:44:13.000Z",
       "imagen": "",
       "tema": "Precios"
     },
@@ -817,33 +844,6 @@
       "fecha": "2026-12-14T10:26:51.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Ideam advierte por lluvias y riesgo de incendios forestales en Colombia: estas son las zonas bajo vigilancia y el pronóstico para los próximos días",
-      "resumen": "Mientras se esperan precipitaciones en sectores de la Amazonía, también hay municipios con alerta alta por posibles incendios.",
-      "link": "https://www.msn.com/es-co/noticias/otras/ideam-advierte-por-lluvias-y-riesgo-de-incendios-forestales-en-colombia-estas-son-las-zonas-bajo-vigilancia-y-el-pron%C3%B3stico-para-los-pr%C3%B3ximos-d%C3%ADas/ar-AA2jx261",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-14T09:38:35.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2Yg214FhO8LqTPGZopJQUQ&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Los récords de la lechería uruguaya, lo que pasa en los tambos y un contexto que preocupa",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU01BZVVIUzYtTE5Udmh1Y3VOd19Hc0tuYXVWZWV2RDlUM3UyaGRFUndGcnZMaFRnVVlvcGgzYVdRMGt3OUkyYmtMa192NUI3Y1RKU1hoRC1oSnk2ZDByOTY3YUZEaUp1QUIyMHBJYWJpOGx4eWdvOUxzQkhGSEN6LXpXMktlcHF5TWJ5OW5uR3A4cFRsc09uMlVQSDBrWnpnLUFLT1BCZ0NXbXFoTUVyU0xSU3pxaVRMYmdmMVJmeG5fNkU?oc=5",
-      "medio": "El Observador",
-      "fecha": "2026-12-14T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
-      "resumen": "Lee nuestro artículo sobre El ejercicio se llevó a cabo en Montería y permitió evaluar los procesos de identificación, movilización y seguimiento del ...",
-      "link": "https://www.agronegocios.co/finca/en-monteria-se-pone-a-prueba-el-seguimiento-del-ganado-que-pide-estados-unidos-4546295",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-14T06:25:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.E7jIt3IvDu62OOomSYzCvA&pid=News",
-      "tema": "Sanidad"
     }
   ]
 }
