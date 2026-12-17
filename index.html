@@ -481,6 +481,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('bc')"><div class="num" style="background:#8A5A2B">14</div><div><h3>Nuestra región: Bajo Cauca</h3><p>Ganado por municipio, sanidad del búfalo en nuestras fincas, bioseguridad, calendario del año, referentes y precio del ganado en pie.</p></div></button>
         <button class="card modulo" onclick="ir('par')"><div class="num" style="background:#3E7CB1">20</div><div><h3>Parcelas de La Paraguay (El Caracolí)</h3><p>Nuestra vereda en Caucasia: qué se produce, las crecientes del Cauca, diseño de la parcela, manejo del agua y cómo organizarse para vender.</p></div></button>
         <button class="card modulo" onclick="ir('rio')"><div class="num" style="background:#1F6E8C">27</div><div><h3>¿La orilla del río que pasa por tu finca es tuya?</h3><p>La franja de 30 metros que es del Estado, la que la ley pide en bosque, la ronda que acota la CAR y la cuenta antes de pagar una finca con quebrada. Con calculadora.</p></div></button>
+        <button class="card modulo" onclick="ir('seis')"><div class="num" style="background:#9A6B1F">28</div><div><h3>Criar vacas de principio a fin: 6 pasos</h3><p>Potrero en franjas, agua, sal mineralizada, sombra, sanidad y el ternero con su calostro. Con el video, una calculadora para su hato y examen.</p></div></button>
         <button class="card modulo" onclick="ir('fut')"><div class="num" style="background:#3E7CB1">15</div><div><h3>Especial: hacia dónde va la ganadería</h3><p>Tendencias, SINIGAN v6, mercados, El Niño 2026–2027, más reses por hectárea y el mayordomo del futuro.</p></div></button>
       </div>
       <h3 class="estante"><span>🧮</span> Herramientas</h3>
@@ -490,7 +491,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('lid')"><div class="num" style="background:#7B3FA0">21</div><div><h3>Liderazgo y salud ocupacional</h3><p>Dirigir la cuadrilla, resolver conflictos, habilidades para la vida, riesgos por tarea, mordedura de serpiente, SG-SST y derechos laborales 2026.</p></div></button>
         <button class="card modulo" onclick="ir('emp')"><div class="num" style="background:#1F6F8B">22</div><div><h3>La finca como empresa</h3><p>Costos por kilo y por litro, depreciación, flujo de caja, punto de equilibrio, indicadores, costo real del trabajador, crédito y precios 2026.</p></div></button>
         <button class="card modulo" onclick="ir('herr')"><div class="num" style="background:#2E6B3A">25</div><div><h3>Herramientas de campo</h3><p>El medidor de pH y CE FieldScout paso a paso, muestra de suelo, penetrómetro, aforo, pluviómetro, termómetro, cinta de peso, CMT, refractómetro y GPS. Con calculadoras y planilla en el celular.</p></div></button>
-        <button class="card modulo" onclick="ir('quiz')"><div class="num" style="background:var(--oro);color:#1C2420">✓</div><div><h3>Evaluación</h3><p>Pastos, salud, reproducción, registros, alimentación, ordeño, búfalos, nuestra región, el futuro, los números, las razas, los cerdos, los cultivos, las parcelas, liderazgo y salud ocupacional, la finca como empresa, el agua, las herramientas de campo, la orilla del río o todo junto.</p></div></button>
+        <button class="card modulo" onclick="ir('quiz')"><div class="num" style="background:var(--oro);color:#1C2420">✓</div><div><h3>Evaluación</h3><p>Pastos, salud, reproducción, registros, alimentación, ordeño, búfalos, nuestra región, el futuro, los números, las razas, los cerdos, los cultivos, las parcelas, liderazgo y salud ocupacional, la finca como empresa, el agua, las herramientas de campo, la orilla del río, los 6 pasos para criar vacas o todo junto.</p></div></button>
       </div>
     </div>
   </section>
@@ -5056,6 +5057,286 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
 
 
 <!-- ============ QUIZ ============ -->
+<!-- ============ MÓDULO 28: CRIAR VACAS EN 6 PASOS ============ -->
+<main id="v-seis" class="vista">
+  <header class="hero hero-foto" id="sp-hero" style="background-image:linear-gradient(180deg,rgba(18,58,36,.5),rgba(18,58,36,.94)),url(fotos/seis-franjas.jpg);background-position:center 40%">
+    <div class="wrap">
+      <span class="sello">Módulo 28 · De cero a cría</span>
+      <h1>Criar vacas de principio a fin: 6 pasos</h1>
+      <p>Dos fincas del mismo tamaño, con la misma tierra, el mismo pasto y la misma lluvia. En una caben 10 vacas y en la otra 30, y la diferencia casi no cuesta plata. Este es el orden en que se haría si mañana se empezara de cero: el potrero, el agua, la sal, la sombra, la sanidad y el ternero.</p>
+      <div class="cifra-hero">
+        <div><b>×3</b><span>más animales en la misma tierra con pastoreo en franjas</span></div>
+        <div><b>+5,4 kg</b><span>de leche al día por vaca solo por tener sombra</span></div>
+        <div><b>6 horas</b><span>para que el ternero aproveche bien el calostro</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subnav" id="subnav-seis">
+    <button data-a="sp-video">El video</button>
+    <button data-a="sp-1">1 Potrero</button>
+    <button data-a="sp-2">2 Agua</button>
+    <button data-a="sp-3">3 Sal</button>
+    <button data-a="sp-4">4 Sombra</button>
+    <button data-a="sp-5">5 Sanidad</button>
+    <button data-a="sp-6">6 El ternero</button>
+    <button data-a="sp-cuenta">La cuenta</button>
+    <button data-a="sp-repaso">Repaso</button>
+  </div>
+
+  <section id="sp-video">
+    <div class="wrap">
+      <p class="etq">Para ver primero</p>
+      <h2 class="titulo-sec">Cómo criar vacas, paso a paso y de cero</h2>
+      <p class="sub">Nueve minutos, sin palabras raras. Con datos de Fedegán, el ICA, universidades y ensayos de campo.</p>
+      <div class="card" style="padding:10px">
+        <video controls playsinline preload="none" poster="fotos/seis-franjas.jpg" style="width:100%;aspect-ratio:16/9;border-radius:12px;background:#000"><source src="seis-pasos-vacas.mp4" type="video/mp4"></video>
+      </div>
+      <div class="ojo"><b>Las dos cosas del principio.</b> Lo que triplica la carga es dividir el potrero (paso 1). El error que mata más terneros que cualquier enfermedad pasa en las primeras 6 horas de vida: que no tome calostro a tiempo (paso 6).</div>
+    </div>
+  </section>
+
+  <section id="sp-1" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 1 de 6 · El potrero</p>
+      <h2 class="titulo-sec">Divida el potrero: el segundo mordisco</h2>
+      <p class="sub">Lo que más plata hace perder sin que uno se dé cuenta.</p>
+      <div class="grid g2">
+        <div class="card bpg">
+          <img src="fotos/seis-franjas.jpg" alt="Ganado blanco pastoreando una franja angosta entre cercas, vista desde el aire" loading="lazy">
+          <p class="mut" style="font-size:.8rem">Franjas con cerca eléctrica: el ganado come una y la de atrás descansa.</p>
+        </div>
+        <div class="card">
+          <ul class="lista">
+            <li>Una vaca de <b>500 kilos</b> se come unos <b>70 kilos de pasto verde al día</b>: entre el 10 y el 14 % de lo que pesa. Todos los días.</li>
+            <li>En un potrero grande, donde el ganado se queda semanas, la vaca <b>no come parejo</b>: busca el pasto tierno que acaba de rebrotar y lo vuelve a morder una y otra vez.</li>
+            <li>Cada mordida obliga a la mata a sacar energía de la raíz para volver a crecer. Si la muerden antes de recuperarse, <b>la raíz se va quedando corta</b>. Eso es el <b>segundo mordisco</b>, que describió el francés André Voisin hace más de 60 años. Por eso tantos potreros terminan en peladero.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/seis-pasto.jpg" alt="Vacas Holstein comiendo pasto alto y verde" loading="lazy">
+        <div>
+          <h3 style="margin-bottom:6px">La solución: franjas y descanso</h3>
+          <ul class="lista">
+            <li>Con <b>cerca eléctrica</b>, que es barata, el potrero se parte en franjas. Las vacas comen una, pasan a la siguiente y la que dejaron descansa.</li>
+            <li>Descanso de <b>alrededor de 35 días</b> (UNAM). Depende del clima y del pasto, pero es buen punto de partida. Así la mata vuelve a tener hoja, raíz y fuerza cuando le toca otra vez.</li>
+            <li>En un ensayo de pastoreo Voisin en Entre Ríos (Argentina) <b>la carga se triplicó</b>. En el pastoreo extensivo de siempre no se llega ni a una vaca por hectárea.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ojo"><b>Si solo va a hacer una cosa de este módulo, haga esta:</b> divida el potrero. Para medir el pasto y planear la rotación, vea también el módulo 11 (Alimentación: pastoreo y aforo).</div>
+    </div>
+  </section>
+
+  <section id="sp-2" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 2 de 6 · El agua</p>
+      <h2 class="titulo-sec">Lo que más necesita la vaca no es comida</h2>
+      <div class="grid g2">
+        <div class="card">
+          <ul class="lista">
+            <li>Una vaca lechera toma entre <b>70 y 100 litros de agua al día</b>. Si da mucha leche, pasa de ahí.</li>
+            <li>La regla fácil: por cada litro de leche, la vaca necesita entre <b>3 y 4 litros de agua</b>. Y con el calor sube.</li>
+            <li>Una vaca de 30 litros de leche pasa de unos <b>90 litros de agua con 10 grados a unos 114 con 30 grados</b>.</li>
+            <li>Hasta una vaca seca, que no está dando leche, se toma entre <b>35 y 50 litros</b>.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/seis-agua.jpg" alt="Dos vacas tomando agua de un tanque" loading="lazy">
+          <h3>Fíjese en tres cosas</h3>
+          <ul class="lista">
+            <li><b>Limpia:</b> si el agua huele mal, la vaca toma menos.</li>
+            <li><b>Cerca:</b> si tiene que caminar mucho, va menos veces.</li>
+            <li><b>Que alcance para todas al tiempo:</b> las más tímidas se quedan atrás.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/seis-bebedero.jpg" alt="Ganado cebú tomando agua en un bebedero de cemento junto a la cerca" loading="lazy">
+        <div><h3 style="margin-bottom:6px">Así de sencillo</h3><p class="mut">Una vaca con sed come menos. Y una vaca que come menos da menos leche y engorda menos. El bebedero en cada franja vale más que muchos bultos de concentrado.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sp-3" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 3 de 6 · La sal</p>
+      <h2 class="titulo-sec">La sal mineralizada no es un lujo</h2>
+      <p class="sub">Lo que muchos hacen al ojo, y por eso falla.</p>
+      <div class="grid g2">
+        <div class="card bpg">
+          <img src="fotos/seis-sal.jpg" alt="Vaca cebú lamiendo un bloque mineral en un poste" loading="lazy">
+          <ul class="lista">
+            <li>El pasto solo no trae todos los minerales: <b>fósforo, calcio, zinc, cobre</b>.</li>
+            <li>Cuando faltan, la vaca no se preña, el ternero nace débil y uno le echa la culpa a la mala suerte.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/seis-saladero.jpg" alt="Saladero con techo de zinc en el potrero y novillos comiendo sal" loading="lazy">
+          <h3>La dosis tiene cuenta</h3>
+          <ul class="lista">
+            <li><b>12 a 15 gramos por cada 100 kilos de peso</b>, más <b>5 gramos por cada litro de leche</b>.</li>
+            <li>Para una res normal: unos <b>100 gramos al día</b> (Contexto Ganadero). Un puñado.</li>
+            <li>El saladero <b>bajo techo</b>, para que la lluvia no la lave, y <b>lejos del agua</b>, para que la vaca camine y reparta el pastoreo.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="peligro" style="margin-top:12px"><b>Sal de cocina no es sal mineralizada.</b> La blanca sola no trae el fósforo, que es justo lo que más falta en nuestros suelos.</div>
+    </div>
+  </section>
+
+  <section id="sp-4" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 4 de 6 · La sombra</p>
+      <h2 class="titulo-sec">Parece un detalle, hasta que ve los números</h2>
+      <p class="sub">Lo que más plata hace perder en tierra caliente.</p>
+      <div class="grid g2">
+        <div class="card">
+          <ul class="lista">
+            <li>La vaca sufre el calor mucho más que nosotros: deja de comer en las horas fuertes, jadea y gasta energía en enfriarse en vez de dar leche.</li>
+            <li>En el INIA de Uruguay le pusieron sombra a un grupo de vacas y a otro no. Las de sombra dieron <b>5,4 kilos más de leche al día</b> al inicio de la lactancia. Por vaca y por día.</li>
+            <li><b>Lo traicionero:</b> la leche no cae el día del calor. Cae <b>entre 36 y 48 horas después</b> (Universidad de Kentucky). Por eso casi nadie lo relaciona.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/seis-sombra.jpg" alt="Vacas a la sombra entre árboles grandes" loading="lazy">
+          <h3>La mejor sombra crece sola</h3>
+          <ul class="lista">
+            <li>Árboles dentro del potrero, en las cercas y en franjas: dan sombra, hoja y algunos hasta comida.</li>
+            <li>Si todavía no hay árboles, una <b>polisombra</b> mientras crecen ya cambia todo.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/seis-arbol.jpg" alt="Un árbol solo en medio de un potrero" loading="lazy">
+        <div><h3 style="margin-bottom:6px">Para seguir</h3><p class="mut">Árboles y cercas vivas en el potrero son un sistema silvopastoril. Cómo montarlo, con qué especies y con bancos de forraje, está en el módulo 11 (Alimentación: silvopastoreo).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sp-5" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 5 de 6 · La sanidad</p>
+      <h2 class="titulo-sec">Ya hay potrero, agua, sal y sombra: ahora a protegerla</h2>
+      <div class="grid g2">
+        <div class="card">
+          <h3 style="margin-bottom:6px">Vacunas</h3>
+          <ul class="lista">
+            <li>En Colombia la vacuna contra la <b>fiebre aftosa es obligatoria</b>: dos ciclos al año que hace el ICA con Fedegán. En 2026 el segundo ciclo fue del 27 de octubre al 16 de diciembre.</li>
+            <li>En el mismo ciclo se vacuna contra la <b>brucelosis</b>, a las <b>terneras de 3 a 9 meses</b>.</li>
+            <li>La brucelosis hace abortar a las vacas y <b>se pasa a las personas</b>. No es para dejarla pasar.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/seis-garrapatas.jpg" alt="Garrapatas pegadas en la piel de una res" loading="lazy">
+          <h3>Parásitos</h3>
+          <ul class="lista">
+            <li>Garrapatas por fuera y lombrices por dentro: las dos le roban sangre, peso y leche a la vaca.</li>
+            <li>El error: purgar a todas por calendario y siempre con el mismo producto. Así los parásitos se vuelven <b>resistentes</b>.</li>
+            <li>Lo mejor: que el veterinario mire la finca, haga un examen y diga cuándo y con qué.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/seis-cuaderno.jpg" alt="Mayordomo con sombrero anotando en un cuaderno, apoyado en la cerca del potrero" loading="lazy">
+        <div><h3 style="margin-bottom:6px">Un cuaderno por cada vaca</h3><p class="mut">Cada vaca con su número, su vacuna, su purga y su fecha. Parece aburrido, pero es lo que separa una finca que crece de una que siempre está apagando incendios. El cuaderno en el celular está en el módulo 10 (Registros).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sp-6" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Paso 6 de 6 · El ternero</p>
+      <h2 class="titulo-sec">El paso que paga todo lo demás</h2>
+      <p class="sub">Una vaca que no pare no produce. La plata de una cría está en un ternero por vaca por año.</p>
+      <div class="grid g2">
+        <div class="card bpg">
+          <img src="fotos/seis-cria.jpg" alt="Vaca blanca amamantando a su ternero en el potrero" loading="lazy">
+          <h3>La cuenta del ternero por año</h3>
+          <ul class="lista">
+            <li>La vaca está preñada unos <b>283 días</b>, casi nueve meses y medio, y entra en celo <b>cada 21 días</b>.</li>
+            <li>Para un ternero por año, tiene que volver a quedar preñada unos <b>80 días después de parir</b>.</li>
+            <li>En muchas fincas del trópico pasan hasta <b>540 días entre un parto y otro</b> (UNAM): año y medio. Es como perder un ternero cada tres años por vaca.</li>
+            <li>¿Por qué? Casi siempre por los pasos de antes: vaca flaca, sin minerales, con calor y con parásitos no entra en celo.</li>
+            <li>Las novillas, al toro <b>por el peso y no por la edad</b>: al menos la mitad de lo que van a pesar de adultas.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/seis-calostro.jpg" alt="Ternero mamando de la ubre de su madre" loading="lazy">
+          <h3>El error de las primeras 6 horas</h3>
+          <ul class="lista">
+            <li>El ternero nace <b>sin defensas</b>. Todas le llegan por el <b>calostro</b>, la primera leche de la mamá.</li>
+            <li>Su barriga solo las absorbe bien en las primeras horas. <b>Después de 6 horas la absorción ya cae.</b></li>
+            <li>Si no mamó bien, o la vaca es primeriza y no lo deja, queda desprotegido. Ahí vienen las diarreas, las neumonías y los terneros que se mueren a la semana sin que nadie sepa por qué.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/seis-ternero.jpg" alt="Vaca colorada con su ternero recién nacido en el potrero" loading="lazy">
+        <div>
+          <h3 style="margin-bottom:6px">La regla del calostro</h3>
+          <ul class="lista">
+            <li>Calostro igual al <b>10 % del peso del ternero</b> el primer día.</li>
+            <li><b>Por lo menos 2 litros en las dos primeras horas</b>.</li>
+            <li>Un ternero de 35 kilos: unos <b>3,5 litros</b>.</li>
+            <li>Si no lo ve mamar, ayúdelo. Ese rato vale más que cualquier remedio.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sp-cuenta" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Con calculadora</p>
+      <h2 class="titulo-sec">La cuenta de los 6 pasos para su hato</h2>
+      <p class="sub">Ponga sus datos y le da el pasto, el agua, la sal, las franjas, el calostro y las fechas del próximo ternero.</p>
+      <div class="card">
+        <div class="grid g2">
+          <div class="campo"><label for="sp-n">Número de vacas</label><input type="number" id="sp-n" min="1" step="1" value="20" inputmode="numeric"></div>
+          <div class="campo"><label for="sp-peso">Peso promedio de la vaca <span id="sp-peso-o">500 kg</span></label><input type="range" id="sp-peso" min="250" max="700" step="10" value="500"></div>
+          <div class="campo"><label for="sp-leche">Litros de leche por vaca al día (0 si es de carne o está seca)</label><input type="number" id="sp-leche" min="0" step="1" value="8" inputmode="decimal"></div>
+          <div class="campo"><label for="sp-clima">Clima de la finca</label><select id="sp-clima"><option value="0">Fresco (menos de 18 °C)</option><option value="1">Templado (18 a 24 °C)</option><option value="2" selected>Caliente (más de 24 °C), como el Bajo Cauca</option></select></div>
+          <div class="campo"><label for="sp-dias">Días que el ganado dura en cada franja <span id="sp-dias-o">1 día</span></label><input type="range" id="sp-dias" min="1" max="5" step="1" value="1"></div>
+          <div class="campo"><label for="sp-desc">Días de descanso de cada franja <span id="sp-desc-o">35 días</span></label><input type="range" id="sp-desc" min="20" max="60" step="1" value="35"></div>
+          <div class="campo"><label for="sp-ter">Peso del ternero al nacer (kg)</label><input type="number" id="sp-ter" min="15" max="60" step="1" value="35" inputmode="numeric"></div>
+          <div class="campo"><label for="sp-parto">Fecha del último parto de una vaca</label><input type="date" id="sp-parto"></div>
+        </div>
+        <div class="salidas" id="sp-out"></div>
+      </div>
+      <p class="mut" style="font-size:.8rem;margin-top:6px">El pasto se calcula con el 14 % del peso en pasto verde (una vaca de 500 kg, unos 70 kg). El agua, con 3 litros por litro de leche en clima fresco, 3,5 en templado y 4 en caliente, y nunca menos de lo que toma una vaca seca (35 a 50 litros). La sal, con 13,5 gramos por cada 100 kilos más 5 gramos por litro de leche. Son cuentas de orientación: el veterinario o el zootecnista ajusta según su finca.</p>
+    </div>
+  </section>
+
+  <section id="sp-repaso" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Repaso</p>
+      <h2 class="titulo-sec">Los 6 pasos, y lo que cuestan</h2>
+      <div class="grid g2">
+        <div class="card">
+          <ol class="lista">
+            <li><b>Potrero:</b> divídalo en franjas y dele unos 35 días de descanso.</li>
+            <li><b>Agua:</b> limpia y cerca, 3 a 4 litros por cada litro de leche.</li>
+            <li><b>Sal mineralizada:</b> unos 100 gramos al día, bajo techo y lejos del agua.</li>
+            <li><b>Sombra:</b> mejor si son árboles.</li>
+            <li><b>Sanidad:</b> vacunas al día y parásitos con el veterinario.</li>
+            <li><b>Ternero:</b> uno por vaca por año, con calostro en las primeras horas.</li>
+          </ol>
+          <div class="ojo"><b>Ninguno es caro:</b> una cerca eléctrica, un bebedero, un saladero, unos árboles y un cuaderno. Lo caro es no hacerlo.</div>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:6px">¿Cuáles cumple su finca hoy?</h3>
+          <div id="sp-chk"></div>
+          <div class="resultado-grande" id="sp-chk-res" style="margin-top:12px"></div>
+        </div>
+      </div>
+      <div class="ojo"><b>Antes de comprar las primeras vacas,</b> mande este módulo a quien esté pensando hacerlo. Le ahorra plata y sustos. Esto es material de estudio: las dosis de medicamentos, vacunas y purgas las define el veterinario.</div>
+    </div>
+  </section>
+</main>
+
+
 <main id="v-quiz" class="vista">
   <section>
     <div class="wrap">
@@ -5388,6 +5669,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
   <button data-v="herr"><span class="ic" style="font-size:.8rem;font-weight:800">25</span>Campo</button>
   <button data-v="cert"><span class="ic" style="font-size:.8rem;font-weight:800">26</span>Sellos</button>
   <button data-v="rio"><span class="ic" style="font-size:.8rem;font-weight:800">27</span>Orillas</button>
+  <button data-v="seis"><span class="ic" style="font-size:.8rem;font-weight:800">28</span>6 pasos</button>
   <button data-v="reg"><span class="ic">📒</span>Registro</button>
   <button data-v="quiz"><span class="ic">✅</span>Examen</button>
 </nav>
@@ -7206,11 +7488,12 @@ function iniciarQuiz(){
    <button class="opc" data-q="j">Herramientas de campo · ${PREG_HERR.length} preguntas</button>
    <button class="opc" data-q="v">Certificación agroecológica y regenerativa · ${PREG_CERT.length} preguntas</button>
    <button class="opc" data-q="y">La orilla del río y la ronda hídrica · ${PREG_RIO.length} preguntas</button>
-   <button class="opc" data-q="t">🎓 Examen completo · ${PREG_PASTOS.length+PREG_SALUD.length+PREG_REPRO.length+PREG_REG.length+PREG_ALI.length+PREG_ORD.length+PREG_BUF.length+PREG_BC.length+PREG_FUT.length+PREG_NUM.length+PREG_RAZ.length+PREG_CER.length+PREG_CUL.length+PREG_PAR.length+PREG_LID.length+PREG_EMP.length+PREG_AGUA.length+PREG_EURO.length+PREG_HERR.length+PREG_CERT.length+PREG_RIO.length} preguntas</button></div>`;
+   <button class="opc" data-q="d">Criar vacas en 6 pasos · ${PREG_SEIS.length} preguntas</button>
+   <button class="opc" data-q="t">🎓 Examen completo · ${PREG_PASTOS.length+PREG_SALUD.length+PREG_REPRO.length+PREG_REG.length+PREG_ALI.length+PREG_ORD.length+PREG_BUF.length+PREG_BC.length+PREG_FUT.length+PREG_NUM.length+PREG_RAZ.length+PREG_CER.length+PREG_CUL.length+PREG_PAR.length+PREG_LID.length+PREG_EMP.length+PREG_AGUA.length+PREG_EURO.length+PREG_HERR.length+PREG_CERT.length+PREG_RIO.length+PREG_SEIS.length} preguntas</button></div>`;
   $('q-caja').querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{
     const q=b.dataset.q;
-    PREG=q==='p'?PREG_PASTOS:q==='s'?PREG_SALUD:q==='r'?PREG_REPRO:q==='g'?PREG_REG:q==='a'?PREG_ALI:q==='o'?PREG_ORD:q==='b'?PREG_BUF:q==='z'?PREG_BC:q==='f'?PREG_FUT:q==='n'?PREG_NUM:q==='k'?PREG_RAZ:q==='c'?PREG_CER:q==='m'?PREG_CUL:q==='w'?PREG_PAR:q==='l'?PREG_LID:q==='e'?PREG_EMP:q==='h'?PREG_AGUA:q==='x'?PREG_EURO:q==='j'?PREG_HERR:q==='v'?PREG_CERT:q==='y'?PREG_RIO:PREG_PASTOS.concat(PREG_SALUD,PREG_REPRO,PREG_REG,PREG_ALI,PREG_ORD,PREG_BUF,PREG_BC,PREG_FUT,PREG_NUM,PREG_RAZ,PREG_CER,PREG_CUL,PREG_PAR,PREG_LID,PREG_EMP,PREG_AGUA,PREG_EURO,PREG_HERR,PREG_CERT,PREG_RIO);
-    quizNombre=q==='p'?'Pastos y Forrajes':q==='s'?'Salud Animal':q==='r'?'Reproducción':q==='g'?'Registros':q==='a'?'Alimentación':q==='o'?'Ordeño':q==='b'?'Búfalos':q==='z'?'Nuestra región':q==='f'?'Hacia dónde va la ganadería':q==='n'?'Los números del ganado':q==='k'?'Razas bovinas':q==='c'?'Porcicultura':q==='m'?'Cultivos menores':q==='w'?'Parcelas de La Paraguay':q==='l'?'Liderazgo y salud ocupacional':q==='e'?'La finca como empresa':q==='h'?'Agua: Keyline y cosecha de lluvia':q==='x'?'EuroTier 2026':q==='j'?'Herramientas de campo':q==='v'?'Certificación agroecológica y regenerativa':q==='y'?'La orilla del río':'Examen completo';
+    PREG=q==='p'?PREG_PASTOS:q==='s'?PREG_SALUD:q==='r'?PREG_REPRO:q==='g'?PREG_REG:q==='a'?PREG_ALI:q==='o'?PREG_ORD:q==='b'?PREG_BUF:q==='z'?PREG_BC:q==='f'?PREG_FUT:q==='n'?PREG_NUM:q==='k'?PREG_RAZ:q==='c'?PREG_CER:q==='m'?PREG_CUL:q==='w'?PREG_PAR:q==='l'?PREG_LID:q==='e'?PREG_EMP:q==='h'?PREG_AGUA:q==='x'?PREG_EURO:q==='j'?PREG_HERR:q==='v'?PREG_CERT:q==='y'?PREG_RIO:q==='d'?PREG_SEIS:PREG_PASTOS.concat(PREG_SALUD,PREG_REPRO,PREG_REG,PREG_ALI,PREG_ORD,PREG_BUF,PREG_BC,PREG_FUT,PREG_NUM,PREG_RAZ,PREG_CER,PREG_CUL,PREG_PAR,PREG_LID,PREG_EMP,PREG_AGUA,PREG_EURO,PREG_HERR,PREG_CERT,PREG_RIO,PREG_SEIS);
+    quizNombre=q==='p'?'Pastos y Forrajes':q==='s'?'Salud Animal':q==='r'?'Reproducción':q==='g'?'Registros':q==='a'?'Alimentación':q==='o'?'Ordeño':q==='b'?'Búfalos':q==='z'?'Nuestra región':q==='f'?'Hacia dónde va la ganadería':q==='n'?'Los números del ganado':q==='k'?'Razas bovinas':q==='c'?'Porcicultura':q==='m'?'Cultivos menores':q==='w'?'Parcelas de La Paraguay':q==='l'?'Liderazgo y salud ocupacional':q==='e'?'La finca como empresa':q==='h'?'Agua: Keyline y cosecha de lluvia':q==='x'?'EuroTier 2026':q==='j'?'Herramientas de campo':q==='v'?'Certificación agroecológica y regenerativa':q==='y'?'La orilla del río':q==='d'?'Criar vacas en 6 pasos':'Examen completo';
     qi=0;puntos=0;pintarPregunta();
   });
 }
@@ -7453,6 +7736,58 @@ const RIO_CHK=['Pedí el certificado de tradición y libertad y miré la cadena 
 checklist('ri-chk',RIO_CHK,'rioChk',s=>{const n=s.length,t=RIO_CHK.length;
   const m=n===t?'Hizo la tarea completa. Ya puede negociar sabiendo lo que compra.':n>=7?'Va bien. No firme hasta terminar la lista.':n>=4?'Faltan cosas que valen plata. Siga con la corporación y el plano.':'Todavía no sabe qué está comprando. Empiece por el certificado y el plano.';
   $('ri-chk-res').innerHTML=`<b>${n}/${t}</b>${m}`;});
+
+/* ---------- MÓDULO 28: CRIAR VACAS EN 6 PASOS ---------- */
+const PREG_SEIS=[
+ {p:'¿Cuánto pasto verde se come al día una vaca de 500 kilos?',o:['Unos 10 kilos','Unos 70 kilos','Unos 200 kilos','Unos 5 kilos'],r:1,e:'Entre el 10 y el 14 % de su peso: una vaca de 500 kg come unos 70 kg de pasto verde al día.'},
+ {p:'¿Qué es el "segundo mordisco"?',o:['La segunda comida del día','Morder la mata otra vez antes de que se recupere, hasta que la raíz se queda corta','Un pasto mejorado','Una enfermedad de la boca'],r:1,e:'Lo describió André Voisin: si la mata se vuelve a morder antes de recuperarse, la raíz se acorta y el potrero se vuelve peladero.'},
+ {p:'¿Cuántos días de descanso es un buen punto de partida para cada franja?',o:['Unos 5 días','Unos 35 días','Unos 120 días','No necesita descanso'],r:1,e:'Alrededor de 35 días según la UNAM; depende del clima y del pasto.'},
+ {p:'En el ensayo de pastoreo Voisin en Entre Ríos (Argentina), ¿qué pasó con la carga?',o:['Bajó a la mitad','Quedó igual','Se triplicó','Se duplicó el pasto pero no la carga'],r:2,e:'La carga se triplicó: tres veces más animales en la misma tierra.'},
+ {p:'¿Cuántos litros de agua necesita la vaca por cada litro de leche?',o:['Medio litro','Entre 3 y 4 litros','10 litros','Ninguno extra'],r:1,e:'La regla fácil: 3 a 4 litros de agua por litro de leche, y más con calor.'},
+ {p:'¿Cuánta agua toma una vaca seca, que no está dando leche?',o:['Nada','Entre 35 y 50 litros','Más de 150 litros','Unos 5 litros'],r:1,e:'Hasta una vaca seca toma entre 35 y 50 litros al día.'},
+ {p:'¿Cuál es la dosis de sal mineralizada?',o:['Lo que quiera comer','12 a 15 g por cada 100 kg de peso, más 5 g por litro de leche','Un bulto por semana por vaca','Solo en verano'],r:1,e:'Para una res normal da unos 100 gramos al día: un puñado.'},
+ {p:'¿Dónde va el saladero?',o:['Al lado del bebedero y al sol','Bajo techo y lejos del agua','Dentro de la quebrada','En el corral nada más'],r:1,e:'Bajo techo para que la lluvia no la lave, y lejos del agua para que la vaca camine y reparta el pastoreo.'},
+ {p:'¿Por qué la sal de cocina no reemplaza a la mineralizada?',o:['Porque es más cara','Porque no trae el fósforo, que es lo que más falta en nuestros suelos','Porque engorda mucho','Sí la reemplaza'],r:1,e:'La sal blanca sola no trae fósforo, calcio, zinc ni cobre.'},
+ {p:'¿Cuánta leche de más dieron las vacas con sombra en el ensayo del INIA de Uruguay?',o:['Nada','Unos 5,4 kilos al día al inicio de la lactancia','Medio kilo a la semana','20 kilos al día'],r:1,e:'5,4 kilos más por vaca por día, solo por tener sombra.'},
+ {p:'¿Cuándo cae la leche después de un golpe de calor?',o:['Ese mismo día','Entre 36 y 48 horas después','Al mes','Nunca cae'],r:1,e:'Según la Universidad de Kentucky cae uno o dos días después, por eso casi nadie lo relaciona.'},
+ {p:'¿A qué animales se vacuna contra la brucelosis en el ciclo?',o:['A los toros adultos','A las terneras de 3 a 9 meses','A todas las vacas paridas','A los terneros machos'],r:1,e:'Se vacuna a las terneras entre los 3 y los 9 meses de edad, en el mismo ciclo de aftosa.'},
+ {p:'¿Cuál es el error con los parásitos?',o:['Llamar al veterinario','Purgar a todas por calendario y siempre con el mismo producto','Hacer examen de materia fecal','Anotar las purgas'],r:1,e:'Así los parásitos se vuelven resistentes. Lo mejor es que el veterinario haga un examen y diga cuándo y con qué.'},
+ {p:'Para tener un ternero por año, ¿cuándo debe volver a quedar preñada la vaca?',o:['Al año de parir','Unos 80 días después de parir','A los 21 días','Cuando quiera'],r:1,e:'283 días de preñez más unos 80 días hasta la nueva preñez dan cerca de un parto por año.'},
+ {p:'¿Cuándo se manda una novilla al toro?',o:['Por la edad, al año','Por el peso: al menos la mitad de lo que va a pesar de adulta','Cuando se vea gorda','A los 6 meses'],r:1,e:'Por el peso y no por la edad.'},
+ {p:'¿Cuánto calostro necesita un ternero de 35 kilos el primer día?',o:['Medio litro','Unos 3,5 litros','10 litros','No necesita si la mamá está sana'],r:1,e:'El 10 % de su peso el primer día, y por lo menos 2 litros en las dos primeras horas.'},
+ {p:'¿Después de cuántas horas cae la absorción de las defensas del calostro?',o:['Después de 6 horas','Después de 3 días','Después de un mes','Nunca cae'],r:0,e:'Su barriga solo absorbe bien las defensas en las primeras horas; después de 6 horas la absorción ya cae.'}
+];
+document.querySelectorAll('#subnav-seis button').forEach(b=>b.onclick=()=>{
+  const el=document.getElementById(b.dataset.a);
+  window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-60,behavior:'smooth'});
+});
+function seisCuenta(){
+  const g=id=>Math.max(0,+$(id).value||0);
+  const n=Math.max(1,Math.round(g('sp-n'))),peso=g('sp-peso'),leche=g('sp-leche'),clima=+$('sp-clima').value,dias=g('sp-dias')||1,desc=g('sp-desc'),ter=g('sp-ter');
+  $('sp-peso-o').textContent=peso+' kg';$('sp-dias-o').textContent=dias+(dias>1?' días':' día');$('sp-desc-o').textContent=desc+' días';
+  const pasto=peso*0.14, factor=[3,3.5,4][clima], seca=[35,42,50][clima];
+  const agua=Math.max(seca,leche*factor), sal=13.5*peso/100+5*leche;
+  const franjas=Math.ceil(desc/dias)+1;
+  const calostro=ter*0.10;
+  const fe=d=>d.toLocaleDateString('es-CO',{day:'numeric',month:'long',year:'numeric'});
+  let fechas='<small>Ponga la fecha del último parto</small><b>—</b>';
+  const fp=$('sp-parto').value;
+  if(fp){const p=new Date(fp+'T12:00:00');const pr=new Date(p);pr.setDate(pr.getDate()+80);const sig=new Date(pr);sig.setDate(sig.getDate()+283);
+    fechas=`<small>Debe quedar preñada hacia</small><b class="fecha">${fe(pr)}</b><small>para parir otra vez hacia ${fe(sig)}</small>`;}
+  $('sp-out').innerHTML=
+   `<div class="salida"><small>Paso 1 · Pasto verde al día</small><b>${fmt(pasto*n/1000)} t</b><small>${fmt(pasto,0)} kg por vaca</small></div>`+
+   `<div class="salida"><small>Paso 1 · Franjas para la rotación</small><b>${franjas}</b><small>${dias} ${dias>1?'días':'día'} en cada una y ${desc} de descanso</small></div>`+
+   `<div class="salida"><small>Paso 2 · Agua al día</small><b>${fmt(agua*n,0)} L</b><small>${fmt(agua,0)} litros por vaca</small></div>`+
+   `<div class="salida"><small>Paso 3 · Sal mineralizada al mes</small><b>${fmt(sal*n*30/1000)} kg</b><small>${fmt(sal,0)} g por vaca al día · ${fmt(sal*n*30/40000)} bultos de 40 kg</small></div>`+
+   `<div class="salida"><small>Paso 6 · Calostro el primer día</small><b>${fmt(calostro)} L</b><small>y por lo menos 2 L en las dos primeras horas</small></div>`+
+   `<div class="salida">${fechas}</div>`+
+   `<div class="salida dest"><small>Sombra (paso 4) y sanidad (paso 5)</small><b>${n} vacas</b><small>necesitan sombra para todas al tiempo y un renglón cada una en el cuaderno: número, vacuna, purga y fecha.</small></div>`;
+}
+['sp-n','sp-peso','sp-leche','sp-clima','sp-dias','sp-desc','sp-ter','sp-parto'].forEach(i=>$(i).addEventListener('input',seisCuenta));seisCuenta();
+const SEIS_CHK=['El potrero está dividido en franjas con cerca eléctrica','Cada franja descansa unos 35 días antes de volver a pastorearla','Hay agua limpia y cerca en cada potrero, y alcanza para todas al tiempo','Hay sal mineralizada (no de cocina) en un saladero con techo y lejos del agua','Hay sombra para todo el ganado, ojalá de árboles','Las vacunas de aftosa y brucelosis están al día','Las purgas las decide el veterinario con examen, no el calendario','Cada vaca tiene su renglón en el cuaderno: número, vacuna, purga y fecha','Las novillas van al toro por el peso, no por la edad','Cada ternero que nace toma calostro en las primeras horas y alguien lo verifica'];
+checklist('sp-chk',SEIS_CHK,'seisChk',s=>{const n=s.length,t=SEIS_CHK.length;
+  const m=n===t?'La finca cumple los 6 pasos. Ahora a medir y anotar para seguir mejorando.':n>=7?'Va bien. Mire cuál falta: casi siempre es el que más plata deja.':n>=4?'Hay pasos baratos sin hacer. Empiece por dividir el potrero y la sal mineralizada.':'Empiece por el paso 1: dividir el potrero. Es el que más cambia la finca.';
+  $('sp-chk-res').innerHTML=`<b>${n}/${t}</b>${m}`;});
 
 /* ---------- PWA ---------- */
 let evInst=null;
