@@ -1,7 +1,37 @@
 {
-  "actualizado": "2026-12-18T14:36:07.890Z",
+  "actualizado": "2026-12-18T19:25:58.209Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkxCbTdpai1KdXMwcVFLZVlzcFJuYzVRbUtwdEtIdlRvdHV2VVB0SG13eVdwd3RudktUU2ZYOHJPSGdxRVhrT19DRHZUWkhLblRzbmNQS1drdWQyLVdQNFFuVFlGeW9Kc3RZLThpYnNtblN0Y3ZxbzZkclNuNGNZNzVRQldvOFIzM2cxNEh4WUdvdXpUY3JySFNQMkZmVVpaYlV1LUw1RFY5WHdlTmhhMUljWUl0RlY2bHB2UUUxcW00ZVZaeDJB0gHMAUFVX3lxTE1sZ3VrRFIwRFRnWmdRNl9YellQNlVjUnUwTkVuRWYyTEtuMkhPT2QycEU3THhqVmNhM0h5SGF4ZC1PUGl4WHhydk1acU8xc0lpVHBTXzA3Q2U5UEc0VlBaMjVlUWd2bm1IWFdkdHNSZllqRlNqWmQtUVkyZ3VVRXFGTkdIRExGTzlBX0JhTm5rRVFWRlFveTh5aEgxQXJoazJIcUNTYnB3ejE4T0R4MTA2OTNKWFN3M1BKbmlMMWZaM2J1VUpMeXkyRGxJUQ?oc=5",
+      "medio": "El Observador",
+      "fecha": "2026-12-18T16:36:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Asocebú y Minagricultura impulsan la genética ganadera",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3Yxc29HNlhIX0VTby1KRDQxOTlIcWNpaHlCYVhrbUFKdDM4SzBrQVRGY2lZZHpiaGJsMlI1YWtVaFBPbnFUVzBlYWVfbTZ2TWFVNGJNcWZzVTVmdW9jdnpVb2tzZU1ZOHNTSEh5LVJmYWdrTndhbEpkbnN4OWFBb2hNSl94R3dxMlV2ZXNTMEMxMmFGSWU3Vi1TSkk0aHhSSFBPLTExbGVwaWVjWU1MbURqODUwSU01Vl9n?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-18T14:45:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-18T13:53:42.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
       "resumen": "",
@@ -13,10 +43,20 @@
       "sinFoto": true
     },
     {
+      "titulo": "El agro no puede pagar la factura del acuerdo con Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2xaNk1aVWo1Tm1sTmJzSVF4eDZULXZhb2U4S3BLbjNMekdaa1Z5Y3RWWXZOMWZDd3RiWUw1cGxrd0xUUHFLTmt2VG9rSFFBaUpFNTJIU3gxNExvQ3AycWNMUnlnVXBuTTBzeFlTcTVrV1laZmN5VzJRSjM4cG1VR0otTWRtSWJDLURaNUFnQnh0aFFfMmY1QjFhQ2txME53cEVHbjFYWk0?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-18T13:51:20.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "Fedegán alerta por posible impacto de los lácteos estadounidenses en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalJRRGpPMHcyZWRpWlRscmdBRV84SktlSVZlWDNfMlYxbkgxT00zTm9vdVBDbWRDd1RyRHZSSllmNnA2RkZxMHRHSG9GUDhsUUV5MUdERWQtQlFyWU8xbXFvX1BHMzlfTFNNeHhjQVBleUhka2tZMkhfeUIzd2hFR2JENkgwZlIzNGN2VjZnM2Q1UE5hSGxKUmJOc01VUjJfdzV6ZGNfTGktRkFoSzRjTndxUWw?oc=5",
-      "medio": "www.elproductor.com",
+      "medio": "El Productor (Ecuador)",
       "fecha": "2026-12-18T13:34:57.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -33,6 +73,24 @@
       "sinFoto": true
     },
     {
+      "titulo": "Economía colombiana perdió impulso y apenas creció 0,59 % durante octubre",
+      "resumen": "El crecimiento de la economía colombiana volvió a mostrar señales de debilidad. En octubre de 2026, la actividad económica avanzó apenas un 0,59 % frente al ...",
+      "link": "https://diariolalibertad.com/2026/12/18/economia-colombiana-perdio-impulso-y-apenas-crecio-059-durante-octubre/",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-18T10:49:00.000Z",
+      "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/construccion1.webp",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Germán Bahamón ve a Colombia para ser potencia agroexportadora en los próximos 10 años",
+      "resumen": "Lee nuestro artículo sobre El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, las cuales podrían agravarse ...",
+      "link": "https://www.agronegocios.co/agricultura/german-bahamon-ve-a-colombia-para-ser-potencia-agroexportadora-en-los-proximos-10-anos-4549958",
+      "medio": "Agronegocios.co",
+      "fecha": "2026-12-18T10:07:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Y4mkbs6eIC9mtCBijgVo3g&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Lluvias destruyen pastizales en el sur de Veracruz y ponen en riesgo la alimentación del ganado - Diario de Xalapa",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR0h5dFZ3WWFSNVRDT3NLZ1JvY05rWVFCX2NoOHpGTDBBMTJybU90d0NiSHlIV09RVndpck5XTWdGTG9ZUV82Z3pOZWFNUzlXX3RsQjVhT0RsSHBMTmNSa250cjJCYUQ3NXlkY0V2UTNudDQ0ZGNyZ2haeGFUWVh2a2FvMThkZDVhVURqeXpjM3hBQy1fdHgyMWNaUmc2OE5EcEZOUzdXbWVtWTBneno5SFFVbHV5b3RhRUFWRDh5RFh4bTFZSDI1THRReWdhRFg1NmxTTlJac2txNDVX?oc=5",
@@ -41,6 +99,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Economía colombiana creció 0,59 % en octubre: industria, construcción y agro registraron caídas",
+      "resumen": "La actividad económica en Colombia perdió ritmo en octubre de 2026. El Indicador de Seguimiento a la Economía (ISE), publicado por el Departamento ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317375/economia-colombiana-crecio-059-en-octubre-industria-construccion-y-agro-registraron-caidas/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-18T08:22:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.N_wjI2Q6MTkmy8IbTVwXeg&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "¿La leche colombiana será desplazada por la de Estados Unidos? La advertencia que sacude al campo",
+      "resumen": "La leche colombiana enfrenta nuevas preocupaciones por el acuerdo con Estados Unidos. Conozca qué advierte la SAC sobre la leche en polvo.",
+      "link": "https://portalnews.co/nacional/leche-colombiana-acuerdo-estados-unidos",
+      "medio": "PortalNews",
+      "fecha": "2026-12-18T08:04:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8Xt3uXY2qEp8Sjzely8ujA&pid=News",
+      "tema": "Leche"
     },
     {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
@@ -245,21 +321,21 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Fedegan alerta por importaciones de leche de EE.UU., pero ve oportunidad para exportar carne",
+      "resumen": "El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, ls cuales podrían agravarse con el aumento de las importaciones ...",
+      "link": "https://www.msn.com/es-co/dinero/general/fedegan-alerta-por-importaciones-de-leche-de-ee-uu-pero-ve-oportunidad-para-exportar-carne/ar-AA2jNU0K",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-17T13:44:55.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.UGwZ1qLvj-MY9Rcjx7KRZw&pid=News",
+      "tema": "Leche"
+    },
+    {
       "titulo": "Fedegán analiza el nuevo acuerdo comercial con Estados Unidos y advierte retos para los lecheros",
       "resumen": "Fedegán valora la reducción arancelaria en el nuevo acuerdo con Estados Unidos, pero advierte sobre los riesgos para los productores de leche y ...",
       "link": "https://ifmnoticias.com/economicas/fedegan-analiza-el-nuevo-acuerdo-comercial-con-estados-unidos-y-advierte-retos-para-los-lecheros/",
       "medio": "ifmnoticias",
       "fecha": "2026-12-17T13:44:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.4As5ve8N7brALy9a0wy0mA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegan alerta por importaciones de leche de EE.UU., pero ve oportunidad para exportar carne",
-      "resumen": "Lee nuestro artículo sobre El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, ls cuales podrían agravarse ...",
-      "link": "https://www.agronegocios.co/finca/fedegan-alerta-por-importaciones-de-leche-de-ee-uu-y-ve-oportunidad-para-exportar-carne-4549263",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-17T13:44:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.soDFTkUsAQ7sV3xzzG6g9g&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -274,7 +350,7 @@
     {
       "titulo": "El negocio tambero encara 2027 con cambios en las reglas de juego",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnPSAdIBQVVfeXFMT01LSVAxN2RHYzhsQTBHQlBRb2QwaXVsR3AxQXdqc3lLYUxEandfNGtOR29razkzVUU1QmpWR0Q4LVotWUwtdXIzQTR0NHk5LWh0WjE1bThNZkN6NkhHd0phQmplMHVLa1diVjhVOGJHbjFtSG9XWDEwcUJQWDg1dXEzQnpVRjkxclJjbE9fMWh3NFFQbzBJYV9FY29odms0MThCT3VZYmtZXzZjWTh6NEQycHV6VXF0cnp0eHBPeTFPbUJMTlBXWUtPNFJLOEE0ZnRn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnM?oc=5",
       "medio": "Infobae",
       "fecha": "2026-12-17T12:38:00.000Z",
       "imagen": "",
@@ -402,8 +478,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T21:25:52.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Riesgo de sequía en Colombia: alerta para Bolívar y Córdoba",
@@ -412,8 +487,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T21:11:24.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
@@ -422,8 +496,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T20:48:46.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ganado de Durango podría recuperar hasta 30% de su valor ante reapertura de frontera de EU",
@@ -432,8 +505,7 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-16T20:47:14.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Durango deja de recibir 340 mdd por suspensión de las exportaciones de ganado a EU",
@@ -556,6 +628,15 @@
       "tema": "Pastos"
     },
     {
+      "titulo": "El USDA informa sobre las ventas de carne de vacuno fresca para procesamiento del 16 de diciembre de 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0owVzJkMGJMcjVKUjUwX3M0TWZ5V3haNnNtRnNSQW03X28tQjBMNk1aV2FJcEt2UzN2dk42LWREYVU1MFNYWDBvandoVEVGYnJ3RnNyY0kxd0xUcGgtaHFwSDhFcG9hZS1zbzFrMU0tajBwZHA0Z2JFQ2IyekwwQWlJUXdHdE9hZmJ5cHVPLWhWZFF0bXlTcQ?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-16T17:12:10.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "Cae el consumo de carne vacuna en Argentina: llegó a 44,4 kilos por persona",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEFLOW5WSW1BVDdKeDdXRUl4YjkzVWttN2lCREhzV2IwVktBNTFNY3ZaVU5RUV9ySjFidTFnWjFMbl9CQVVkN2x4VzhaWlR6amlVRlZ4NUp5Ykx0NjVLVUl3azBkLUpWbFl6Y2ZzT2hFY1JraXVYVlFrQzlvc0VnaHhJRFVMbXJMNGsxU2d6a0ZuMG1hd0QxVGxzd0pyS2NpcGQwOUNXbTROeDE1TGRZX0RwMVJJdVF0alpMUGlUTlBhNVFIZEdMZmlUUFrSAdIBQVVfeXFMTmNnODF4U2NJRWgzbnpfcFdDMDFBWENIbXgxWVlYaTJZcWMzUkd3WlhoX3B5TW5FbkNHcGtCamRlTTgxWnNOV29tM0dHcVF2Ym5jUVRrdkRlaVFHQk5NR3JqOVQ2RVNYTkVMb0dHRnp0cm15eDl3WWxDdVVrQXpFVklBRTFsVU4zVjVSdkRPMjY4R08zR2RaUVowZVZQbUN3Z3VRZ195dnRLOXNSV2NzVjdtazZXNkJmVEdzRnVRN3I3LUp0UmlXa0xMQVN5NU00VERn?oc=5",
@@ -674,15 +755,6 @@
       "tema": "Fedegán"
     },
     {
-      "titulo": "Precios del cerdo en pie en México",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-16T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
       "titulo": "¡Huila protege su ganado con jornada de vacunación!",
       "resumen": "El Huila finaliza este 16 de diciembre el segundo ciclo de vacunación de 2026 contra la fiebre aftosa, la brucelosis bovina y la rabia silvestre, una ...",
       "link": "https://opanoticias.com/huila-protege-su-ganado-con-jornada-de-vacunacion/457448",
@@ -771,80 +843,6 @@
       "fecha": "2026-12-15T20:22:26.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ganadería caprina refuerza su preparación frente a El Niño",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HQWFJZ190bFV5SmFxeENuOGJidUhhWkJmMVNtUkxXZ2pvOW5XTnNUNG94LTRtNnkycnNmUlpIWkdwRG93YkNpQmdKeHNtblU5WFc2MzNPdm9GeEdLV1Z2bkxFX1YzeEdubDVTM09yQjAtZDRXRURyemFPdw?oc=5",
-      "medio": "Revista Lombriz",
-      "fecha": "2026-12-15T19:48:01.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Universidad de Cundinamarca obtuvo el Sello Ambiental Colombiano por ganadería sostenible",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUUzV2xRSUxyTExVVHVuSFNjZmJqN25hNGhjcE1jWmZuNHRSZHQyYlE0LUszenRreUVjdDYtWFFKVmdUbTZoaVplY1YzcjlDTWRhaVlKZnVPRzlYaG1Ja1FwSkJtei10UGdYQjl6dVpnbUpOSDZJUGdaSElueWh1U2JONmdBNGRQcFJJdU9zN2ZjaWx6TWM5cFcyeHJ2MnB1cnBudFM4ZklJRXlUdllzdVVkZWE5bTd5eDJGeTBvSWUtZW1XRDBDNEJubTlFd1d6Z2NJ0gHTAUFVX3lxTE9CNlpQMEMzdE8wWHBhMVhDLWtVbnIya2hOem9kR2VscjdUdXZlMXBNNllJbTFXRFd4RkQ5NXcwNXk0dnNiaVZBdXliNGN3WG9kVENiTnFUX3RXaWNaUDZxQmZaRlk4ZTFGSkMwcy1tLXBjMG9zdzlJZFVLOGZxOW4tREd5SzJURWV1OTdwV2dwQjRTLWdVci1Hakg4amxuRkdaVElsa3Zud3hpekZvdUtMYmFQdDdCUE9wc2lYT1lyc01Ia214UjM3T3JSZGZWV0ZuTGM?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-15T19:30:40.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Carne bovina: retos para diversificar las exportaciones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWRKbFdNNXZYQ0lPamZ0Uzl0Wk05d1B6bXliNDRTSTRjOUtMb2Q2NHdpbzNXZ2JDMXRHTF9DemJweWhlVDNUc1dGWURUMG5ib0ZiNmxtb3dDZmw0Z1UzN25kV1NITVlrZzRuZ1pLVVFsN0tJazUtM2lpbFRQeDBuMUVuN0N4TkJOUnkxQUVpaXBoWWFqU3R2UVpaQ2VSaFhSa1NienhoYXc4Zw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T19:00:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Mercado de ganado para sacrificio de Nebraska: informe del 14 de diciembre - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFZxb2R5d2FOUEdQTDQ3T25fZUVkVVRZOEdRTmFMVFJ3RjdlTWtoTTdYVl9DVGtiNE9vQkdlVzRjVVJyeWllLW90NHBjRTVMSGFSQ1BtS05iaTh5LUhwZ1o2WG1vLVFnQksxVmZobExhNC10YVdYdWIydXpKRXNxbExsc0d6S3lwbzVJN2NlTjVjdll2QTcw?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-15T18:30:38.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Inactivo el comercio de ganado vacuno en Centro Sur el lunes | Resumen del USDA - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmU2Uzh5YTZEV01Sdm5FaVJreDJfUUZnV0hGQl9nRVNfZldyaWxIbjNUU2pvQVZNTGhrYndnRUVYN1NiQzcxUWJrZ2FFNmJOOE1uZTRCWTVmU1VMM1p6MXd2UVZEcVR1UTRpVW5OTFV3cHlIMHY2QW14LURVemE5SHJiUjBYeWV3d0UyVXlPVE03WEkz?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-15T18:22:37.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Marruecos necesita tres millones de ovejas para la Fiesta del Sacrificio",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmUzT1FZaDB2RUNSaUtBNnNaNDNsbHNwU3Z0a04tMUpoMk9sV3drLXN4Tng3ZVotc3JmX0NmR3lZcldfTjRMenB2QTBqVjVBY3Bkb2VEODZVSEpVYks0VV9FRGo0WExtTDJqWHdzMEVtazB4alBxVUV3NFVqekZmc2xFdDRVZ1pzc0ZRMmxPWGdyOEVEU0JydGM0eWtFdm9td0diMThZdjRIZHp6cnVNNXFlNi1kMnE4VXZ1RFVnSGZQSThlTDZZWE1R0gHeAUFVX3lxTFA0anZYdFFUcURWUk9VVmZNaFdKX2RYSEpZNzJObDdXa3ZZazNLX1FpTXdsM1RqbHFtSkQtRWdhRE9XRlFwRU1uTnl2MW40ZXdKbm8wUzl6Z1JxZWMtYnlSZm1GY1lRTUtYMDBxUkVUNFVwdTFNcVFMQzQtd2ktd2xRWGtwWEE0OFlrUHhKMUs3OG91VHJ3ZUlGeVFTREs5LWZtbjB0dnBoZzlITlRGeVNJUnNSclJxTHp5RTNqdl9yaGE0bU52VUljSnV2cGRrOTVtWl9ac2FXR3ctXzVkZw?oc=5",
-      "medio": "La Razón",
-      "fecha": "2026-12-15T18:17:01.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Iowa y Minnesota: 228 cabezas compradas con precio base según fórmula el 14 de diciembre - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelJfNjllRUZRRlNFVkRfMWFULWVQNV9May1JcElFU09aLWI1RWpheERWeWpPdng3d3VLZVg0ZTlGcW14YXQ0RFRlMVJEZV9VOWUtNkMtWDNENUthRU5kLXVOWDBXZUJBczI2ZUM3Q1drTnlRcFJnaFE2VkVyMmV5WU5jbjlObWo1SXpMbVNaWQ?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-15T18:12:23.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Arete electrónico, nuevo requisito para exportar ganado de Durango a Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSGZzdXgxOUIxV2xUQzJIbk1DSUNfMjR1U2w3ZF9WU210djlMLUVVOEpJdDhqOG8zLUpzS2E5cXljWkhUbTlkRzNlcDlBaFJ1WXNRbF81ZWc4RzRRWHI0eDdMZmcxN0pNWFkyb1ZhMkk1WEhRTmRxbFFMb1hNWUJjYWRPYTBfTWdjcnUxcFJsUlkwSE1EX1ZoVW4tT2VkdjMtUUREVmtpTkxFc3l2bmZiX2pqV1VSWTdqeHp1b2F2bUd5MEx2cHdKMWszZEt0c2JsYVNsajNEYS0?oc=5",
-      "medio": "Notigram",
-      "fecha": "2026-12-15T17:49:29.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
