@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-18T19:25:58.209Z",
+  "actualizado": "2026-12-18T22:57:47.794Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Eliminados aranceles para la leche en Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGdXU3BtS2FtZ2VVdlhnSE9qY1VZdTE5RktzVjdyUm9WdkhQMVJUWnlsX0pWSjNtZEZwOFhnblB2WkJIaDhBdm9vaE0wOWJKeEZXYmU3ajVhY3lsakxCWWphSl9hdXU2QUU0cWtkQ0N2aTlHY1M4SlEyalpuRDI4T3UtTQ?oc=5",
+      "medio": "El Frente",
+      "fecha": "2026-12-18T21:56:45.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
       "resumen": "",
@@ -10,6 +20,16 @@
       "fecha": "2026-12-18T16:36:00.000Z",
       "imagen": "",
       "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Asocebú y Minagricultura se articulan para impulsar la productividad ganadera",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3Yxc29HNlhIX0VTby1KRDQxOTlIcWNpaHlCYVhrbUFKdDM4SzBrQVRGY2lZZHpiaGJsMlI1YWtVaFBPbnFUVzBlYWVfbTZ2TWFVNGJNcWZzVTVmdW9jdnpVb2tzZU1ZOHNTSEh5LVJmYWdrTndhbEpkbnN4OWFBb2hNSl94R3dxMlV2ZXNTMEMxMmFGSWU3Vi1TSkk0aHhSSFBPLTExbGVwaWVjWU1MbURqODUwSU01Vl9n?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-18T14:45:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
       "sinFoto": true
     },
     {
@@ -23,7 +43,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
+      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
@@ -33,7 +53,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
+      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
@@ -119,6 +139,15 @@
       "tema": "Leche"
     },
     {
+      "titulo": "Economía colombiana pierde fuerza: creció apenas 0,59 % en octubre y la industria y el agro registraron caídas",
+      "resumen": "El crecimiento anual se desaceleró frente al 3,24 % de octubre de 2025. Industria, construcción y agro retrocedieron.",
+      "link": "https://www.msn.com/es-co/noticias/otras/econom%C3%ADa-colombiana-pierde-fuerza-creci%C3%B3-apenas-059-en-octubre-y-la-industria-y-el-agro-registraron-ca%C3%ADdas/ar-AA2jSq83",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-18T08:02:08.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qvtx2hXl3TJhBBCl2M_oGQ&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUZsSU1MR2JqNW1pSEZpcnhTYjh2M210Z1VHWk5nWThabWFSRnplNHlOUGMxb2ZXY204UTYzMXNqRXJnaWJiV1paZFBveDJNZmdpZ0xUVEZFcGtsQmdnRnhqbzZrXzJuUVZMNk1kNTZ3a1BfZXhiaWQydVRWalBNRjU3ZDU4dVZMQ2FheDBhNmVDdWt3ek1LRjg0Rjc2ZHNDZTc0RkNiSXc5MjBqSEVtUXFuUTM1Rnd6NnBSbklUTlJnMFVGMXVJOWFVRHYtRHo4VXBOcl9oUHk5b1hHeHFvZmt6Wm8xVjQ?oc=5",
@@ -146,6 +175,16 @@
       "fecha": "2026-12-18T04:44:53.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.6-ANGr56PsWQyNqAXJPsKA&pid=News",
       "tema": "Clima"
+    },
+    {
+      "titulo": "De ordeñador a líder de ganadería sostenible en Tame, Arauca",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcW91WWZja012QTM4cDdtY3kzYkNCT0R3Z2hvb0VEVW4teGd6ZnkycW1VTzhXV1ctUEZDalFsRXppYmlwM3FhNXVwUVBMeVR3Vk5VTFl6NlR6dVo1dERNWGNyTFIwVERHRHUxRFFzcUQ0dmxyaTVBdkdJS2E0aF9rT1BHOHRla1VpcGR2YTl5dTNwSEVlRFhkeDVtbmViZW12bzhvcXpjNEZaZmVTalEtOWUxTy0tNHpJUmc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T23:27:14.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Aumento del salario mínimo podría incrementar consumo de carne y leche",
@@ -350,7 +389,7 @@
     {
       "titulo": "El negocio tambero encara 2027 con cambios en las reglas de juego",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnPSAdIBQVVfeXFMT01LSVAxN2RHYzhsQTBHQlBRb2QwaXVsR3AxQXdqc3lLYUxEandfNGtOR29razkzVUU1QmpWR0Q4LVotWUwtdXIzQTR0NHk5LWh0WjE1bThNZkN6NkhHd0phQmplMHVLa1diVjhVOGJHbjFtSG9XWDEwcUJQWDg1dXEzQnpVRjkxclJjbE9fMWh3NFFQbzBJYV9FY29odms0MThCT3VZYmtZXzZjWTh6NEQycHV6VXF0cnp0eHBPeTFPbUJMTlBXWUtPNFJLOEE0ZnRn?oc=5",
       "medio": "Infobae",
       "fecha": "2026-12-17T12:38:00.000Z",
       "imagen": "",
@@ -688,7 +727,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T15:51:26.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Sanidad"
     },
     {
       "titulo": "Piloto de trazabilidad bovina en Colombia para EE. UU.",
@@ -755,6 +794,15 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Precios del cerdo en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-16T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "¡Huila protege su ganado con jornada de vacunación!",
       "resumen": "El Huila finaliza este 16 de diciembre el segundo ciclo de vacunación de 2026 contra la fiebre aftosa, la brucelosis bovina y la rabia silvestre, una ...",
       "link": "https://opanoticias.com/huila-protege-su-ganado-con-jornada-de-vacunacion/457448",
@@ -798,51 +846,6 @@
       "fecha": "2026-12-15T23:00:00.000Z",
       "imagen": "",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fenavi prevé caída del 6,2 % en la producción de huevo en 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnZQbXR6M1RNRnBPS1hDY3F2Wl9vTUlKLXRBUmc2cU9sN2ZvSHFFejB1ZHd0NFNYQkhTYm80ZzJnSUFlN0JQQjFTTFVYaHJ5VmpZMlg3MTRjX0I1SWJxTVNaUVlLaGhMQmZJNGNYVm02WUNubzY1c2t1TW80b2Q4UUhxTkt5ZUx4c0hUWE1fQ2ZLUjlCTFFoV3RtTEFfdlBHVHRWTA?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T21:24:42.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Durango tiene 126 mil cabezas de ganado listas para exportar a Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORW5sbzNydFR2c3dZdkExbTd5bjU4X1hReE5tOEt2TzhZRGhiNHk0aHRZaTBSaFBVRW9iVFBTUmxUSWhnendZX1dHY2VXVTBNcy1sUlFBS1NjVXh1enNzdmVIR1RpY1hUUTR6XzljV1lBVW43czZZVEt6Y3dSaFNQTFJSYWh1TWxp0gGIAUFVX3lxTE8tdmtGRE15QkxtUlhHVjVuNjJneFNDSEVXck5XZmlqMDVGWFEzSENsTnpwVk82ZGVYZzQzaWNNYndydTZUaGV4cUpIaTJ1Zm5WR2d1eHAyaXRPTmFiQzBKM2xuLUFxSGhFNjFRcjFUZ2RpQ1RKS09yTktfUXFFQUNBYkduY0FEeHA?oc=5",
-      "medio": "Milenio",
-      "fecha": "2026-12-15T21:03:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "EPM aplicará cobros por exceso de agua y energía",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3FSa0dfV0xRcFFvWDhLNGViclpmZWo1bWlSQzk5Ym5zUGdJbXMtZU9iRW5EVmJGWmZRY25kZzdmcnlLMXd0TUM5VTNjYzhIMDFDS1BIVDR3UkF2MlpNbXZlWV9DYTFZLTZCQm5NaXFQZjJQUVQ1aWtMWlBDUTdSZHAxemd5VmF1RTFOMXJrYThDd0NX?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T20:40:44.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Humberto Lora revela cómo Fedegán fortalecerá las regiones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTRwQ2dDTUJuNUZCM1lGMkdMdEN0SWJ3ZjNLd3lPNzdpWEpCYU9RT1NkR3RfMUNLSHNLLXl3Qkw1bTNzVllxdXRhYzAtcnJidnJVcVYzazJUS09hdV95RHpVVDhQelRreWtvTkQxYTlvdEhxLXhoTGp3MUoyYWJ4c19MZGRuT01uOFJiTzYwYjNGUmlYLWlvTXVoWG1lWlM0Y2c?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T20:33:33.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Salario mínimo 2027: acuerdo histórico y aumento del 10,1 %",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVMzZG16QzItR1c3UzZTTlhLTkNzR09CX2p5YmxEemRvdWg0Y1ZrOVhOb3JCTGx2MGl6ekE5WlVqNkxCbTFfTzZmNi1XbDFQTFVYN1RSZEM1Z25ZOTc1UkhHRHpoNGZVUW1HM3RiQTdWSzlqRVk3WDRwdjlYeVhiLWE1TEFScGRwUVppdzd6RTE5OGRoVjJGN2NYLWw0SVE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-15T20:22:26.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
