@@ -1,12 +1,42 @@
 {
-  "actualizado": "2026-12-17T22:59:22.559Z",
+  "actualizado": "2026-12-18T01:59:33.421Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Lluvias destruyen pastizales en el sur de Veracruz y ponen en riesgo la alimentación del ganado - Diario de Xalapa",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR0h5dFZ3WWFSNVRDT3NLZ1JvY05rWVFCX2NoOHpGTDBBMTJybU90d0NiSHlIV09RVndpck5XTWdGTG9ZUV82Z3pOZWFNUzlXX3RsQjVhT0RsSHBMTmNSa250cjJCYUQ3NXlkY0V2UTNudDQ0ZGNyZ2haeGFUWVh2a2FvMThkZDVhVURqeXpjM3hBQy1fdHgyMWNaUmc2OE5EcEZOUzdXbWVtWTBneno5SFFVbHV5b3RhRUFWRDh5RFh4bTFZSDI1THRReWdhRFg1NmxTTlJac2txNDVX?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-18T00:07:47.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Aumento del salario mínimo podría incrementar consumo de carne y leche",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWVHWE8tdXNhT3k0MW9HakhMLTdxLUZIdmxseUdFb3VBc1lhQVRTRGNDWEpjSW5NQjR5anFDV2hNTnpDeUxxbEpqZG9qeC1iVlN6NEdDMWdyeXJsVHFLTnp4NXkyUnNoSV93cHZzMUJfS1liUTdQOThvNlN5cWRMSGpyZXp2M05KUUVzekNJT2kzRXd4emxsZDd1b1VQTkFCcGxOSnlGVWxvdERNUzBRaC1R?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T23:14:38.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Así fue el golpe de $15.921 millones al narcotráfico",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUxSdDc2bXhQQkkway13SDFDT2d1QldTQTdkMXlLb0hDeVNGNmRaWDBuQ2FIVDJ1Y0pYaEpNSmJXY25sTHl4R2tmV1BoUmV3ZEdJSXJRdi12ZnNvMTdnN28yczdSME54ZFRUWExFc1ZnVWY1MVNQMGdVZW9reE5sSWl6MFR6Sjk3bGhTT1pxTEFmRjhIcDA2NQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T22:34:47.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Siete departamentos rompieron récord de calor en este mes de diciembre",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlF5MnR2eUNhRDl3VVpySG4tUjVlQnVFdGpYWHhhUVpwN1F4dDVpeG1YVTZTWGVYQUZWVFEyTmpINjJjMHJzZ2ZIU3Zhd01IeWFfRXhORFFqUEstS0o2al9tTGVhRHRmR2ZGRDgxN1diUmo0TTdDQWc4TWd4N0FyamNST2pobFAxUFFENkR6RkhkZ21tTld6ZFF5THQwQmJGemR1NlNvTUVxd0dMakU0SWtR?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T21:27:07.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -28,16 +58,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQkpRdEhONzBqUFVfQ3g2NC1sbEp3dUVDaXBodkdQUzdJMmRmdzN1eGEzLUhsd1lSZWk5VFRoakx3Um95RVJkYmpPQmxyOU8teVVPelFzTXlHc1VHcGFVcEpmVU82MXlSREF5bTlxQW9ncHF5aTl0MVdBc3FpTFVlR0RGUE1oWkJxTzhZRHJnUmVRdWNjTXlOTE9pN2NlZ0lwdHlOMjlHNWJWWU9WcXZDQmNKYWhqWkpXX1NTRGJFSQ?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T20:30:37.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Así fue el golpe de $15.921 millones al narcotráfico",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUxSdDc2bXhQQkkway13SDFDT2d1QldTQTdkMXlLb0hDeVNGNmRaWDBuQ2FIVDJ1Y0pYaEpNSmJXY25sTHl4R2tmV1BoUmV3ZEdJSXJRdi12ZnNvMTdnN28yczdSME54ZFRUWExFc1ZnVWY1MVNQMGdVZW9reE5sSWl6MFR6Sjk3bGhTT1pxTEFmRjhIcDA2NQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T20:12:35.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -66,7 +86,7 @@
       "titulo": "La grandeza de la ganadería colombiana",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3psMGVfZmNXTUw1RG54cWpOcTBnWU9zZGJNYjVuMFE1eElSZ0RQdnVyQXdMeHdIeWhlM3A3eU9vdHFqVjhMckVGVVlnRzFOTnNZQm9INUV2NUUxdkxjXzJBTGlKa1hmT19NOXg2RlZ5ZzFnTzhTUjhwUkNIaWZ0NEpKb1hTQQ?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T19:20:55.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -76,7 +96,7 @@
       "titulo": "15 mil productores afectados por la sequía recibirán heno y silo",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzR3Vm9wem5iZEZMTzJuN19DOVEtWDNLSEVXa254M3EzME14dmZDWmxsNFh0Y1ZxRFVweXF0ZmIzUHhGQjB2Smc1UEc1UVdJUkVKM3FMNER6WnNDSTN0d2l4cXJLX0EwNU96M3ItRlRTMm1MTWVNc3k5cHlGNkxkZmdFLXFhRmc4c3dGSFRkU0dPdDBTbzF2WlJBSlZ5RGZ1NUF4MDI2bXFVUQ?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T18:43:46.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -331,6 +351,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "La raza Normando mostrará su potencial lechero en Firavitoba",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFB6YTRXNWJ5YU43WWx1MzlMbVJuZmhGelM5RWRicVo5ZG9DTEI2bkh4SkM4WEVHa3d3U1hPYmg5dk1CalNWc0ZsMmFTT2NaOXZ5MTVtY21nZEVUZlNPdVp1WlVDcEgyUUZiQlhEZ0pGOG1MSjRmT2UwaGhCd1ltMm9VaTA0d1NVck00N2d2RHBaYkNVVXF6SEt4Z0pXQTF6YjVtLQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-16T19:36:20.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "Raza Normando expondrá su potencial lechero en Firavitoba",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFB6YTRXNWJ5YU43WWx1MzlMbVJuZmhGelM5RWRicVo5ZG9DTEI2bkh4SkM4WEVHa3d3U1hPYmg5dk1CalNWc0ZsMmFTT2NaOXZ5MTVtY21nZEVUZlNPdVp1WlVDcEgyUUZiQlhEZ0pGOG1MSjRmT2UwaGhCd1ltMm9VaTA0d1NVck00N2d2RHBaYkNVVXF6SEt4Z0pXQTF6YjVtLQ?oc=5",
@@ -367,8 +397,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T17:42:45.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Importaciones de lácteos crecieron 53,8%: leche en polvo concentra el 71,4% de compras",
@@ -451,6 +480,15 @@
       "fecha": "2026-12-16T16:41:00.000Z",
       "imagen": "",
       "tema": "Pastos"
+    },
+    {
+      "titulo": "Los precios del ganado en pie se hunden antes del informe del USDA -- Market Talk",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYW1yOUx4RThSanVKREM4UXYxdFlic19PTWExZEFfWE5ndGRXZ1E0Q2VnR1VORThvRDN4cEVXSUhlbWJNSExmWmtPMEJvRFk3bE0yNVhfZmM2VVUyWEpJUUVkR2p0ZUtESTA2QmtYaGFGUWNSbjRhSzZHbVJ0UGJuSHVjS2RMR2QtMmNZNEJ3azhIRUMzMlNLaUliQU5MTjlYTjJaNlFBdVh1ajRyNDU1YlBNNlhjMGlFNGZ2ZVc4OGE2RG5JRDhubzNxZEdMMkk?oc=5",
+      "medio": "MarketScreener España",
+      "fecha": "2026-12-16T16:17:23.000Z",
+      "imagen": "",
+      "tema": "Precios"
     },
     {
       "titulo": "Precio al productor continúa sin mostrar señales de recuperación y presenta caída de 1,6% a octubre",
@@ -638,7 +676,7 @@
       "titulo": "Universidad de Cundinamarca obtuvo el Sello Ambiental Colombiano por ganadería sostenible",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeUUzV2xRSUxyTExVVHVuSFNjZmJqN25hNGhjcE1jWmZuNHRSZHQyYlE0LUszenRreUVjdDYtWFFKVmdUbTZoaVplY1YzcjlDTWRhaVlKZnVPRzlYaG1Ja1FwSkJtei10UGdYQjl6dVpnbUpOSDZJUGdaSElueWh1U2JONmdBNGRQcFJJdU9zN2ZjaWx6TWM5cFcyeHJ2MnB1cnBudFM4ZklJRXlUdllzdVVkZWE5bTd5eDJGeTBvSWUtZW1XRDBDNEJubTlFd1d6Z2NJ0gHTAUFVX3lxTE9CNlpQMEMzdE8wWHBhMVhDLWtVbnIya2hOem9kR2VscjdUdXZlMXBNNllJbTFXRFd4RkQ5NXcwNXk0dnNiaVZBdXliNGN3WG9kVENiTnFUX3RXaWNaUDZxQmZaRlk4ZTFGSkMwcy1tLXBjMG9zdzlJZFVLOGZxOW4tREd5SzJURWV1OTdwV2dwQjRTLWdVci1Hakg4amxuRkdaVElsa3Zud3hpekZvdUtMYmFQdDdCUE9wc2lYT1lyc01Ia214UjM3T3JSZGZWV0ZuTGM?oc=5",
-      "medio": "agronegocios",
+      "medio": "Agronegocios",
       "fecha": "2026-12-15T19:30:40.000Z",
       "imagen": "",
       "tema": "Ganadería"
@@ -805,42 +843,6 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNM3BvLUh2cUVBZVJlV19VWEk5d1E4bkNhTDNabzVKRktzWDB1YzJEaERlSGZfcWZhVUxYUDNwNkdCSzh3amZDYk5QUFJIQWZsRFZZSjFzWEd4VUxKRnpKdzAzMll3d1FwSUktcTJjUl8wNVhqM0R0WUs5SVBkYmhwZ1pQNDZsczhVS3F0YW5ocVJLV0dkMHctX19URmNXZ2xaRlVKVnJaT3RXNlRZXzdTY2hQdFY2dlRyUl9oZVBkUlhKNXpGNHNKQS1WWkdtOFUyUW4taExJaDdhT3g1bWpzZFNBWUZ1aGRZRi1VUXRLa1UzNkhQSzdyT2tXbEtsQQ?oc=5",
       "medio": "Enfoque Diario de Zamora",
       "fecha": "2026-12-15T07:07:28.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Fedegán buscará llevar la carne colombiana a 60 destinos, incluido Estados Unidos",
-      "resumen": "La Federación Colombiana de Ganaderos (Fedegán) seguirá apostando por la apertura de mercados internacionales para la carne colombiana, con la meta de ...",
-      "link": "https://emisoraatlantico.com.co/economia/fedegan-buscara-llevar-la-carne-colombiana-a-60-destinos-incluido-estados-unidos/",
-      "medio": "Emisora Atlántico",
-      "fecha": "2026-12-15T05:15:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.A86XgJXuHETZCxgrmt4-1g&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "\"Son cuatro años, no creo que sea más\": el nuevo jefe de Fedegán se pone límite tras los 22 de Lafaurie",
-      "resumen": "No contempla convertir su presidencia en una gestión prolongada y aseguró que su propósito es preparar a quienes puedan asumir el relevo.",
-      "link": "https://www.lafm.com.co/economia/nuevo-presidente-fedegan-limite-cuatro-anos-fedegan-lafaurie-420258",
-      "medio": "La FM",
-      "fecha": "2026-12-15T04:29:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.tH1KVyIZUVu0ixNU3GNQrg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿En qué departamentos se esperan lluvias este martes? Este es el pronóstico del Ideam",
-      "resumen": "Mientras el Caribe, la Orinoquía y buena parte de la región Andina tendrán una jornada mayoritariamente seca, las lluvias más intensas se concentrarán ...",
-      "link": "https://www.elespectador.com/ambiente/en-que-departamentos-se-esperan-lluvias-este-martes-este-es-el-pronostico-del-ideam/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-15T03:51:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.8-S0akrJoj_nh3UaGNT7Ig&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "AMEG pide posponer al segundo semestre cupo de carne importada",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXYtdEsxYXFhME83a2RGeFJyVjFLR3dSN3gtc0ppMkpTTVFCOXZmZXRVOF90RllLRm0wMk5aWUQ5Wlg3cElDaU1MbjdMZ3YtbGxtNFJDRmtmNEZEUG9CV0NSOVBkYXV2eEVXdnRUZzFaS0ktYmFZLU4ySWtGYm5YQVVCRHF1YmlKbGs0ejg0VllSOHZUQUJwcEExZlkxc0pJOU5kNENFcUlXYTlQZUdKYzFFZmtYSEly0gG-AUFVX3lxTE9JX2M5Q213LUJvMGhoS1Vjek8xcUw4eDFESDl0V2dEVkxGMnRyR085U3pESi1DMnZ3akJCZENxSm9mXzhOc1BBMVl5a3BEeHJfNEEzdGRzekxOa2NWb0ljOTdkR29iVkMwSnZLbnItcl95N28zM3djTXdpLVc0cWZRUkx4eUhWNzNfMlBMbGpSY01tcWpYZ3B2NWVWb2VUTEpYVWZUTXc5ZkVfSWthRWltUlN0WnJPYmh4NW5LM3c?oc=5",
-      "medio": "El Economista",
-      "fecha": "2026-12-15T02:49:37.000Z",
       "imagen": "",
       "tema": "Precios"
     }
