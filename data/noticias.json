@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-19T17:47:04.344Z",
+  "actualizado": "2026-12-19T20:46:29.194Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNExkX1JINlRuM1NPS1JNNllkTE5GYWlsU3k0c0tXTjVsWW9Ybm04a1VqVnc4UXdXZm9SVy1QMGVqUW5EOXlrY0NCTW83OWN2OHRRSjNLSnVidmR3T3B4VF82anlSM3NtVzQyVE1EaVlmeEluaEEwRVRsdmlkckJsbFIwOGppRmgzQXJOd2hWeFBzTFcwQTJvV05DUDVHaDYtSTFYZkZ6Qlg0UzNxTDJpYUxGcWE0NnY5MTgyVXE4RGl0Tm14eFd2OE11TkM5cVc2SWJxQ0Zyd3Z6LWs4QWJibDNVOXJITzY5LWJr?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-19T13:53:45.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
     {
       "titulo": "Detalles del acuerdo comercial entre Colombia y Estados Unidos",
       "resumen": "El acuerdo elimina aranceles a productos nacionales estratégicos. Aunque hasta el momento no se conoce el texto final, algunos sectores expresan preocupación.",
@@ -66,16 +76,6 @@
       "fecha": "2026-12-18T17:17:00.000Z",
       "imagen": "",
       "tema": "Leche",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkxCbTdpai1KdXMwcVFLZVlzcFJuYzVRbUtwdEtIdlRvdHV2VVB0SG13eVdwd3RudktUU2ZYOHJPSGdxRVhrT19DRHZUWkhLblRzbmNQS1drdWQyLVdQNFFuVFlGeW9Kc3RZLThpYnNtblN0Y3ZxbzZkclNuNGNZNzVRQldvOFIzM2cxNEh4WUdvdXpUY3JySFNQMkZmVVpaYlV1LUw1RFY5WHdlTmhhMUljWUl0RlY2bHB2UUUxcW00ZVZaeDJB0gHMAUFVX3lxTE1sZ3VrRFIwRFRnWmdRNl9YellQNlVjUnUwTkVuRWYyTEtuMkhPT2QycEU3THhqVmNhM0h5SGF4ZC1PUGl4WHhydk1acU8xc0lpVHBTXzA3Q2U5UEc0VlBaMjVlUWd2bm1IWFdkdHNSZllqRlNqWmQtUVkyZ3VVRXFGTkdIRExGTzlBX0JhTm5rRVFWRlFveTh5aEgxQXJoazJIcUNTYnB3ejE4T0R4MTA2OTNKWFN3M1BKbmlMMWZaM2J1VUpMeXkyRGxJUQ?oc=5",
-      "medio": "El Observador",
-      "fecha": "2026-12-18T16:36:00.000Z",
-      "imagen": "",
-      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -193,6 +193,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
+      "resumen": "Las expectativas del mercado de ganado gordo apuntan a una recuperación de precios en enero condicionada por la llegada de lluvias ...",
+      "link": "https://www.elobservador.com.uy/agro/estabilizacion-del-precio-el-ganado-gordo-las-claves-del-mercado-el-cierre-del-ano-n6067673",
+      "medio": "El Observador",
+      "fecha": "2026-12-18T08:36:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.2ywbH32C2B31iIM17cm3uQ&pid=News",
+      "tema": "Precios"
     },
     {
       "titulo": "Economía colombiana creció 0,59 % en octubre: industria, construcción y agro registraron caídas",
@@ -602,6 +611,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Ganaderos venezolanos le abren la puerta a Fedegán: esto proponen",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWFZenNrV1FPYllYNS15TjY3dXFMMWJkVTJEQVF2eTc1MU1OS3hLMnRVSWxiSkg2ZHg0elZ6YlFVMHp4X0ZEX2dMYlBzQk16MDhRUFp5dGlUZHk2aks4d01ORklCQzh3NFBodkFlTE4tV3FiVXFJdzhQSWVuNlFRa2V5VjY1b2lYb2RJZy02RFJwRHhraGZsV3pWZXNtMWRrN2I2SGhxM0Z1QQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-16T21:43:51.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "Uruguayos logran otro récord de consumo de carne",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFktYjBNVHJJdWlyR1J1TGFzclZSZ3l6VzBsV2kyZFBfNlk3SkpIaGpkTkNIcURROVBHU25jNlBGTGQ2cHl3dlExWGVWaThZS19FbkVISlVVaUlkVzBNNkZlX1Vtbm83WWhkRk13MTlMTnoyYTMyYjFyUHVMenlpdTN1emdLdTkzUzJQdzdtS1Mwd9IBlwFBVV95cUxPR05VQURhcnRGdk42TnpqT3pqbWoxRnh3ZUswV1k4N0RXTXNqU3J6NFd0SWRhR0lYTWNYWTR3QkU1RF9yNTlDRnBsdkNwTWFDN0ZJNkNpYzJIM1lwbE5fSWtFVUZzWldZcHNZb3pkdFJ3RkhNVURtZ0Z1UE9tRDN3TElvZE1nS0FnWmx5VWNMTEMxUmJ0ZmY0?oc=5",
@@ -828,25 +847,6 @@
       "fecha": "2026-12-16T15:51:26.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Toyota presentó la nueva Hilux en Latinoamérica y fortalece su apuesta industrial en Argentina",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVC1fM3RvQVBZWk0tTUN3UzBQTGttaW5YeEFwVzdaNEc0c0ZQOUxUQ0ZTTVhwQmNxTFdJdm5XN3FEYVVlZF9UbWFfZGR3MGtOVU1mRnROdmR3VElQcTF1My1NeVI0UG1rQzI0QzBGd05EdmtEUzJJYmhHTEpodFJRdDhoODlIN2tpMXF4NExtZFVkYXlhdnptTzZSdFJLV3dmZUZWMDViYjk2elFmUHBXaVlGck5tWVJ4Z2lvVXktNC1GeUxlQlRFaFpKOHVlS05qejhqTk1uWdIB2AFBVV95cUxNUTZqWFRVOG15WXlOS3lVNU8xTXJQRHhrMXBOSkx3dVZnSDRJdlZHWjc4ZUpncXl5WUpSSDJSWGdjMzh2aHpBMlRUUk1xMmd4dlZZX1l2V1dnYVUyalUyZmRHVVNsZmV6NVJSeXdDalNWX3VkTTN5b1ZjZnJWaVJfQ1dGbnk2Sl83R212dUdFaGQ4OHFfRGZVM2FVejhZajN2M2lMNjdfaTU0MXEzaXFBS3pNcnRZQ016amx2OFZCSm53RFNRSFV0cnhXeUNoQWk3aXI4Ui12Unc?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-12-16T14:01:41.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "“El poder transforma a las personas”: María Fernanda Cabal sobre Abelardo de la Espriella",
-      "resumen": "La presidenta del partido Republicano cuestiona las formas del presidente, habla de la salida de Lafaurie de Fedegán y de los avales para 2027.",
-      "link": "https://cwmas.com.co/poder/2026/12/16/maria-fernanda-cabal-abelardo-poder/",
-      "medio": "cwmas",
-      "fecha": "2026-12-16T13:58:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.dEEJEe88RmIyREkN8VksMg&pid=News",
-      "tema": "Fedegán"
     }
   ]
 }
