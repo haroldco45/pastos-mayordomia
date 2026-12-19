@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-19T20:46:29.194Z",
+  "actualizado": "2026-12-19T23:41:03.544Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
+      "resumen": "Conozca cómo se desarrolla la producción de carne de búfalo en Colombia, sus beneficios nutricionales, características, ventajas ganaderas y oportunidades comer ...",
+      "link": "https://www.hsbnoticias.com/noticias/produccion-de-carne-de-bufalo-en-colombia-alternativa-ganadera-con-grandes-oportunidades",
+      "medio": "HSB Noticias",
+      "fecha": "2026-12-19T14:24:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.aT2rp1XbmSPlhgsUrSAelA&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña",
       "resumen": "",
@@ -211,6 +220,15 @@
       "fecha": "2026-12-18T08:22:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.N_wjI2Q6MTkmy8IbTVwXeg&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "La cobertura de posiciones cortas impulsa los precios del ganado -- Market Talk",
+      "resumen": "La cobertura de posiciones cortas vuelve a impulsar los futuros del ganado en pie en las operaciones matutinas, y el contrato más activo sube un 1,4% a 2,221 dólares por libra. El avance en ...",
+      "link": "https://es.marketscreener.com/noticias/la-cobertura-de-posiciones-cortas-impulsa-los-precios-del-ganado-market-talk-ce7850d2db8bfe25",
+      "medio": "MarketScreener",
+      "fecha": "2026-12-18T08:14:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Nsxudf-nGp4uqSzNI-dIZA&pid=News",
+      "tema": "Precios"
     },
     {
       "titulo": "¿La leche colombiana será desplazada por la de Estados Unidos? La advertencia que sacude al campo",
@@ -627,7 +645,8 @@
       "medio": "El Observador",
       "fecha": "2026-12-16T21:27:00.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
@@ -636,7 +655,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T21:25:52.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
@@ -645,7 +665,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T20:48:46.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Ganado de Durango podría recuperar hasta 30% de su valor ante reapertura de frontera de EU",
@@ -654,7 +675,8 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-16T20:47:14.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Durango deja de recibir 340 mdd por suspensión de las exportaciones de ganado a EU",
@@ -663,7 +685,8 @@
       "medio": "El Financiero",
       "fecha": "2026-12-16T20:36:57.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "MinAgricultura y Cadenalac buscan abrir mercados internacionales para la leche nacional",
@@ -682,7 +705,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T19:36:20.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Raza Normando expondrá su potencial lechero en Firavitoba",
@@ -701,7 +725,8 @@
       "medio": "Agronegocios",
       "fecha": "2026-12-16T19:02:32.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Leche con más grasa genera nuevos retos para queseros en EE. UU.",
@@ -710,7 +735,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T17:43:02.000Z",
       "imagen": "",
-      "tema": "Leche"
+      "tema": "Leche",
+      "sinFoto": true
     },
     {
       "titulo": "Novillos en EE. UU. alcanzan canales de hasta 1.000 libras",
@@ -719,7 +745,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T17:42:45.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Importaciones de lácteos crecieron 53,8%: leche en polvo concentra el 71,4% de compras",
@@ -829,24 +856,6 @@
       "fecha": "2026-12-16T16:03:00.000Z",
       "imagen": "",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Colombia realizó piloto de trazabilidad bovina con miras a EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdxME9ObGhNbGhPMHVENkk2T09kZ1YzR1BaSmg5QTdVcmFwb190M0F3LTBqek1ZTkRQNlJuc29VaUd0d3Q5R0NYaEQyNWN0UTkzRXM2VXU5YUNBd1VOc3A4LVZ4eExEbVRfd0RIYjNjRVNWbGxKOGtpQTNwRkhwZHBEZW5rOWZFNk5fdHdvMFVJM3cxVmN3azFidU5iYmhtVEtZTldaenlLUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T15:51:26.000Z",
-      "imagen": "",
-      "tema": "Sanidad"
-    },
-    {
-      "titulo": "Piloto de trazabilidad bovina en Colombia para EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHdxME9ObGhNbGhPMHVENkk2T09kZ1YzR1BaSmg5QTdVcmFwb190M0F3LTBqek1ZTkRQNlJuc29VaUd0d3Q5R0NYaEQyNWN0UTkzRXM2VXU5YUNBd1VOc3A4LVZ4eExEbVRfd0RIYjNjRVNWbGxKOGtpQTNwRkhwZHBEZW5rOWZFNk5fdHdvMFVJM3cxVmN3azFidU5iYmhtVEtZTldaenlLUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T15:51:26.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
