@@ -1,7 +1,26 @@
 {
-  "actualizado": "2026-12-19T07:18:35.390Z",
+  "actualizado": "2026-12-19T13:27:47.830Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "El Precio De La Leche Sube, Pero No Lo Suficiente Para El Campo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeF9mMzltdXZEUWNoTllxbTdrcHRZYTVVeGFJSFFseW1NbU44ZFFVSHNpTjN0M3loTUZVTlVLQm5hcmJ2aUhaZGNqajVPQXBiWlNYWHprLUZPZXR6THozTVZkR3Bqc0ppbjJDZ2JsbXgwRkJveFdwSEtrbVRIOVVhNFNlYkFrZGdad3BSYUF4eDBuUVFMR1VwSW1JNGFZNnYtT1BTcV9ubTdncEVMNnJNc3VNUmU4cHI1SkxlUUhFeFhwNmxlZ3M4S0F1dUVfY25sRDhseHBQVnlzdw?oc=5",
+      "medio": "www.elperiodico.digital",
+      "fecha": "2026-12-19T06:28:59.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Cuidar lo que construimos",
+      "resumen": "José Félix Lafaurie da la bienvenida a Augusto Beltrán Segrera como nuevo presidente ejecutivo de Fedegán y le recomienda cuidar la obra construida, apoyarse en el equipo y mantener cercanía con los g ...",
+      "link": "https://elpilon.com.co/opinion/columnas/cuidar-lo-que-construimos",
+      "medio": "El Pilón",
+      "fecha": "2026-12-19T01:11:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ntK-dUokiapdL_PMyOBy8g&pid=News",
+      "tema": "Fedegán"
+    },
     {
       "titulo": "Eliminados aranceles para la leche en Estados Unidos",
       "resumen": "",
@@ -38,7 +57,7 @@
       "link": "https://www.vanguardia.com/economia/agro/2026/12/19/la-nueva-era-genomica-cebu-en-colombia-todo-lo-que-debe-saber/",
       "medio": "Vanguardia",
       "fecha": "2026-12-18T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7FA155bht-asBaXxaqpSZQ&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.NdU7DY7sCJ5I4k9PpD37Mw&pid=News",
       "tema": "Ganadería"
     },
     {
@@ -71,7 +90,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
+      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
@@ -81,7 +100,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
+      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
@@ -205,6 +224,24 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Tras el anuncio del acuerdo entre EE. UU. y Colombia, ¿cuál es la preocupación de algunos gremios?",
+      "resumen": "Leche, ingenios azucareros y productores de etanol, así como arroceros, han manifestado inquietudes frente a este acuerdo y sus implicaciones para estos sectores.",
+      "link": "https://www.semana.com/economia/macroeconomia/articulo/tras-el-anuncio-del-acuerdo-entre-ee-uu-y-colombia-cual-es-la-preocupacion-de-algunos-gremios/202634/",
+      "medio": "Semana",
+      "fecha": "2026-12-18T02:12:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ObcGE45P7JIhS9ZITd4uRg&pid=News",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "El precio que podría pagar el agro colombiano por el acuerdo de De la Espriella con Trump",
+      "resumen": "Los gremios agropecuarios celebran la reducción de los aranceles en Estados Unidos, pero advierten sobre los compromisos adquiridos por Colombia en materia de desgravación, eliminación de cuotas de im ...",
+      "link": "https://www.bloomberglinea.com/latinoamerica/colombia/el-precio-que-podria-pagar-el-agro-colombiano-por-el-acuerdo-de-de-la-espriella-con-trump/",
+      "medio": "Bloomberg Línea",
+      "fecha": "2026-12-18T02:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.N0dCjffzz2GYdo8uMPduLg&pid=News",
+      "tema": "Leche"
+    },
+    {
       "titulo": "De ordeñador a líder de ganadería sostenible en Tame, Arauca",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcW91WWZja012QTM4cDdtY3kzYkNCT0R3Z2hvb0VEVW4teGd6ZnkycW1VTzhXV1ctUEZDalFsRXppYmlwM3FhNXVwUVBMeVR3Vk5VTFl6NlR6dVo1dERNWGNyTFIwVERHRHUxRFFzcUQ0dmxyaTVBdkdJS2E0aF9rT1BHOHRla1VpcGR2YTl5dTNwSEVlRFhkeDVtbmViZW12bzhvcXpjNEZaZmVTalEtOWUxTy0tNHpJUmc?oc=5",
@@ -254,11 +291,11 @@
       "tema": "Ganadería"
     },
     {
-      "titulo": "Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel",
+      "titulo": "\"Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel”",
       "resumen": "Augusto Beltrán Segrera, presidente ejecutivo de Fedegan, aseguró que, además del mercado de Estados Unidos, trabajan para abrir Japón y Corea del Sur en el corto plazo ...",
-      "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/trabajamos-con-el-equipo-t%C3%A9cnico-de-fedegan-para-evaluar-los-efectos-del-arancel/ar-AA2jQ0BQ",
-      "medio": "La República on MSN",
-      "fecha": "2026-12-17T21:01:01.000Z",
+      "link": "https://www.msn.com/es-co/noticias/otras/trabajamos-con-el-equipo-t%C3%A9cnico-de-fedegan-para-evaluar-los-efectos-del-arancel/ar-AA2jPu55",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-17T21:01:26.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.jFH5FK9bffWA1d2PRC8rwA&pid=News",
       "tema": "Leche"
     },
@@ -462,6 +499,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Pronóstico del clima en Colombia: el Ideam advierte por cambios climáticos por el fenómeno de El Niño hoy 17 de diciembre",
+      "resumen": "El tiempo seco predominará en el Caribe y la Orinoquía, mientras que se esperan precipitaciones en las regiones Pacífica, Amazónica y Andina.",
+      "link": "https://www.msn.com/es-co/noticias/otras/pron%C3%B3stico-del-clima-en-colombia-el-ideam-advierte-por-cambios-clim%C3%A1ticos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o-hoy-17-de-diciembre/ar-AA2jNnIa",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-17T08:50:17.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.4b70ade295b1ac82336cfaad4ad8a279&pid=News",
+      "tema": "Clima"
+    },
+    {
       "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
@@ -535,7 +581,8 @@
       "medio": "El Observador",
       "fecha": "2026-12-16T21:27:00.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
@@ -801,51 +848,6 @@
       "fecha": "2026-12-16T13:11:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-i3_RlCBqsMTawlVf0zJAw&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Alianza beneficiará a 70 ganaderos en Antioquia durante un año",
-      "resumen": "Comfama y la Gobernación de Antioquia abrieron convocatoria para 70 ganaderos del Bajo Cauca, Magdalena Medio y Nordeste. Conozca los requisitos.",
-      "link": "https://www.contextoganadero.com/articulo/alianza-beneficiara-a-70-ganaderos-en-antioquia-durante-un-ano",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-16T13:07:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.QacBH6o_bGn2ZJywXlmlqg&pid=News",
-      "tema": "Región"
-    },
-    {
-      "titulo": "Opinión: Al oído de Augusto",
-      "resumen": "Por: Juan Gonzalo Botero Botero, exviceministro y expresidente de AEXGAN ...",
-      "link": "https://lavozdelaregion.co/opinion-al-oido-de-augusto/",
-      "medio": "La Voz de la Región",
-      "fecha": "2026-12-16T09:22:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.OFRISQD5IPSW4Gra1BECng&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¡Huila protege su ganado con jornada de vacunación!",
-      "resumen": "El Huila finaliza este 16 de diciembre el segundo ciclo de vacunación de 2026 contra la fiebre aftosa, la brucelosis bovina y la rabia silvestre, una ...",
-      "link": "https://opanoticias.com/huila-protege-su-ganado-con-jornada-de-vacunacion/457448",
-      "medio": "Opanoticias",
-      "fecha": "2026-12-16T06:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.4Nu8KUDdw1HuOz2lAEzymQ&pid=News",
-      "tema": "Vacunación"
-    },
-    {
-      "titulo": "Uruguay bate otro récord de consumo de carne: 104 kilos por persona en 2026",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3YyeEtGcHpQTUxxYVVyTG1KVXRKbkVqLWphcUNHUXY2dWpKRjktSGJxcFFOSFZ3TVVhQ0R1cGl5LUZKcHFRcUtOZDhudzI5ZGZhY3dmdE9Eb1R3cHBOUEJJYmtmbDBxbUZFMGJJbi1CZVYtQlFHd0VUS1gxU1R6djk1ZGZEcjFodjZKNTRGUDRnblRvUUFxZ1BHWGhuMVQ3dkotTlpnZ3hVNjlyUU1PZw?oc=5",
-      "medio": "MercoPress",
-      "fecha": "2026-12-16T04:14:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "La ganadería colombiana, por encima de las coyunturas",
-      "resumen": "Fedegán inicia una nueva etapa gremial con Augusto Beltrán en la presidencia ejecutiva, consolidando avances sanitarios y comerciales.",
-      "link": "https://www.contextoganadero.com/columna/la-ganaderia-colombiana-por-encima-de-las-coyunturas",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-16T04:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.KiDfFg4_E2RijoF_g8PAGw&pid=News",
-      "tema": "Ganadería"
     }
   ]
 }
