@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-19T13:27:47.830Z",
+  "actualizado": "2026-12-19T17:47:04.344Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Detalles del acuerdo comercial entre Colombia y Estados Unidos",
+      "resumen": "El acuerdo elimina aranceles a productos nacionales estratégicos. Aunque hasta el momento no se conoce el texto final, algunos sectores expresan preocupación.",
+      "link": "https://www.semana.com/economia/macroeconomia/articulo/detalles-del-acuerdo-comercial-entre-colombia-y-estados-unidos/202640/",
+      "medio": "Semana",
+      "fecha": "2026-12-19T07:16:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.tD687hdegglrgfvwIl38Cw&pid=News",
+      "tema": "Fedegán"
+    },
     {
       "titulo": "El Precio De La Leche Sube, Pero No Lo Suficiente Para El Campo",
       "resumen": "",
@@ -11,6 +20,24 @@
       "imagen": "",
       "tema": "Leche",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ayudas a ganaderos del Tolima están bajo cuestionamientos",
+      "resumen": "Denuncias sobre un posible favorecimiento político en la entrega de ayudas a pequeños ganaderos motivaron explicaciones de la Gobernación.",
+      "link": "https://www.diariodelsur.com.co/noticias/ayudas-a-ganaderos-del-tolima-estan-bajo-cuestionamientos",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-19T06:11:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qYw3IqMyRZGE7-u5y95jcg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Colombia rastrea la deforestación de la Amazonía, pero pierde el rastro del oro",
+      "resumen": "Investigadores estiman que 85 % de las exportaciones de oro de Colombia proviene de la minería ilegal. Mientras El Niño tensiona el suministro de agua y la ganadería avanza sobre bosques protegidos, q ...",
+      "link": "https://latinamericanpost.com/es/economia/colombia-rastrea-la-deforestacion-de-la-amazonia-pero-pierde-el-rastro-del-oro/",
+      "medio": "LatinAmerican Post",
+      "fecha": "2026-12-19T06:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.vtxN2XwmbwlWITLQWOqlEA&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Cuidar lo que construimos",
@@ -230,7 +257,7 @@
       "medio": "Semana",
       "fecha": "2026-12-18T02:12:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ObcGE45P7JIhS9ZITd4uRg&pid=News",
-      "tema": "Leche"
+      "tema": "Fedegán"
     },
     {
       "titulo": "El precio que podría pagar el agro colombiano por el acuerdo de De la Espriella con Trump",
@@ -581,8 +608,7 @@
       "medio": "El Observador",
       "fecha": "2026-12-16T21:27:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
@@ -821,33 +847,6 @@
       "fecha": "2026-12-16T13:58:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.dEEJEe88RmIyREkN8VksMg&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganaderos venezolanos le abren la puerta a Fedegán: esto proponen",
-      "resumen": "Fedenaga planteó a Augusto Beltrán, presidente ejecutivo del gremio, cooperar en sanidad, genética y comercio formal.",
-      "link": "https://www.contextoganadero.com/articulo/ganaderos-venezolanos-le-abren-la-puerta-a-fedegan-esto-proponen",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-16T13:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.pq6_EATFIiwaw1ouRUrgUQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Sanidad, precios y créditos: Los grandes retos de la ganadería en Sinaloa para 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnBjRjBQLU5LM1N4cWM1bjR6a1hVZ0w2NmxBSVBZTl9oLUZGdEFyWE1oVXpucHduNy0xSnVTRXdvaVpWa1hTUTNTekZsY1pLUWpKTThTeVBDQkV3UWRfZklobGd4b2c2UngxNTRON2JQcjVhNGFMYzlVaVl1c1N0NE1mdmNvTlNLQ0hBME9SUHNfR25vS3k5cExUM1dURW5VaTVOYmRXaUJCcDF2Q2hYT29pWTkxS3ZiSmRMVFk0c1VMc2hueVJIcGMwckRtdWM?oc=5",
-      "medio": "Debate",
-      "fecha": "2026-12-16T13:30:01.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Riesgo de sequía en Colombia: alerta para Bolívar y Córdoba",
-      "resumen": "La Upra proyecta riesgo alto de déficit hídrico en el 65,8 % del territorio nacional entre diciembre de 2026 y febrero de 2027.",
-      "link": "https://www.contextoganadero.com/articulo/riesgo-de-sequia-en-colombia-alerta-para-bolivar-y-cordoba",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-16T13:11:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-i3_RlCBqsMTawlVf0zJAw&pid=News",
-      "tema": "Clima"
     }
   ]
 }
