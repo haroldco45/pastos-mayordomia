@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:57:47.794Z",
+  "actualizado": "2026-12-19T01:55:00.639Z",
   "total": 90,
   "noticias": [
     {
@@ -10,6 +10,16 @@
       "fecha": "2026-12-18T21:56:45.000Z",
       "imagen": "",
       "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La Xunta constata una subida de los precios de la leche en los últimos contratos firmados, pero \"insuficiente\"",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRHFIazNhN0FZV29FSS01d0xvVnB6VVhxM1Y0Q3JKbkNJVVBZd2tRc1ZvX29xdE8wR0o0VlVnN2p6X3RYRVpFLWl1QzdpMG9ZQnQzTnQ3VWhBQWpmQzNDaHNvb3NQRGREbzJsT1pUS2xELUpoR0NDczF1R0hLNDRfMHBjeDE3SF9rNTUtWEc2US1QWldnVlFQclF3aHpvdlRTV0FhbmFKS21PVjBlUDF0aE45bnR3MXlkVUZRTXlla2d6QjVSRHM4TXNaLTJoVDdhNG5rUHlzNl9MLXZnZ0E?oc=5",
+      "medio": "PressDigital",
+      "fecha": "2026-12-18T17:17:00.000Z",
+      "imagen": "",
+      "tema": "Leche",
       "sinFoto": true
     },
     {
@@ -507,8 +517,7 @@
       "medio": "El Observador",
       "fecha": "2026-12-16T21:27:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
@@ -837,15 +846,6 @@
       "fecha": "2026-12-15T23:38:00.000Z",
       "imagen": "",
       "tema": "Pastos"
-    },
-    {
-      "titulo": "Augusto Beltrán Segrera, nombrado nuevo presidente ejecutivo de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWWYxaHB3ZDlJUVFqUU8yX1VReXNxX2hYRGJpMGwzM3pvaHVnNGkwY1RRNUc1azFPcmc1WWRwdkszRVRwNTQ2anI3Mnc3bk1NZUtNVWpSR0FkYllTSlJ0UjNaWWVDNEUtUWRrUm4yX2pTLXhrWkM2endkVzRDRnhHOF9RLWp3YTlOM0I4cWlvdlFqSDM1MlhyWEpvNll1RGVTY0VseHY4bHIxOXJSVk81YnJGRTNaaG52TG9TcS1hRGFJRUwzRXVUQzU0U0g4blRiZnhYdHdMNTlydUU2Y2s1ZFhB?oc=5",
-      "medio": "Eurocarne",
-      "fecha": "2026-12-15T23:00:00.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
     }
   ]
 }
