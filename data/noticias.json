@@ -1,14 +1,24 @@
 {
-  "actualizado": "2026-12-20T03:08:33.551Z",
+  "actualizado": "2026-12-20T09:37:58.717Z",
   "total": 90,
   "noticias": [
     {
+      "titulo": "Cierre de año de Plaza Rural: 96,38% de ventas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnQwUDdjNTAwZXFCMXJFRmMwSFI3MnhLVmJ6TW5FSnZPRXRIVkh2RG5qM0xtSjNIZ250OExMNG1kVF9rS1pjVXZOa2oyekNRaVRZUkdKMXFRSHBKQUtmRVVzNjdxR0JucGVFZTVIQTBfMHVQb3U1TUFCa21oS2swNVRkMHdQbGM?oc=5",
+      "medio": "El Telégrafo",
+      "fecha": "2026-12-20T03:06:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Cuidar lo que construimos",
-      "resumen": "Por JOSÉ FÉLIX LAFAURIE RIVERA* Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran ...",
-      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317531/cuidar-lo-que-construimos/",
-      "medio": "HOY DIARIO DEL MAGDALENA",
-      "fecha": "2026-12-19T15:53:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.sVx5ziDdsikQ6EDHaZbKEg&pid=News",
+      "resumen": "“Hoy quiero decirle, con el afecto y la franqueza de tantos años de trabajo, que tiene una gran oportunidad de continuar una obra que él mismo ayudó a construir. Y que cuenta conmigo…”.",
+      "link": "https://www.eluniversal.com.co/opinion/columna/2026/12/20/cuidar-lo-que-construimos/",
+      "medio": "El Universal",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bihPbB3K5BNFJWbkGhFKDA&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -645,8 +655,7 @@
       "medio": "El Observador",
       "fecha": "2026-12-16T21:27:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
@@ -841,15 +850,6 @@
       "fecha": "2026-12-16T16:17:23.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Precio al productor continúa sin mostrar señales de recuperación y presenta caída de 1,6% a octubre",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSExodW5uSkR5eFRodUl2R3ZraVdhcGFxdmFnbm1waHExSUxHeDU3YTBHSXIzS3E0R1NhRVdoMDNXQVA2N0xSNDR5NGZZZ3puVGNBLWNpLUJST25TaUxydEYxWjQ4N2pXbWlGRG5lNzhWRzJ0dzZoZEdXVnQzSXF6ZUp5NGs2SFktb1lZVkEzNjFyRDRZV0JDcUVuYkZXc3lvdjFQRWhyNW42b0VVZHB1dDh6U3VoNWlsLVcwQW9PdF9UTnZMdURTSmphSERXVXN1dnVSbzF2WGc5RHliQjUxcFlrRksyT0pI?oc=5",
-      "medio": "Diario Lechero",
-      "fecha": "2026-12-16T16:03:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
     }
   ]
 }
