@@ -1,7 +1,27 @@
 {
-  "actualizado": "2026-12-20T09:37:58.717Z",
+  "actualizado": "2026-12-20T15:29:53.794Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ganaderos alertan por el avance de la carne ilegal",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjIzZ2dlZ2JMY0tlUno4RldhNmNiYUJNMHM2WWFSTzNRNHhYbERnLUtPRXdDOUYySjYyaVRHRW42VXNTenhnYTVyZndkYk9BdkY0Mk83d184SWZ0OFlGM3cyMmZQS2tTUTlwUFFvbi15QUV2RGk2c3IzNXZxZ3kyTlYxYW51NHhHOUk3RFRrdnBLWi1TbGpXNlNnVEE2QzBkY2ZNVjV2a29ubDQ?oc=5",
+      "medio": "Identidad Correntina",
+      "fecha": "2026-12-20T15:05:20.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Radiografía de la carne ilegal en Colombia: entre la caída del faenado formal y los mataderos sin frío",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlRlY2NIX1liZkxXYWM4QnJnZlhUSjVOaU5mal9IX2xKNGVXSUl6OE53dWFjV19lMDlsVG5pakZBTHFFMDRUTFVXNlJsR0JNaWJ0MVF6VmZaTDBJQzU2RHNSMVQ5N081aTBPUUcwLVVORzNodEFGSnFVLXJIQ193SEQ0TjVad21TVU5NS2dFa0xQcE54M2RLYU5jNHU0WDBQeTl0c3NFbi1fVy1yYUFNTzNzRTAySWFmRS1BREFka05pODhhVE9aVEtNOTlqTEl0MjF4VV9GRmJfVWFFUnhz0gH6AUFVX3lxTE1OR2lhZEtQTHZ3TDdCU2VCMnlDMzlUc2VEME01bUp1eHYtcWJfZ2dPUDNhd3FjMnQ1YmlJZHJkalVwMGw5XzZTUjd0TnVqQmFWYmlWalZyZDFYS3lROGJDMVBvLUV6R0RDSnZ6VDZMNzhIOG5lb21lclRZaHhaX255VWNwcGktazBGdW4wd0RDM1pkcjRhZHVZNHljbUdObkdmNnA2N3pMME5peUQ3NXVnWF9USVJlWm8zRzZBV1I3MmpvYkpDVDY0eG8wal9xd3lIei0tNTNvbU1WWl9xck4yWFFqOE5yamdPZlBleUtqcXB5X1c2dHJkOEE?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T11:52:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Cierre de año de Plaza Rural: 96,38% de ventas",
       "resumen": "",
@@ -13,12 +33,21 @@
       "sinFoto": true
     },
     {
+      "titulo": "Lafaurie denuncia que Colombia no ha enviado ni un kilo de carne a EE. UU. bajo el TLC",
+      "resumen": "José Félix Lafaurie, expresidente de Fedegán, afirma que EE. UU. vendió unas 3.500 toneladas de carne a Colombia en 2025 y el país no envió ninguna.",
+      "link": "https://pluralidadz.com/nacion/lafaurie-denuncia-que-colombia-no-ha-enviado-ni-un-kilo-de-carne-a-ee-uu-bajo-el-tlc/",
+      "medio": "Pluralidad Z",
+      "fecha": "2026-12-20T01:59:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.G8EMtoTouCE4DA0qEtPg8Q&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Cuidar lo que construimos",
-      "resumen": "“Hoy quiero decirle, con el afecto y la franqueza de tantos años de trabajo, que tiene una gran oportunidad de continuar una obra que él mismo ayudó a construir. Y que cuenta conmigo…”.",
-      "link": "https://www.eluniversal.com.co/opinion/columna/2026/12/20/cuidar-lo-que-construimos/",
-      "medio": "El Universal",
+      "resumen": "Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran amistad con Augusto Beltrán Parej ...",
+      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363635-cuidar-lo-que-construimos",
+      "medio": "EL INFORMADOR",
       "fecha": "2026-12-19T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.bihPbB3K5BNFJWbkGhFKDA&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -257,6 +286,16 @@
       "fecha": "2026-12-18T08:02:08.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.qvtx2hXl3TJhBBCl2M_oGQ&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Precios del cerdo en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-18T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
@@ -625,8 +664,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T22:35:35.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Círculos de excelencia de Fedegán perforan pozos en equipo",
@@ -645,8 +683,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T21:43:51.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Uruguayos logran otro récord de consumo de carne",
@@ -812,42 +849,6 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd0owVzJkMGJMcjVKUjUwX3M0TWZ5V3haNnNtRnNSQW03X28tQjBMNk1aV2FJcEt2UzN2dk42LWREYVU1MFNYWDBvandoVEVGYnJ3RnNyY0kxd0xUcGgtaHFwSDhFcG9hZS1zbzFrMU0tajBwZHA0Z2JFQ2IyekwwQWlJUXdHdE9hZmJ5cHVPLWhWZFF0bXlTcQ?oc=5",
       "medio": "IndexBox",
       "fecha": "2026-12-16T17:12:10.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Cae el consumo de carne vacuna en Argentina: llegó a 44,4 kilos por persona",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEFLOW5WSW1BVDdKeDdXRUl4YjkzVWttN2lCREhzV2IwVktBNTFNY3ZaVU5RUV9ySjFidTFnWjFMbl9CQVVkN2x4VzhaWlR6amlVRlZ4NUp5Ykx0NjVLVUl3azBkLUpWbFl6Y2ZzT2hFY1JraXVYVlFrQzlvc0VnaHhJRFVMbXJMNGsxU2d6a0ZuMG1hd0QxVGxzd0pyS2NpcGQwOUNXbTROeDE1TGRZX0RwMVJJdVF0alpMUGlUTlBhNVFIZEdMZmlUUFrSAdIBQVVfeXFMTmNnODF4U2NJRWgzbnpfcFdDMDFBWENIbXgxWVlYaTJZcWMzUkd3WlhoX3B5TW5FbkNHcGtCamRlTTgxWnNOV29tM0dHcVF2Ym5jUVRrdkRlaVFHQk5NR3JqOVQ2RVNYTkVMb0dHRnp0cm15eDl3WWxDdVVrQXpFVklBRTFsVU4zVjVSdkRPMjY4R08zR2RaUVowZVZQbUN3Z3VRZ195dnRLOXNSV2NzVjdtazZXNkJmVEdzRnVRN3I3LUp0UmlXa0xMQVN5NU00VERn?oc=5",
-      "medio": "NoticiasNQN",
-      "fecha": "2026-12-16T16:57:11.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Este fríjol desafía el calor y la sequía en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlh3Z3FRbHI4M1U2MUx1RVJqX0lGSkVSWFJyM204RGZ6cndxUTBSSFdXN3VBLVZmZWI5em5DSW5IUnh6LUdJOEJOSmY5NGFvRjdKNGtDTkczWXJGZE9UX2xqaDcyWXpSQzJsTWtTbkRhY2p2YzVQa0tiVkpadHRWWkNmTzJ0T0UxSktyTHBqTVdFS2RsdmFtSnh3?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T16:46:12.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "La hacienda aprovecha solo el 57% del pasto: lo que ganaría un campo pampeano si lo lleva al 65%",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1mcTE3NVdRRWdkWmozWmlRMVl0b0dGSm03cUdEYWxMcmJVYWk4V28xMUJKUThHejBtSVZtbEo4b0F3QnNDRlVITFhGNThVLTA4TjRvRFM5ckFqcHVuTzZlNTZ1bnMtamtxQnVNbVBURXVZa0V1OGxxZ1gwTHdoU3JLc19WcFNHeEltcTBEbXBrMVpoM1NNakU3aEtfUjhHYWlUTG1wTDZ4Z0FWOGVrSWR3?oc=5",
-      "medio": "Agrofy News",
-      "fecha": "2026-12-16T16:41:00.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Los precios del ganado en pie se hunden antes del informe del USDA -- Market Talk",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYW1yOUx4RThSanVKREM4UXYxdFlic19PTWExZEFfWE5ndGRXZ1E0Q2VnR1VORThvRDN4cEVXSUhlbWJNSExmWmtPMEJvRFk3bE0yNVhfZmM2VVUyWEpJUUVkR2p0ZUtESTA2QmtYaGFGUWNSbjRhSzZHbVJ0UGJuSHVjS2RMR2QtMmNZNEJ3azhIRUMzMlNLaUliQU5MTjlYTjJaNlFBdVh1ajRyNDU1YlBNNlhjMGlFNGZ2ZVc4OGE2RG5JRDhubzNxZEdMMkk?oc=5",
-      "medio": "MarketScreener España",
-      "fecha": "2026-12-16T16:17:23.000Z",
       "imagen": "",
       "tema": "Precios"
     }
