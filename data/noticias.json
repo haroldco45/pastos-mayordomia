@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-19T23:41:03.544Z",
+  "actualizado": "2026-12-20T03:08:33.551Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Cuidar lo que construimos",
+      "resumen": "Por JOSÉ FÉLIX LAFAURIE RIVERA* Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317531/cuidar-lo-que-construimos/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-19T15:53:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.sVx5ziDdsikQ6EDHaZbKEg&pid=News",
+      "tema": "Fedegán"
+    },
     {
       "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
       "resumen": "Conozca cómo se desarrolla la producción de carne de búfalo en Colombia, sus beneficios nutricionales, características, ventajas ganaderas y oportunidades comer ...",
@@ -57,15 +66,6 @@
       "fecha": "2026-12-19T06:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.vtxN2XwmbwlWITLQWOqlEA&pid=News",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "José Félix Lafaurie da la bienvenida a Augusto Beltrán Segrera como nuevo presidente ejecutivo de Fedegán y le recomienda cuidar la obra construida, apoyarse en el equipo y mantener cercanía con los g ...",
-      "link": "https://elpilon.com.co/opinion/columnas/cuidar-lo-que-construimos",
-      "medio": "El Pilón",
-      "fecha": "2026-12-19T01:11:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ntK-dUokiapdL_PMyOBy8g&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Eliminados aranceles para la leche en Estados Unidos",
@@ -655,8 +655,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T21:25:52.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
@@ -665,8 +664,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T20:48:46.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ganado de Durango podría recuperar hasta 30% de su valor ante reapertura de frontera de EU",
@@ -675,8 +673,7 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-16T20:47:14.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Durango deja de recibir 340 mdd por suspensión de las exportaciones de ganado a EU",
@@ -685,8 +682,7 @@
       "medio": "El Financiero",
       "fecha": "2026-12-16T20:36:57.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "MinAgricultura y Cadenalac buscan abrir mercados internacionales para la leche nacional",
@@ -725,8 +721,7 @@
       "medio": "Agronegocios",
       "fecha": "2026-12-16T19:02:32.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Leche con más grasa genera nuevos retos para queseros en EE. UU.",
@@ -745,8 +740,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-16T17:42:45.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Importaciones de lácteos crecieron 53,8%: leche en polvo concentra el 71,4% de compras",
