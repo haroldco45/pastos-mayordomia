@@ -1,7 +1,26 @@
 {
-  "actualizado": "2026-12-21T01:55:37.078Z",
+  "actualizado": "2026-12-21T08:18:04.137Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ganaderos de Chihuahua reportan pérdidas millonarias por el gusano barrenador y la sequía",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQi12Wld3UEJhRG1qUVRqTGhtMzJQZ3FVYldrUFpaWXcwUUhBMTlwUVhfX2RyUkFKeng1ZjhaTjdGQkY0eUZxdWN0SDNhXzNxWTBYTG94ejgzdnMxTlZqclM4SjBfeUx0dEJjekdWUkktLUlLQW1SUWhSemFqWWg0VTJTOFZKVUZ2OUpCWDhwRzRvcTVTRTA5Wk16STM1RzdudVk4TjdFTVhfSlNsWWVEa3VUZlBJZHpZbGlleTB4NWtJaFBUaThzZnllRW9aTEU?oc=5",
+      "medio": "Crónica Regional",
+      "fecha": "2026-12-21T02:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Germán Bahamón ve a Colombia como una potencia agroexportadora en próximos años",
+      "resumen": "El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, las cuales podrían agravarse con el aumento de las importaciones ...",
+      "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/germ%C3%A1n-baham%C3%B3n-ve-a-colombia-como-una-potencia-agroexportadora-en-pr%C3%B3ximos-a%C3%B1os/ar-AA2jSZzQ",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-20T20:55:31.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HqyrFsJZ3Yy67tXVCpOKgQ&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Reapertura de cruces ganaderos con EUA da respiro a productores",
       "resumen": "",
@@ -28,6 +47,16 @@
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSk9LcmN4ODJ6SWhKNlVSa09VblRKZElrZ3VhZWRzZlE3MEdiT3lzZ003TmN1R0kxMVdiWHlWSFBtZE5LSU9aMERjc0hsNGhka29TdzRpelk4dWFzQktkWWJkaloxN0trSzNLQ2VXNUFJN0dDQkM3cDhYdFZsOWpodHB2U3hBT2ZYX0VYX0xqX01rSkctcmNxZHZqa1FSNHFjaUJmR2xwdURPR2YwaEtoM2xxSk9GQWlSZWNra2RFZDAySFlKa0YzZ0QyeHV4VFgyN1FQekpVU3hZekM3LVBFT3RKTnI?oc=5",
       "medio": "Reporte Indigo",
       "fecha": "2026-12-20T17:38:31.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos cierran 2026 con pérdidas millonarias; le apuestan a la recuperación",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzM0eUUwbHFkaHlRLXFMYkpkSlNwNHhGRFliVnkwUWdZX0hrMWU2X2ZaQ0ZxRUlkN0djMFM4V3VOTWlHQUxXN1J1ZVQtMEZCLWFTcFJNdmxqLVpmSExIMGxNWXhMUy1PMlh1OWVnZEt2ZHB1XzVvUUlWQ052MlVJUzl5QTZMVnZpNXFyMVI4UDdRZzRlelZoRVVqR1dGaEVoQlpjUHYwRXZIZFVpa3VtV0xxZWVtd3FZcHpXN0p2VFFxSnZ0ZGlBczNlcDE?oc=5",
+      "medio": "ABC Noticias",
+      "fecha": "2026-12-20T17:18:48.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -60,6 +89,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Cuidar lo que construimos",
+      "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
+      "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Gusano barrenador y frontera cerrada: México pierde hasta 3 mil mdd en 2026",
@@ -101,6 +139,16 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "El precio del cordero sube un 12,9% mientras el consumo en los hogares cae un 16,6%: las claves del ovino",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGRoN0xEWDdsbjdCb2dsYkVveS1ka3YtT0loX2k1d2x6XzRqaTFUNEZLdjNkV092XzVNcWpEcEc2eHpvVWc5ZlBwUmNuU2lzeFhwRnBZTXNHMTJMT2w1aVFjbkV2QlNYTmRRbHlEeXY4anB4UTlQRXdhd3ZGNjF2R0dPZ0cwVWc?oc=5",
+      "medio": "MONCLOA.COM",
+      "fecha": "2026-12-20T03:21:40.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Cierre de año de Plaza Rural: 96,38% de ventas",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnQwUDdjNTAwZXFCMXJFRmMwSFI3MnhLVmJ6TW5FSnZPRXRIVkh2RG5qM0xtSjNIZ250OExMNG1kVF9rS1pjVXZOa2oyekNRaVRZUkdKMXFRSHBKQUtmRVVzNjdxR0JucGVFZTVIQTBfMHVQb3U1TUFCa21oS2swNVRkMHdQbGM?oc=5",
@@ -109,15 +157,6 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
-    },
-    {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran amistad con Augusto Beltrán Parej ...",
-      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363635-cuidar-lo-que-construimos",
-      "medio": "EL INFORMADOR",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
@@ -302,16 +341,6 @@
       "tema": "Ganadería"
     },
     {
-      "titulo": "Lluvias destruyen pastizales en el sur de Veracruz y ponen en riesgo la alimentación del ganado - Diario de Xalapa",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR0h5dFZ3WWFSNVRDT3NLZ1JvY05rWVFCX2NoOHpGTDBBMTJybU90d0NiSHlIV09RVndpck5XTWdGTG9ZUV82Z3pOZWFNUzlXX3RsQjVhT0RsSHBMTmNSa250cjJCYUQ3NXlkY0V2UTNudDQ0ZGNyZ2haeGFUWVh2a2FvMThkZDVhVURqeXpjM3hBQy1fdHgyMWNaUmc2OE5EcEZOUzdXbWVtWTBneno5SFFVbHV5b3RhRUFWRDh5RFh4bTFZSDI1THRReWdhRFg1NmxTTlJac2txNDVX?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-18T09:16:26.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
       "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
       "resumen": "Las expectativas del mercado de ganado gordo apuntan a una recuperación de precios en enero condicionada por la llegada de lluvias ...",
       "link": "https://www.elobservador.com.uy/agro/estabilizacion-del-precio-el-ganado-gordo-las-claves-del-mercado-el-cierre-del-ano-n6067673",
@@ -355,6 +384,26 @@
       "fecha": "2026-12-18T08:02:08.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.qvtx2hXl3TJhBBCl2M_oGQ&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Precios del ganado en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrR2lfWnJJajRQbGVacFl2SWJCWmxfcmwxY2lPR0Q3V2J1Y3V0dDdERlVWZzdDazdLU2YtRmVoS3d2OHd2QU8xdWpwcnBwc3NaWUV2VXNtWlJkUWxHaFJTNldIb2haN2VuVWdobkloaw?oc=5",
+      "medio": "Ganaderia.com",
+      "fecha": "2026-12-18T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Precios del cerdo en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-18T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
@@ -402,6 +451,16 @@
       "fecha": "2026-12-18T02:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.N0dCjffzz2GYdo8uMPduLg&pid=News",
       "tema": "Leche"
+    },
+    {
+      "titulo": "Lluvias destruyen pastizales en el sur de Veracruz y ponen en riesgo la alimentación del ganado - Diario de Xalapa",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR0h5dFZ3WWFSNVRDT3NLZ1JvY05rWVFCX2NoOHpGTDBBMTJybU90d0NiSHlIV09RVndpck5XTWdGTG9ZUV82Z3pOZWFNUzlXX3RsQjVhT0RsSHBMTmNSa250cjJCYUQ3NXlkY0V2UTNudDQ0ZGNyZ2haeGFUWVh2a2FvMThkZDVhVURqeXpjM3hBQy1fdHgyMWNaUmc2OE5EcEZOUzdXbWVtWTBneno5SFFVbHV5b3RhRUFWRDh5RFh4bTFZSDI1THRReWdhRFg1NmxTTlJac2txNDVX?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-18T00:00:21.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "De ordeñador a líder de ganadería sostenible en Tame, Arauca",
@@ -478,8 +537,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T20:30:37.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Pequeños ganaderos accederían a genética y tecnología",
@@ -498,8 +556,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T19:42:41.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "La grandeza de la ganadería colombiana",
@@ -508,8 +565,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T19:20:55.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "15 mil productores afectados por la sequía recibirán heno y silo",
@@ -518,8 +574,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T18:43:46.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
@@ -547,8 +602,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T15:39:18.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Fedegán pide revisar el impacto del acuerdo con EE. UU. sobre el sector lácteo",
@@ -558,6 +612,15 @@
       "fecha": "2026-12-17T14:41:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.LXVfr7kg-jfgw3Z41T5d4A&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Cae el consumo de carne vacuna en Argentina: llegó a 44,4 kilos por persona",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmxydFlSOXJ3WHlqMmp3M1YzRFRPcjJPMnR0UXBtSU9xTVEwcXoybjIwWXNyTVMzZnNYNUtibm5yLXpFLTdEYkZnenJhdXVERG12eGRFWXFSb2RoQ19NRUZHZGx6Qi1COWZiODc2ZldQZ0NsZHJrQU5Dd181UUtCNVJ1anhZOEJycTBxZDcwTC1UVE15UndCV3JBZVlJbk5QeTh0YUF6dlk0SXR6Tk04YlVoRmw3WW9BTFE4MUpnRlY?oc=5",
+      "medio": "Fuego24",
+      "fecha": "2026-12-17T14:38:15.000Z",
+      "imagen": "",
+      "tema": "Precios"
     },
     {
       "titulo": "Fedegán destaca avances comerciales con Estados Unidos, pero advierte sobre los desafíos para el sector lácteo colombiano",
@@ -674,8 +737,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T07:59:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
@@ -786,73 +848,6 @@
       "fecha": "2026-12-16T20:36:57.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "MinAgricultura y Cadenalac buscan abrir mercados internacionales para la leche nacional",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaGY1TE1OSmh1cXhqOVVhNmZJWmNYbGF5eWZjY21ENkNuRjhkX29LdlRsanVmd3ptZkowOXJvTFlRRFc3YVkzMGZyT3ZWQk1mYVdUV0psN2FwQk1TU0VNVktWdFlJX21Cc2V3OGxIWnNOREgtcWhMTExtY0k0cEo0TEkwelFrWHVTOFJwRTh6T09MdkEzX3p3MjhBYW03LWhLQW0xeG5yam0zSF9CaFh1NzhONXNocFVKd0xQRVlIbFFCaDJpazQwX1VqbmVDWVJrSXfSAdMBQVVfeXFMUGtYTG5XM2NiTG9GeFM4ZnUxSUtOQ3RseUVseS1sV0d6aTFpN1pJd050UmZ0LVpZSEFmaWQ4RzZZZUxPeW9HY1RCelNEQWl6NjlXTXZRcFBEaFZ5bXJTaDNCcWYzZmd5QklZYzRSdzAycnQ3ZGFzVDI5WGYyUXByamRfdFluVHNrbUs4aUNlX0g3c2NXRDdIWWpZbWZYVTRxUjBMTk01cjJ2bTNncXY3NGl5U0w5S2t6aU1lZEg0eXphSzlEUTd3a29oZHJQNmVTNmtmYw?oc=5",
-      "medio": "LaRepublica.co",
-      "fecha": "2026-12-16T20:01:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "La raza Normando mostrará su potencial lechero en Firavitoba",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFB6YTRXNWJ5YU43WWx1MzlMbVJuZmhGelM5RWRicVo5ZG9DTEI2bkh4SkM4WEVHa3d3U1hPYmg5dk1CalNWc0ZsMmFTT2NaOXZ5MTVtY21nZEVUZlNPdVp1WlVDcEgyUUZiQlhEZ0pGOG1MSjRmT2UwaGhCd1ltMm9VaTA0d1NVck00N2d2RHBaYkNVVXF6SEt4Z0pXQTF6YjVtLQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T19:36:20.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Raza Normando expondrá su potencial lechero en Firavitoba",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSFB6YTRXNWJ5YU43WWx1MzlMbVJuZmhGelM5RWRicVo5ZG9DTEI2bkh4SkM4WEVHa3d3U1hPYmg5dk1CalNWc0ZsMmFTT2NaOXZ5MTVtY21nZEVUZlNPdVp1WlVDcEgyUUZiQlhEZ0pGOG1MSjRmT2UwaGhCd1ltMm9VaTA0d1NVck00N2d2RHBaYkNVVXF6SEt4Z0pXQTF6YjVtLQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T19:36:20.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Al oído de Augusto",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUM1QS0yLTFlMllXNUI1N1otd1hXSGh4NmtJOGpqbGxYbl9RQ2d3UEFaVEpYdUQ3SjBuYTBWNm4tMTZiX05QYWtNRElISWh6UU1sNkNTbFc2cVZFdXp0MzlvVHQ4SzNRSHBKcFQta180VjNfVU9rWkExVjZ2ZFpmRHExeDBzQWlRM2k4T2ZIbDFtYlJQX1E2TnFPeWVxdGxyZUNz0gGjAUFVX3lxTE4ydHFhZGhMdkw0VWZjSVNYdUhyZWxDY2F1MmRWZlpQbENpaUpjY1hJa1M4VmpFbGVNZnNUM3dYT0laVmdvR0ZyQllUdlBZMTRSMW9HQTJidW82ZUFyM2c5b3pWd1NNNFBxaTB1YVlENUhsWnNiQVZsWGU0QmcxSi01YVJPQ1ZmS2x5YkszQy1UZXR3RVRTVXNGd0x4dDBOSjFEUnM?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-16T19:02:32.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Leche con más grasa genera nuevos retos para queseros en EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFVyalBDdVFHZ2FoRkFmdmdtN2IxOFFIM1EyMWI5NEFLc1dSUDZyMHg1c0lkc3JpSjRuSTJiVlhLcXdDTHY3Z3VIS0lhal9YQm1CTWQ3RlVjRVRrNWhUeEU5LXJHTTlnUUpINVA0bk1Rc2g2dFU2dGtreWRBd2RERmxDTk9pd3BzRHlQSTVVQ3VJUHFSU0toQlNwYXZyM3UyemM2b3dzRQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T17:43:02.000Z",
-      "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Novillos en EE. UU. alcanzan canales de hasta 1.000 libras",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc25CMFFOV1RuSVFPUk9kdlpLOE5TRWdtaTREeXFpTE1mbURYNkFWU0lEMFNpaFFMb1NpQnItWldYLVBoM29ra3I2UGU3N3hwZ0JjNjRXVHlUQk5EendmUnh4QU44M1NzRGN0N2ZGeksxd21QdTVQZTBfTTk2REtJNW5MUE1PbDBINDA5ZXVLaWdVQTYwOWdXcC1ua04wbzg?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T17:42:45.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Importaciones de lácteos crecieron 53,8%: leche en polvo concentra el 71,4% de compras",
-      "resumen": "Entre enero y julio de 2026 ingresaron 72.583 toneladas de leche y derivados, frente a 47.198 toneladas en el mismo periodo del año anterior.",
-      "link": "https://zonacero.com/generales/importaciones-de-lacteos-crecieron-538-leche-en-polvo-concentra-el-714-de-compras",
-      "medio": "Zona Cero",
-      "fecha": "2026-12-16T17:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Sb88BabwSldgTDyJm72MyA&pid=News",
-      "tema": "Leche"
     }
   ]
 }
