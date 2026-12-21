@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:08:52.994Z",
+  "actualizado": "2026-12-21T10:59:54.011Z",
   "total": 90,
   "noticias": [
     {
@@ -122,15 +122,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
-      "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
-      "medio": "El Heraldo",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
-      "tema": "Fedegán"
-    },
-    {
       "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
       "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
       "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
@@ -138,6 +129,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Cuidar lo que construimos",
+      "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
+      "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Gusano barrenador y frontera cerrada: México pierde hasta 3 mil mdd en 2026",
@@ -509,8 +509,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T23:27:14.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Aumento del salario mínimo podría incrementar consumo de carne y leche",
