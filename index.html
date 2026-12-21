@@ -408,8 +408,8 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
       <h1>El Mayordomo</h1>
       <p>Todo lo que un mayordomo debe saber de la finca ganadera colombiana: pasto y comida, salud y reproducción, leche, razas, búfalos, nuestra región y los números del ganado.</p>
       <div class="cifra-hero">
-        <div><b>27</b><span>módulos de estudio en 6 estantes</span></div>
-        <div><b>21</b><span>exámenes por tema y uno completo</span></div>
+        <div><b id="cnt-mod">29</b><span>módulos de estudio en 6 estantes</span></div>
+        <div><b id="cnt-exa">23</b><span>exámenes por tema y uno completo</span></div>
         <div><b>Sin señal</b><span>funciona en el campo después de abrirla una vez</span></div>
       </div>
     </div>
@@ -445,7 +445,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
   <section>
     <div class="wrap">
       <p class="etq">Ruta de estudio</p>
-      <h2 class="titulo-sec">27 módulos en 6 estantes</h2>
+      <h2 class="titulo-sec"><span id="cnt-mod2">29</span> módulos en 6 estantes</h2>
       <p class="sub">Escoge un estante y empieza por donde más te sirva. Al final, presenta la evaluación.</p>
       <h3 class="estante"><span>🌿</span> Pasto y comida</h3>
       <div class="grid">
@@ -476,6 +476,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('raz')"><div class="num" style="background:#8A5A2B">17</div><div><h3>Razas bovinas de Colombia</h3><p>Criollas, sintéticas, cebú, europeas y cruces: fotos y videos reales, señas para reconocerlas, un identificador y el juego "¿Qué raza es?".</p></div></button>
         <button class="card modulo" onclick="ir('buf')"><div class="num" style="background:#3B3F44">13</div><div><h3>Búfalos</h3><p>El búfalo en Colombia hoy, razas, manejo con agua y cerca eléctrica, reproducción, leche, carne y sanidad.</p></div></button>
         <button class="card modulo" onclick="ir('cer')"><div class="num" style="background:#C2185B">18</div><div><h3>Porcicultura</h3><p>Ciclo de la cerda, razas, parto y lechón, instalaciones, comida y ceba, peste porcina clásica y africana, índices y porcinaza.</p></div></button>
+        <button class="card modulo" onclick="ir('giro')"><div class="num" style="background:#5B3A8C">29</div><div><h3>La Girolanda, cruce por cruce</h3><p>F1, F2, los dos caminos al 5/8, el Puro Sintético y la Girolando Plus. Con calculadora de sangre y vigor híbrido, lista para comprar bien y examen.</p></div></button>
       </div>
       <h3 class="estante"><span>📍</span> Región y futuro</h3>
       <div class="grid">
@@ -483,7 +484,6 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('par')"><div class="num" style="background:#3E7CB1">20</div><div><h3>Parcelas de La Paraguay (El Caracolí)</h3><p>Nuestra vereda en Caucasia: qué se produce, las crecientes del Cauca, diseño de la parcela, manejo del agua y cómo organizarse para vender.</p></div></button>
         <button class="card modulo" onclick="ir('rio')"><div class="num" style="background:#1F6E8C">27</div><div><h3>¿La orilla del río que pasa por tu finca es tuya?</h3><p>La franja de 30 metros que es del Estado, la que la ley pide en bosque, la ronda que acota la CAR y la cuenta antes de pagar una finca con quebrada. Con calculadora.</p></div></button>
         <button class="card modulo" onclick="ir('seis')"><div class="num" style="background:#9A6B1F">28</div><div><h3>Criar vacas de principio a fin: 6 pasos</h3><p>Potrero en franjas, agua, sal mineralizada, sombra, sanidad y el ternero con su calostro. Con el video, una calculadora para su hato y examen.</p></div></button>
-        <button class="card modulo" onclick="ir('giro')"><div class="num" style="background:#5B3A8C">29</div><div><h3>La Girolanda, cruce por cruce</h3><p>F1, F2, los dos caminos al 5/8, el Puro Sintético y la Girolando Plus. Con calculadora de sangre y vigor híbrido, lista para comprar bien y examen.</p></div></button>
         <button class="card modulo" onclick="ir('fut')"><div class="num" style="background:#3E7CB1">15</div><div><h3>Especial: hacia dónde va la ganadería</h3><p>Tendencias, SINIGAN v6, mercados, El Niño 2026–2027, más reses por hectárea y el mayordomo del futuro.</p></div></button>
       </div>
       <h3 class="estante"><span>🧮</span> Herramientas</h3>
@@ -8027,6 +8027,10 @@ checklist('gi-chk',GIRO_CHK,'giroChk',s=>{const n=s.length,t=GIRO_CHK.length;
   const m=n===t?'Va a comprar con los ojos abiertos.':n>=5?'Va bien. Lo que falta puede costar caro: revíselo antes de pagar.':'Todavía no compre: pida papeles, registros y la visita del veterinario.';
   $('gi-chk-res').innerHTML=`<b>${n}/${t}</b>${m}`;});
 
+/* Contadores del inicio: se actualizan solos al agregar módulos o exámenes */
+(()=>{const m=[...document.querySelectorAll('.card.modulo .num')].filter(n=>/^\d+$/.test(n.textContent.trim())).length,e=document.querySelectorAll('.opc[data-q]').length-1;
+ if(m){['cnt-mod','cnt-mod2'].forEach(id=>{const el=$(id);if(el)el.textContent=m;});}
+ if(e>0&&$('cnt-exa'))$('cnt-exa').textContent=e;})();
 /* ---------- PWA ---------- */
 let evInst=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();evInst=e;
