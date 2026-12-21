@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T22:59:36.421Z",
+  "actualizado": "2026-12-21T01:55:37.078Z",
   "total": 90,
   "noticias": [
     {
@@ -51,6 +51,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
+      "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
+      "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gusano barrenador y frontera cerrada: México pierde hasta 3 mil mdd en 2026",
@@ -348,16 +357,6 @@
       "tema": "Ganadería"
     },
     {
-      "titulo": "Precios del cerdo en pie en México",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-18T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUZsSU1MR2JqNW1pSEZpcnhTYjh2M210Z1VHWk5nWThabWFSRnplNHlOUGMxb2ZXY204UTYzMXNqRXJnaWJiV1paZFBveDJNZmdpZ0xUVEZFcGtsQmdnRnhqbzZrXzJuUVZMNk1kNTZ3a1BfZXhiaWQydVRWalBNRjU3ZDU4dVZMQ2FheDBhNmVDdWt3ek1LRjg0Rjc2ZHNDZTc0RkNiSXc5MjBqSEVtUXFuUTM1Rnd6NnBSbklUTlJnMFVGMXVJOWFVRHYtRHo4VXBOcl9oUHk5b1hHeHFvZmt6Wm8xVjQ?oc=5",
@@ -509,7 +508,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T19:20:55.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "15 mil productores afectados por la sequía recibirán heno y silo",
@@ -518,7 +518,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T18:43:46.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
@@ -546,7 +547,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T15:39:18.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Fedegán pide revisar el impacto del acuerdo con EE. UU. sobre el sector lácteo",
