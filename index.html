@@ -144,6 +144,7 @@ details>div{padding:0 14px 14px;color:var(--muted)}
 .progreso{height:8px;background:var(--borde);border-radius:99px;margin-bottom:14px;overflow:hidden}
 .progreso div{height:100%;background:var(--oro);width:0;transition:width .3s}
 .btn{display:inline-block;background:var(--verde);color:#fff;border:0;padding:12px 18px;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.cruce{display:grid;gap:8px}.cr-fila{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.cr-p{padding:6px 10px;border-radius:999px;font-weight:700;font-size:.85rem}.cr-p.hol{background:#1C2420;color:#fff}.cr-p.gyr{background:#C9A26B;color:#1C2420}.cr-p.mix{background:linear-gradient(90deg,#1C2420 50%,#C9A26B 50%);color:#fff;text-shadow:0 1px 2px #000}.cr-x{font-weight:800;color:var(--verde2)}.cr-r{background:var(--verde);color:#fff;padding:6px 10px;border-radius:10px;font-weight:700;font-size:.85rem}
 .btn.oro{background:var(--oro);color:#1C2420}
 .btn.linea{background:transparent;border:2px solid var(--verde2);color:var(--verde2)}
 
@@ -482,6 +483,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('par')"><div class="num" style="background:#3E7CB1">20</div><div><h3>Parcelas de La Paraguay (El Caracolí)</h3><p>Nuestra vereda en Caucasia: qué se produce, las crecientes del Cauca, diseño de la parcela, manejo del agua y cómo organizarse para vender.</p></div></button>
         <button class="card modulo" onclick="ir('rio')"><div class="num" style="background:#1F6E8C">27</div><div><h3>¿La orilla del río que pasa por tu finca es tuya?</h3><p>La franja de 30 metros que es del Estado, la que la ley pide en bosque, la ronda que acota la CAR y la cuenta antes de pagar una finca con quebrada. Con calculadora.</p></div></button>
         <button class="card modulo" onclick="ir('seis')"><div class="num" style="background:#9A6B1F">28</div><div><h3>Criar vacas de principio a fin: 6 pasos</h3><p>Potrero en franjas, agua, sal mineralizada, sombra, sanidad y el ternero con su calostro. Con el video, una calculadora para su hato y examen.</p></div></button>
+        <button class="card modulo" onclick="ir('giro')"><div class="num" style="background:#5B3A8C">29</div><div><h3>La Girolanda, cruce por cruce</h3><p>F1, F2, los dos caminos al 5/8, el Puro Sintético y la Girolando Plus. Con calculadora de sangre y vigor híbrido, lista para comprar bien y examen.</p></div></button>
         <button class="card modulo" onclick="ir('fut')"><div class="num" style="background:#3E7CB1">15</div><div><h3>Especial: hacia dónde va la ganadería</h3><p>Tendencias, SINIGAN v6, mercados, El Niño 2026–2027, más reses por hectárea y el mayordomo del futuro.</p></div></button>
       </div>
       <h3 class="estante"><span>🧮</span> Herramientas</h3>
@@ -491,7 +493,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
         <button class="card modulo" onclick="ir('lid')"><div class="num" style="background:#7B3FA0">21</div><div><h3>Liderazgo y salud ocupacional</h3><p>Dirigir la cuadrilla, resolver conflictos, habilidades para la vida, riesgos por tarea, mordedura de serpiente, SG-SST y derechos laborales 2026.</p></div></button>
         <button class="card modulo" onclick="ir('emp')"><div class="num" style="background:#1F6F8B">22</div><div><h3>La finca como empresa</h3><p>Costos por kilo y por litro, depreciación, flujo de caja, punto de equilibrio, indicadores, costo real del trabajador, crédito y precios 2026.</p></div></button>
         <button class="card modulo" onclick="ir('herr')"><div class="num" style="background:#2E6B3A">25</div><div><h3>Herramientas de campo</h3><p>El medidor de pH y CE FieldScout paso a paso, muestra de suelo, penetrómetro, aforo, pluviómetro, termómetro, cinta de peso, CMT, refractómetro y GPS. Con calculadoras y planilla en el celular.</p></div></button>
-        <button class="card modulo" onclick="ir('quiz')"><div class="num" style="background:var(--oro);color:#1C2420">✓</div><div><h3>Evaluación</h3><p>Pastos, salud, reproducción, registros, alimentación, ordeño, búfalos, nuestra región, el futuro, los números, las razas, los cerdos, los cultivos, las parcelas, liderazgo y salud ocupacional, la finca como empresa, el agua, las herramientas de campo, la orilla del río, los 6 pasos para criar vacas o todo junto.</p></div></button>
+        <button class="card modulo" onclick="ir('quiz')"><div class="num" style="background:var(--oro);color:#1C2420">✓</div><div><h3>Evaluación</h3><p>Pastos, salud, reproducción, registros, alimentación, ordeño, búfalos, nuestra región, el futuro, los números, las razas, los cerdos, los cultivos, las parcelas, liderazgo y salud ocupacional, la finca como empresa, el agua, las herramientas de campo, la orilla del río, los 6 pasos para criar vacas, la Girolanda o todo junto.</p></div></button>
       </div>
     </div>
   </section>
@@ -5337,6 +5339,196 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
 </main>
 
 
+<!-- ============ MÓDULO 29: LA GIROLANDA, CRUCE POR CRUCE ============ -->
+<main id="v-giro" class="vista">
+  <header class="hero hero-foto" style="background-image:linear-gradient(180deg,rgba(18,58,36,.5),rgba(18,58,36,.94)),url(fotos/giro-hato.jpg);background-position:center 55%">
+    <div class="wrap">
+      <span class="sello">Módulo 29 · Genética lechera</span>
+      <h1>La Girolanda, cruce por cruce</h1>
+      <p>¿F1, F2, 5/8, Girolando Plus? Son los nombres que se oyen cuando alguien quiere sacar leche en tierra caliente. Aquí está, paso por paso, cómo se cruza una vaca Holstein con un Gyr hasta llegar a la Girolanda, y cuánto vigor híbrido queda en cada cruce.</p>
+      <div class="cifra-hero">
+        <div><b>5/8 · 3/8</b><span>la Girolanda: 5/8 Holstein y 3/8 Gyr</span></div>
+        <div><b>100 %</b><span>de vigor híbrido en la F1, la media sangre</span></div>
+        <div><b>50 %</b><span>del vigor queda en la F2 (F1 con F1)</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="subnav" id="subnav-giro">
+    <button data-a="gi-razas">Las dos razas</button>
+    <button data-a="gi-f1">F1 y F2</button>
+    <button data-a="gi-58">Los 2 caminos al 5/8</button>
+    <button data-a="gi-ps">Puro Sintético y Plus</button>
+    <button data-a="gi-calc">Calculadora de sangre</button>
+    <button data-a="gi-compra">Antes de comprar</button>
+  </div>
+
+  <section id="gi-razas">
+    <div class="wrap">
+      <p class="etq">El punto de partida</p>
+      <h2 class="titulo-sec">Las dos razas que se juntan</h2>
+      <p class="sub">Cada una pone lo que a la otra le falta.</p>
+      <div class="grid g2">
+        <div class="card bpg">
+          <img src="fotos/campo-10.jpg" alt="Vaca Holstein blanca y negra con su ternero en el potrero" loading="lazy">
+          <h3>Holstein: la que pone la leche</h3>
+          <ul class="lista">
+            <li>Raza europea, la gran lechera del mundo.</li>
+            <li>Según Asocebú, en la sabana de Bogotá da entre <b>22 y 30 litros al día</b>.</li>
+            <li>Su punto débil es el trópico bajo: <b>sufre el calor</b>, la garrapata y el pasto pobre.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/giro-cebu.jpg" alt="Hato de ganado cebú blanco en el potrero" loading="lazy">
+          <h3>Gyr lechero: el que pone el aguante</h3>
+          <ul class="lista">
+            <li>Cebú de origen indio, mejorado para leche en Brasil.</li>
+            <li><b>Aguanta el calor</b>, la garrapata y el potrero, y cría bien.</li>
+            <li>Da menos leche que una Holstein, pero la sostiene donde la Holstein no aguanta.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ojo"><b>De dónde viene.</b> Los criadores brasileños empezaron a cruzar Gyr con Holstein en la década de 1940, y Brasil reconoció oficialmente la raza Girolando en 1996. Hoy se dice Girolanda (o Girolando) a la que tiene 5/8 de sangre Holstein y 3/8 de Gyr.</div>
+    </div>
+  </section>
+
+  <section id="gi-f1" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Primer cruce</p>
+      <h2 class="titulo-sec">F1 y F2: la misma sangre, distinto vigor</h2>
+      <div class="grid g2">
+        <div class="card bpg">
+          <img src="fotos/giro-cruce.jpg" alt="Animal cruzado de cara blanca y cuerpo negro, cruce de cebú con Holstein" loading="lazy">
+          <h3>F1 = Gyr × Holstein</h3>
+          <ul class="lista">
+            <li>Toro Gyr con vaca Holstein, o toro Holstein con vaca Gyr: las dos formas sirven.</li>
+            <li>Sale la <b>media sangre</b>: 1/2 Holstein y 1/2 Gyr.</li>
+            <li>Tiene <b>todo el vigor híbrido</b> (heterosis): rinde más que el promedio de sus papás. Por eso la F1 es tan buscada.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:6px">F2 = F1 con F1</h3>
+          <ul class="lista">
+            <li>Sigue siendo <b>mitad y mitad</b> de sangre.</li>
+            <li>Pero conserva <b>solo la mitad del vigor</b> híbrido: la cría ya no rinde como la mamá.</li>
+            <li>Además salen terneros <b>disparejos</b>: unos más Holstein, otros más cebú.</li>
+            <li>Por eso el que tiene F1 no las cruza entre sí: busca otro toro para seguir el camino a la Girolanda.</li>
+          </ul>
+          <div class="cruce" style="margin-top:12px">
+            <div class="cr-fila"><span class="cr-p hol">Holstein 1</span><span class="cr-x">×</span><span class="cr-p gyr">Gyr 0</span><span class="cr-x">=</span><span class="cr-r">F1 · 1/2 · vigor 100 %</span></div>
+            <div class="cr-fila"><span class="cr-p mix">F1 1/2</span><span class="cr-x">×</span><span class="cr-p mix">F1 1/2</span><span class="cr-x">=</span><span class="cr-r">F2 · 1/2 · vigor 50 %</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gi-58" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">La Girolanda</p>
+      <h2 class="titulo-sec">Dos caminos para llegar al 5/8</h2>
+      <p class="sub">La regla de la sangre es sencilla: la cría lleva la mitad del papá y la mitad de la mamá. Se suma la sangre Holstein de los dos y se divide por dos.</p>
+      <div class="grid g2">
+        <div class="card">
+          <h3 style="margin-bottom:6px">Camino 1: primero toro Gyr y luego Holstein</h3>
+          <div class="cruce">
+            <div class="cr-fila"><span class="cr-p mix">Vaca F1 · 1/2</span><span class="cr-x">×</span><span class="cr-p gyr">Toro Gyr · 0</span><span class="cr-x">=</span><span class="cr-r">1/4 Holstein · 3/4 Gyr</span></div>
+            <div class="cr-fila"><span class="cr-p mix">Vaca 1/4</span><span class="cr-x">×</span><span class="cr-p hol">Toro Holstein · 1</span><span class="cr-x">=</span><span class="cr-r">5/8 Holstein · 3/8 Gyr</span></div>
+          </div>
+          <p class="mut" style="margin-top:8px">Cuenta: (1/2 + 0) ÷ 2 = 1/4. Y luego (1/4 + 1) ÷ 2 = 5/8. Son dos generaciones.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:6px">Camino 2: de una vez con un toro 3/4 Holstein</h3>
+          <div class="cruce">
+            <div class="cr-fila"><span class="cr-p mix">Vaca F1 · 1/2</span><span class="cr-x">×</span><span class="cr-p hol">Toro 3/4 Holstein</span><span class="cr-x">=</span><span class="cr-r">5/8 Holstein · 3/8 Gyr</span></div>
+          </div>
+          <p class="mut" style="margin-top:8px">Cuenta: (1/2 + 3/4) ÷ 2 = 5/8. Se llega en una sola generación, con semen o un toro 3/4 Holstein y 1/4 Gyr.</p>
+        </div>
+      </div>
+      <div class="ojo"><b>Los dos llegan al mismo 5/8, pero no con el mismo vigor.</b> Por el camino 1 la cría 5/8 sale con cerca del 75 % del vigor de una F1, porque el último toro es Holstein puro. Por el camino 2 sale con cerca del 50 %, porque el toro 3/4 ya trae mezcla. Puede comprobarlo en la calculadora de abajo.</div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/giro-corral.jpg" alt="Hato de ganado cruzado de varios colores en un corral" loading="lazy">
+        <div><h3 style="margin-bottom:6px">Anote la sangre de cada animal</h3><p class="mut">Si no se sabe qué sangre tiene la vaca, no se sabe qué toro ponerle. Cada ternera se anota con la sangre del papá y de la mamá en el cuaderno de registros (módulo 10). Sin eso, en dos generaciones nadie sabe qué hay en la finca.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gi-ps" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">La raza fijada</p>
+      <h2 class="titulo-sec">Girolando Puro Sintético y Girolando Plus</h2>
+      <div class="grid g2">
+        <div class="card">
+          <h3 style="margin-bottom:6px">5/8 con 5/8 = Puro Sintético (PS)</h3>
+          <ul class="lista">
+            <li>Cuando se cruza una Girolanda 5/8 con un toro 5/8, la cría sigue siendo 5/8. A eso se le llama <b>Girolando Puro Sintético</b>.</li>
+            <li>Es la raza ya fijada: <b>se cría entre sí y mantiene su tipo</b>, generación tras generación, sin tener que andar buscando Holstein o Gyr puros.</li>
+            <li>Conserva cerca del <b>47 % del vigor híbrido</b> de una F1, y lo sostiene en el tiempo.</li>
+            <li>En los datos de Embrapa (Brasil), las vacas 5/8 fueron las de más leche hasta los 305 días de lactancia: unos <b>4.213 kilos</b>.</li>
+          </ul>
+        </div>
+        <div class="card bpg">
+          <img src="fotos/giro-ordeno.jpg" alt="Vacas lecheras en una sala de ordeño rotativa" loading="lazy">
+          <h3>¿Y la Girolando Plus?</h3>
+          <ul class="lista">
+            <li>En Colombia se le dice <b>Girolando Plus</b> a la Girolanda que tiene <b>registro de Asocebú</b>. La que no lo tiene es la Girolanda convencional.</li>
+            <li>Hoy llega en <b>embriones sexados</b>: se transfieren a una vaca receptora de la finca y nace hembra.</li>
+            <li>Asocebú también da el <b>certificado de cruce</b> para las F1 y los demás cruces.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card foto-txt" style="margin-top:12px">
+        <img src="fotos/giro-ternera.jpg" alt="Ternera cruzada recién nacida junto a su madre cebú" loading="lazy">
+        <div><h3 style="margin-bottom:6px">La genética no hace milagros sola</h3><p class="mut">Una Girolanda Plus en un potrero sin agua, sin sal, sin sombra y sin calostro rinde como cualquier vaca mal manejada. Primero los 6 pasos (módulo 28), y después la genética para sacarles más.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gi-calc" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Con calculadora</p>
+      <h2 class="titulo-sec">¿Qué sale de este cruce?</h2>
+      <p class="sub">Escoja la sangre Holstein del toro y de la vaca. Le dice qué sangre tiene la cría, cómo se llama y cuánto vigor híbrido le queda.</p>
+      <div class="card">
+        <div class="grid g2">
+          <div class="campo"><label for="gi-toro">El toro (o el semen)</label><select id="gi-toro"></select></div>
+          <div class="campo"><label for="gi-vaca">La vaca</label><select id="gi-vaca"></select></div>
+        </div>
+        <div class="salidas" id="gi-out"></div>
+        <div class="grid g2" style="margin-top:10px">
+          <button class="btn" type="button" data-gi="1,0">Ejemplo: F1</button>
+          <button class="btn" type="button" data-gi="0.5,0.5">Ejemplo: F2</button>
+          <button class="btn" type="button" data-gi="0.75,0.5">Ejemplo: camino 2</button>
+          <button class="btn" type="button" data-gi="0.625,0.625">Ejemplo: Puro Sintético</button>
+        </div>
+      </div>
+      <p class="mut" style="font-size:.8rem;margin-top:6px">El vigor híbrido se calcula como la parte de los genes que la cría recibe de razas distintas, comparada con una F1 (100 %). Es una cuenta de orientación para entender los cruces.</p>
+    </div>
+  </section>
+
+  <section id="gi-compra" style="padding-top:0">
+    <div class="wrap">
+      <p class="etq">Para no comprar gato por liebre</p>
+      <h2 class="titulo-sec">Antes de comprar una F1 o una Girolanda</h2>
+      <div class="grid g2">
+        <div class="card">
+          <div id="gi-chk"></div>
+          <div class="resultado-grande" id="gi-chk-res" style="margin-top:12px"></div>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:6px">¿F1 o Girolanda?</h3>
+          <ul class="lista">
+            <li><b>F1:</b> la de más vigor y aguante, pero sus crías ya no son F1. Toca seguir comprando F1 o seguir cruzando con un plan.</li>
+            <li><b>Girolanda 5/8 o Puro Sintético:</b> menos vigor que la F1, pero se cría entre sí y la finca se vuelve dueña de su propio ganado.</li>
+            <li>Entre más sangre Holstein, más leche puede dar, pero también <b>pide más comida, más sombra y más cuidado</b>. En tierra caliente, como el Bajo Cauca, eso pesa.</li>
+            <li>La decisión de qué cruce le conviene a su finca se toma con el veterinario o el zootecnista, mirando el clima, el pasto y el manejo que hay.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <main id="v-quiz" class="vista">
   <section>
     <div class="wrap">
@@ -5670,6 +5862,7 @@ return f(B+p+u.search,{cache:'no-store',signal:o&&o.signal}).then(function(r){if
   <button data-v="cert"><span class="ic" style="font-size:.8rem;font-weight:800">26</span>Sellos</button>
   <button data-v="rio"><span class="ic" style="font-size:.8rem;font-weight:800">27</span>Orillas</button>
   <button data-v="seis"><span class="ic" style="font-size:.8rem;font-weight:800">28</span>6 pasos</button>
+  <button data-v="giro"><span class="ic" style="font-size:.8rem;font-weight:800">29</span>Girolanda</button>
   <button data-v="reg"><span class="ic">📒</span>Registro</button>
   <button data-v="quiz"><span class="ic">✅</span>Examen</button>
 </nav>
@@ -7489,11 +7682,12 @@ function iniciarQuiz(){
    <button class="opc" data-q="v">Certificación agroecológica y regenerativa · ${PREG_CERT.length} preguntas</button>
    <button class="opc" data-q="y">La orilla del río y la ronda hídrica · ${PREG_RIO.length} preguntas</button>
    <button class="opc" data-q="d">Criar vacas en 6 pasos · ${PREG_SEIS.length} preguntas</button>
-   <button class="opc" data-q="t">🎓 Examen completo · ${PREG_PASTOS.length+PREG_SALUD.length+PREG_REPRO.length+PREG_REG.length+PREG_ALI.length+PREG_ORD.length+PREG_BUF.length+PREG_BC.length+PREG_FUT.length+PREG_NUM.length+PREG_RAZ.length+PREG_CER.length+PREG_CUL.length+PREG_PAR.length+PREG_LID.length+PREG_EMP.length+PREG_AGUA.length+PREG_EURO.length+PREG_HERR.length+PREG_CERT.length+PREG_RIO.length+PREG_SEIS.length} preguntas</button></div>`;
+   <button class="opc" data-q="i">La Girolanda, cruce por cruce · ${PREG_GIRO.length} preguntas</button>
+   <button class="opc" data-q="t">🎓 Examen completo · ${PREG_PASTOS.length+PREG_SALUD.length+PREG_REPRO.length+PREG_REG.length+PREG_ALI.length+PREG_ORD.length+PREG_BUF.length+PREG_BC.length+PREG_FUT.length+PREG_NUM.length+PREG_RAZ.length+PREG_CER.length+PREG_CUL.length+PREG_PAR.length+PREG_LID.length+PREG_EMP.length+PREG_AGUA.length+PREG_EURO.length+PREG_HERR.length+PREG_CERT.length+PREG_RIO.length+PREG_SEIS.length+PREG_GIRO.length} preguntas</button></div>`;
   $('q-caja').querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{
     const q=b.dataset.q;
-    PREG=q==='p'?PREG_PASTOS:q==='s'?PREG_SALUD:q==='r'?PREG_REPRO:q==='g'?PREG_REG:q==='a'?PREG_ALI:q==='o'?PREG_ORD:q==='b'?PREG_BUF:q==='z'?PREG_BC:q==='f'?PREG_FUT:q==='n'?PREG_NUM:q==='k'?PREG_RAZ:q==='c'?PREG_CER:q==='m'?PREG_CUL:q==='w'?PREG_PAR:q==='l'?PREG_LID:q==='e'?PREG_EMP:q==='h'?PREG_AGUA:q==='x'?PREG_EURO:q==='j'?PREG_HERR:q==='v'?PREG_CERT:q==='y'?PREG_RIO:q==='d'?PREG_SEIS:PREG_PASTOS.concat(PREG_SALUD,PREG_REPRO,PREG_REG,PREG_ALI,PREG_ORD,PREG_BUF,PREG_BC,PREG_FUT,PREG_NUM,PREG_RAZ,PREG_CER,PREG_CUL,PREG_PAR,PREG_LID,PREG_EMP,PREG_AGUA,PREG_EURO,PREG_HERR,PREG_CERT,PREG_RIO,PREG_SEIS);
-    quizNombre=q==='p'?'Pastos y Forrajes':q==='s'?'Salud Animal':q==='r'?'Reproducción':q==='g'?'Registros':q==='a'?'Alimentación':q==='o'?'Ordeño':q==='b'?'Búfalos':q==='z'?'Nuestra región':q==='f'?'Hacia dónde va la ganadería':q==='n'?'Los números del ganado':q==='k'?'Razas bovinas':q==='c'?'Porcicultura':q==='m'?'Cultivos menores':q==='w'?'Parcelas de La Paraguay':q==='l'?'Liderazgo y salud ocupacional':q==='e'?'La finca como empresa':q==='h'?'Agua: Keyline y cosecha de lluvia':q==='x'?'EuroTier 2026':q==='j'?'Herramientas de campo':q==='v'?'Certificación agroecológica y regenerativa':q==='y'?'La orilla del río':q==='d'?'Criar vacas en 6 pasos':'Examen completo';
+    PREG=q==='p'?PREG_PASTOS:q==='s'?PREG_SALUD:q==='r'?PREG_REPRO:q==='g'?PREG_REG:q==='a'?PREG_ALI:q==='o'?PREG_ORD:q==='b'?PREG_BUF:q==='z'?PREG_BC:q==='f'?PREG_FUT:q==='n'?PREG_NUM:q==='k'?PREG_RAZ:q==='c'?PREG_CER:q==='m'?PREG_CUL:q==='w'?PREG_PAR:q==='l'?PREG_LID:q==='e'?PREG_EMP:q==='h'?PREG_AGUA:q==='x'?PREG_EURO:q==='j'?PREG_HERR:q==='v'?PREG_CERT:q==='y'?PREG_RIO:q==='d'?PREG_SEIS:q==='i'?PREG_GIRO:PREG_PASTOS.concat(PREG_SALUD,PREG_REPRO,PREG_REG,PREG_ALI,PREG_ORD,PREG_BUF,PREG_BC,PREG_FUT,PREG_NUM,PREG_RAZ,PREG_CER,PREG_CUL,PREG_PAR,PREG_LID,PREG_EMP,PREG_AGUA,PREG_EURO,PREG_HERR,PREG_CERT,PREG_RIO,PREG_SEIS,PREG_GIRO);
+    quizNombre=q==='p'?'Pastos y Forrajes':q==='s'?'Salud Animal':q==='r'?'Reproducción':q==='g'?'Registros':q==='a'?'Alimentación':q==='o'?'Ordeño':q==='b'?'Búfalos':q==='z'?'Nuestra región':q==='f'?'Hacia dónde va la ganadería':q==='n'?'Los números del ganado':q==='k'?'Razas bovinas':q==='c'?'Porcicultura':q==='m'?'Cultivos menores':q==='w'?'Parcelas de La Paraguay':q==='l'?'Liderazgo y salud ocupacional':q==='e'?'La finca como empresa':q==='h'?'Agua: Keyline y cosecha de lluvia':q==='x'?'EuroTier 2026':q==='j'?'Herramientas de campo':q==='v'?'Certificación agroecológica y regenerativa':q==='y'?'La orilla del río':q==='d'?'Criar vacas en 6 pasos':q==='i'?'La Girolanda, cruce por cruce':'Examen completo';
     qi=0;puntos=0;pintarPregunta();
   });
 }
@@ -7788,6 +7982,50 @@ const SEIS_CHK=['El potrero está dividido en franjas con cerca eléctrica','Cad
 checklist('sp-chk',SEIS_CHK,'seisChk',s=>{const n=s.length,t=SEIS_CHK.length;
   const m=n===t?'La finca cumple los 6 pasos. Ahora a medir y anotar para seguir mejorando.':n>=7?'Va bien. Mire cuál falta: casi siempre es el que más plata deja.':n>=4?'Hay pasos baratos sin hacer. Empiece por dividir el potrero y la sal mineralizada.':'Empiece por el paso 1: dividir el potrero. Es el que más cambia la finca.';
   $('sp-chk-res').innerHTML=`<b>${n}/${t}</b>${m}`;});
+
+/* ---------- MÓDULO 29: LA GIROLANDA, CRUCE POR CRUCE ---------- */
+const PREG_GIRO=[
+ {p:'¿Qué es una F1 en el cruce de Girolanda?',o:['Una Holstein pura','La cría de Gyr con Holstein: media sangre','Una Girolanda 5/8','Un toro Gyr puro'],r:1,e:'La F1 es 1/2 Holstein y 1/2 Gyr, y tiene todo el vigor híbrido.'},
+ {p:'¿Qué pasa cuando se cruza una F1 con otra F1?',o:['Sale otra F1 con todo el vigor','Sale la F2: mitad y mitad, pero con solo la mitad del vigor','Sale una Holstein pura','Sale una Girolanda 5/8'],r:1,e:'La F2 sigue siendo mitad y mitad de sangre, pero conserva solo la mitad del vigor y salen crías disparejas.'},
+ {p:'¿Qué sangre tiene la Girolanda?',o:['1/2 Holstein y 1/2 Gyr','5/8 Holstein y 3/8 Gyr','3/8 Holstein y 5/8 Gyr','Toda Gyr'],r:1,e:'La Girolanda (Girolando) es 5/8 Holstein y 3/8 Gyr.'},
+ {p:'Una vaca F1 con un toro Gyr puro, ¿qué cría da?',o:['1/4 Holstein y 3/4 Gyr','5/8 Holstein','Otra F1','Holstein pura'],r:0,e:'(1/2 + 0) ÷ 2 = 1/4 de sangre Holstein. Es el primer paso del camino 1.'},
+ {p:'Una vaca 1/4 Holstein con un toro Holstein puro, ¿qué cría da?',o:['1/2 Holstein','5/8 Holstein y 3/8 Gyr','3/4 Holstein','1/4 Holstein'],r:1,e:'(1/4 + 1) ÷ 2 = 5/8. Así se completa el camino 1 a la Girolanda.'},
+ {p:'¿Con qué toro se llega al 5/8 de una sola vez partiendo de una vaca F1?',o:['Con un toro Gyr puro','Con un toro 3/4 Holstein','Con un toro F1','Con un toro Brahman'],r:1,e:'(1/2 + 3/4) ÷ 2 = 5/8, en una sola generación.'},
+ {p:'¿Qué es el Girolando Puro Sintético?',o:['Una vaca de laboratorio','La cría de 5/8 con 5/8: raza fijada que se cría entre sí y mantiene su tipo','Una F1 con registro','Una Holstein adaptada al calor'],r:1,e:'5/8 con 5/8 da el Puro Sintético, que mantiene su tipo generación tras generación.'},
+ {p:'En Colombia, ¿qué es la Girolando Plus?',o:['La Girolanda con registro de Asocebú','Una F2','Una vaca con más de 30 litros','Un concentrado para lecheras'],r:0,e:'Girolando Plus es la Girolanda con registro de Asocebú; hoy se consigue en embriones sexados.'},
+ {p:'¿Para qué sirve un embrión sexado?',o:['Para que nazca hembra, transferido a una vaca receptora de la finca','Para que la vaca dé más leche ya','Para vacunar al ternero','Para fijar la raza en la vaca receptora'],r:0,e:'El embrión sexado se transfiere a una receptora y nace hembra; la receptora solo la gesta.'},
+ {p:'¿Por qué la Holstein pura sufre en tierra caliente?',o:['Porque no le gusta el pasto','Porque sufre el calor, la garrapata y el pasto pobre','Porque da poca leche','No sufre nada'],r:1,e:'La Holstein es europea: en el trópico bajo el calor y la garrapata la golpean. Por eso se cruza con Gyr.'},
+ {p:'Entre más sangre Holstein tiene la vaca cruzada…',o:['Menos comida necesita','Más leche puede dar, pero pide más comida, sombra y cuidado','Más aguanta el calor','Más vigor híbrido tiene siempre'],r:1,e:'Más sangre Holstein es más potencial de leche, pero también más exigencia de manejo.'},
+ {p:'¿Qué hay que pedir al comprar una F1 o una Girolanda?',o:['Nada, se nota a simple vista','El certificado de cruce o el registro de Asocebú, y la sangre del papá y la mamá','Solo el precio','La foto del toro'],r:1,e:'Sin certificado ni registros no hay cómo saber qué sangre tiene el animal.'}
+];
+document.querySelectorAll('#subnav-giro button').forEach(b=>b.onclick=()=>{
+  const el=document.getElementById(b.dataset.a);
+  window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-60,behavior:'smooth'});
+});
+const GI_OPC=[[0,'Gyr puro'],[0.25,'1/4 Holstein · 3/4 Gyr'],[0.375,'3/8 Holstein · 5/8 Gyr'],[0.5,'F1 o media sangre (1/2)'],[0.625,'Girolanda 5/8 Holstein · 3/8 Gyr'],[0.75,'3/4 Holstein · 1/4 Gyr'],[0.875,'7/8 Holstein · 1/8 Gyr'],[1,'Holstein puro']];
+['gi-toro','gi-vaca'].forEach((id,k)=>{$(id).innerHTML=GI_OPC.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('');$(id).value=k?'0':'1';$(id).addEventListener('change',giCuenta);});
+function giFrac(x){const n=Math.round(x*64);let a=n,b=64;const g=(p,q)=>q?g(q,p%q):p;const d=g(a,b)||1;return a===0?'0':a===b?'toda':`${a/d}/${b/d}`;}
+function giCuenta(){
+  const t=+$('gi-toro').value,v=+$('gi-vaca').value,c=(t+v)/2;
+  const vig=Math.round((t*(1-v)+v*(1-t))*100);
+  let nom;
+  if(t===0.625&&v===0.625)nom='Girolando Puro Sintético';
+  else if(c===0)nom='Gyr puro';else if(c===1)nom='Holstein puro';
+  else if(c===0.5)nom=(t===0.5&&v===0.5)?'F2 (F1 con F1)':(vig===100?'F1, media sangre':'Media sangre (no es F1)');
+  else if(c===0.625)nom='Girolanda 5/8';
+  else nom='Cruce '+giFrac(c)+' Holstein';
+  const nota=vig===100?'Todo el vigor híbrido: el máximo.':vig>=60?'Buena parte del vigor híbrido.':vig>=40?'Cerca de la mitad del vigor de una F1.':vig>0?'Poco vigor híbrido: la cría se parece a una de las razas puras.':'Sin vigor híbrido: es raza pura.';
+  $('gi-out').innerHTML=
+   `<div class="salida dest"><small>La cría es</small><b>${nom}</b><small>${giFrac(c)==='toda'?'toda Holstein':giFrac(c)==='0'?'sin sangre Holstein':giFrac(c)+' Holstein y '+giFrac(1-c)+' Gyr'}</small></div>`+
+   `<div class="salida"><small>Vigor híbrido</small><b>${vig} %</b><small>${nota}</small></div>`+
+   `<div class="salida"><small>La cuenta</small><b>(${giFrac(t)==='toda'?'1':giFrac(t)} + ${giFrac(v)==='toda'?'1':giFrac(v)}) ÷ 2</b><small>= ${giFrac(c)==='toda'?'1':giFrac(c)} de sangre Holstein</small></div>`;
+}
+document.querySelectorAll('[data-gi]').forEach(b=>b.onclick=()=>{const [t,v]=b.dataset.gi.split(',');$('gi-toro').value=t;$('gi-vaca').value=v;giCuenta();});
+giCuenta();
+const GIRO_CHK=['Me muestran el certificado de cruce o el registro de Asocebú','Sé la sangre del papá y de la mamá del animal','El vendedor tiene registros de leche de la madre o de las hermanas','Sé qué toro o semen le voy a poner después para no caer en la F2','La finca tiene el pasto, el agua y la sombra que pide un animal con más sangre Holstein','El animal viene de una zona con clima parecido al de mi finca','Lo revisó un veterinario antes de comprar (sanidad, vacunas, brucelosis)','Si son embriones sexados, tengo vacas receptoras sanas y quien haga la transferencia'];
+checklist('gi-chk',GIRO_CHK,'giroChk',s=>{const n=s.length,t=GIRO_CHK.length;
+  const m=n===t?'Va a comprar con los ojos abiertos.':n>=5?'Va bien. Lo que falta puede costar caro: revíselo antes de pagar.':'Todavía no compre: pida papeles, registros y la visita del veterinario.';
+  $('gi-chk-res').innerHTML=`<b>${n}/${t}</b>${m}`;});
 
 /* ---------- PWA ---------- */
 let evInst=null;
