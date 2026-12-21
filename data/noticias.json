@@ -1,13 +1,63 @@
 {
-  "actualizado": "2026-12-21T08:18:04.137Z",
+  "actualizado": "2026-12-21T10:08:52.994Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Gusano barrenador golpeó al sector ganadero: exportaciones comienzan a recuperarse",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXZ3Nmo4amhBcDZxU3p5Mk1SeHhlOXo2YTg2cDNJVEhoaW1GZTgzNGFHNzFBWVlaSTFudUV2LVU4aDgzMkpuQVgyOWJVbUlDckNvNkM3bER2SG83a21VT3hyaVBjU0ZzNXhZM3FWQjR2NnhCM3JCemg2UHpRUlQ3UHNDdzVEZUs0LUtwTlFCTUZZU3EyckZPLUdFWW9XTUUzOXFiQnZwRVBUV2lrdllWY1F3R1RQcmM1WWtXb3dwNmlNQkxzWW5RRFBzbw?oc=5",
+      "medio": "Diario de Yucatán",
+      "fecha": "2026-12-21T09:30:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Carne ilegal en Colombia: el negocio clandestino que amenaza la salud y golpea a los ganaderos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXVVT2RkVVNtcW90SFJvWVV1UUZaMzVOWGdtaDYtbFhtWm82YzFRQzJHMGs4czAwa04wMG5JdXFlVUFHY1NmS3Zod0k2TnhpaFlfVHBuRndoTDZKYWdDQ1ByZDIxSjVQcEZZc1RYTXNxa0lJOGpkdy1tSjB0VWh4aktDT0dHeHcydzM1ZXdkNEFaN3E4UmNSbVprY3JDUDF3bHhLU1VQUUdXT1lyekFkSTRZbjlRVExkZGJpbkRR?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-21T08:55:21.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La ganadería de México cierra el año con pérdidas millonarias y espera su recuperación",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EdU1RSGduaDhIZkltVW1ta21XOGlJSWlvRzVOVGRBd3pHVTZuNUpQRVZ2Yi1WNHNhS3Z6eVpXd1dPclNUMWxkdTRjaWg4U2poYjJlSUpnemRGZw?oc=5",
+      "medio": "EFEAgro",
+      "fecha": "2026-12-21T08:50:13.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Ganaderos de Chihuahua reportan pérdidas millonarias por el gusano barrenador y la sequía",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQi12Wld3UEJhRG1qUVRqTGhtMzJQZ3FVYldrUFpaWXcwUUhBMTlwUVhfX2RyUkFKeng1ZjhaTjdGQkY0eUZxdWN0SDNhXzNxWTBYTG94ejgzdnMxTlZqclM4SjBfeUx0dEJjekdWUkktLUlLQW1SUWhSemFqWWg0VTJTOFZKVUZ2OUpCWDhwRzRvcTVTRTA5Wk16STM1RzdudVk4TjdFTVhfSlNsWWVEa3VUZlBJZHpZbGlleTB4NWtJaFBUaThzZnllRW9aTEU?oc=5",
       "medio": "Crónica Regional",
       "fecha": "2026-12-21T02:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¿Qué negoció ‘El Tigre’ con Estados Unidos y a favor de quién?",
+      "resumen": "Con el acuerdo no se logrará exportar un solo aguacate, flor, o pepa de café adicional a lo que exportábamos en 2025. Esa fue la jugada experta de Trump ...",
+      "link": "https://elpais.com/america-colombia/2026-12-21/que-negocio-el-tigre-con-estados-unidos-y-a-favor-de-quien.html",
+      "medio": "EL PAÍS",
+      "fecha": "2026-12-21T01:30:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos mexicanos cierran 2026 con pérdidas millonarias y apuestan por la recuperación",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JbmFrWi01R25QX1BVWmktek1CX1dFbG1nWmEzbWtxdWtkODhIOExGWHcySGV4eWhBeF80?oc=5",
+      "medio": "Howl.link",
+      "fecha": "2026-12-20T22:46:34.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -27,16 +77,6 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEs4YnlGV28wNU9mX25uTk93emRBNFRQYXdCXzloNy1GbFNBMkxoRnVfUHVfaFlUdmhpQ2tlZmpxUmo5QWd5VjRCN3RpRzBSREFqZW9lbmptMnlUeFlTNm9Ibkptclk2NlB2ckhVeC1lVzZsR3JLbkFfc3lxVS02dG02Nlc4SFJqSXpzUUlKV0ZIdTBlRDZLVlhVU18ta0dYSF90NU5rUjZiNUNOcm80?oc=5",
       "medio": "El Horizonte",
       "fecha": "2026-12-20T20:13:21.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganaderos mexicanos cierran 2026 con pérdidas millonarias y apuestan por recuperación",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYnZpRFY1WWlVTm1ncHNsMmVNVFdTNkotY2ltVGVicHhkeW9NS093bWRSdnB1YkR2dXJwcmU2dWQwakxmNTN3S3FNUy1CVjc1LWN6QjdGVkRzNFQtQjNiQnNJVTFqa2pCREQxTXFKZ096UEwwNW5NeWw3RW14WVdNU055WnpYQUxGMHpGVFVQT0tEX2o2N1ZHWnlFdzZDaUU0ODJBRFR6YjBQandSUFNQdmdOWXF2eTFhT3ROaFBEMFlZUUNkMGhmV1A0VjVxbmo2WFHSAewBQVVfeXFMT2xwUXFzX1BIeFM4VnhObEgwZDNlZk5adVA2cEx3a1g2NjYyemJhakFqZVhjTlJvVlRmRUIwN1BtUld0UlhNbnppMnFsWXNSNGpmdk0yOVJtLU1xQUVIdDBxV3B6WlVFRlhjakxkdDlfX3ZBUHFqczlubEUzcW9sbXdrSHN6V202ZWg3enpGTWtVcE9YT1puZXRkMFJJV184VExIYkdxS1pZaThZMmJfX1oyS05CbkVTdWVNMjRRU3NjdlR2Y1puRmVGdzVfdmpvUU9FQzdlMi1MeURULVZxZE5vN3ZlWlYzVGQtME8?oc=5",
-      "medio": "El Cronista",
-      "fecha": "2026-12-20T19:50:48.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -82,15 +122,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
-      "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
-      "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
-      "medio": "Infobae",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "Cuidar lo que construimos",
       "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
       "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
@@ -98,6 +129,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
+      "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
+      "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gusano barrenador y frontera cerrada: México pierde hasta 3 mil mdd en 2026",
@@ -479,8 +519,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T23:14:38.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Así fue el golpe de $15.921 millones al narcotráfico",
@@ -489,8 +528,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T22:34:47.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Siete departamentos rompieron récord de calor en este mes de diciembre",
@@ -499,8 +537,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T21:27:07.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Quién gana y pierde con el acuerdo arancelario entre Colombia y Estados Unidos?",
@@ -758,6 +795,15 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Gremios celebran acuerdo con EE.UU., pero advierten sobre los riesgos de anticipar la apertura agrícola",
+      "resumen": "Mientras Asocolflores destaca el alivio arancelario y su impacto sobre el empleo rural, los gremios de agricultores, avicultores y ganaderos advierten sobre los posibles efectos de una mayor apertura ...",
+      "link": "https://forbes.co/2026/12/17/economia-y-finanzas/gremios-celebran-acuerdo-con-ee-uu-pero-advierten-sobre-los-riesgos-de-anticipar-la-apertura-agricola/",
+      "medio": "Forbes Colombia",
+      "fecha": "2026-12-17T06:05:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.GCfT-ImEtOFaR9YTHkhTYw&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Lafaurie dejó mensaje de despedida en Fedegán y lanzó advertencia sobre el futuro del gremio",
       "resumen": "La FM reveló la carta de despedida de José Félix Lafaurie, quien dejará la Presidencia Ejecutiva de Fedegán tras 22 años. El dirigente habló de su gestión.",
       "link": "https://www.pulzo.com/nacion/jose-felix-lafaurie-dejo-mensaje-despedida-fedegan-lanzo-advertencia-PP5382528",
@@ -803,51 +849,6 @@
       "fecha": "2026-12-16T21:43:51.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Uruguayos logran otro récord de consumo de carne",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUFktYjBNVHJJdWlyR1J1TGFzclZSZ3l6VzBsV2kyZFBfNlk3SkpIaGpkTkNIcURROVBHU25jNlBGTGQ2cHl3dlExWGVWaThZS19FbkVISlVVaUlkVzBNNkZlX1Vtbm83WWhkRk13MTlMTnoyYTMyYjFyUHVMenlpdTN1emdLdTkzUzJQdzdtS1Mwd9IBlwFBVV95cUxPR05VQURhcnRGdk42TnpqT3pqbWoxRnh3ZUswV1k4N0RXTXNqU3J6NFd0SWRhR0lYTWNYWTR3QkU1RF9yNTlDRnBsdkNwTWFDN0ZJNkNpYzJIM1lwbE5fSWtFVUZzWldZcHNZb3pkdFJ3RkhNVURtZ0Z1UE9tRDN3TElvZE1nS0FnWmx5VWNMTEMxUmJ0ZmY0?oc=5",
-      "medio": "El Observador",
-      "fecha": "2026-12-16T21:27:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Asbama convoca al 5.° Congreso Bananero en Santa Marta",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTk0U3A4YUZHQ05YOGVDZWI4ZmlEVGJQQUI2Yk0tVUU5V1k4RnZCYWlFRWtyazRhSGxBbjItbzUtNTNEOTJ6WUhWZHpFOVdIN2JBeTlkd3lieU9GZWVBdFBNeTczam1GckRfSS13cXFsdDNPUV9wM2VvVW9Xb19VOFZBU3AwdWpZSjQ0aTFLa2tHb1VOb2VXZERB?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T21:25:52.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHdpOG9HNGM3ejQ0SDlEakFmOUlGMlMzMXdFWmNGZFYwa0xPbU1kMVROMWVUWXAyRlE3cHFkWGNINUNoeG5KYkFqWHNKUTlhbks1Q21OYzYyZHV1dEZ3U0V1U1laNFBDX3d6bTNrT3lKWWZOUTcyRndNdTVZLWFkNHVHcmVkSE0yTTFuOHRzWUZqTGpL?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T20:48:46.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ganado de Durango podría recuperar hasta 30% de su valor ante reapertura de frontera de EU",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeHVMUU9paFpoc2dBZnhNZGg0UE9UWDlCeE5fbWJvaUR4TXhtWlVFZ0l2eEpSeFNjR1hQd0JMaDFZQVdtdFA5RGtJNS1NMFQwa0REUVdWLWItRDBJTW4zekVMazd0REZXUVBpRk54ektJTEVCdEUwd0g5NjFYMzFuc0oydHFPaDhRMjFFZzBqaGNIN08wcXEtN2I0c0FGY0NsN29UdjZoTk5iR3RRamYxdExid1RlMWx0LTJNcHZBS3BqWmxXcV9KUmJVdng0QlB3blZHYmhwOWFwUVVRMWtmQ3FLd0E5ZUk?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-16T20:47:14.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Durango deja de recibir 340 mdd por suspensión de las exportaciones de ganado a EU",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPME41X1M3SFBNXzdkUDBpdHNkOGJ0WW5xU0NqaU4tQ3p5MGxqXy1CNkRjRTBrVUhkcnFjTmlYZ2toZklMNnRhOGFUMm9VYjZpdC1mNkRBWHZiRklUSHhSNUhzTFhCOFl2T3pvbEplUGJIR0pxU2NhcVpqN3BFQm5ZTC1sUEJGeloxTG1JVlBnYm80aEtaY2F3ekZFaEc5VkxrTEdwM1JBQ2NmZFk4cmV2WDd2ODFYMmxpNFVtaWdoOVRxYmFCX3J0SFFTY3NNS3c?oc=5",
-      "medio": "El Financiero",
-      "fecha": "2026-12-16T20:36:57.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
