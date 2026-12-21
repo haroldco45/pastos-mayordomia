@@ -1,7 +1,47 @@
 {
-  "actualizado": "2026-12-21T11:03:29.487Z",
+  "actualizado": "2026-12-21T18:03:30.316Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Colombia rompe récords de calor en 18 departamentos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFjWERWR2U2Umd2MkVDNlV6bVEzZlFJUjdIQlFZRkFBd2NEZ0VkRGFQU0VnMFF2aDBiQkZOZGh4U19hdDNWeDNza3FUNTJfNFdnTW91bi1CdzZ6WW1JSW5rOWxnMDdtZGkwR2VWM0xWVTM4eWVyTGN6SkViUmlOSVJsVjlRYW5QT09nd0hBdVlkbXZqcW9ObQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T16:54:47.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Bogotá tendrá temperaturas de hasta 22 °C este 21 de diciembre, según reportes de Ideam",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVNuSkY2aHRhcGtIQWdtYlZPZFNuamJSMmpmYkJCY3pGYWRGcEU3VGtXc0VQV0h2VE00VGJfdGw0ZFNSMkpmbDRaSG9YeGw0SFFQQW5CQkYzREdtMGY0YXF1MVBxZDdNS09MSXRWWWpJbVp4Ri12VGNWb1hIVnRSYmxYcmVIaEs2STAya3pGRklYUWxJLVJTcEVYQ3M1TXJJRVpteHlwRGJiTGtFYndiQURkVTBOWERlcWhkaNIBvAFBVV95cUxQSVc1WVBXaUc5bmdUNlotaHBBZUNhVWZ4OUxNcXFleTdjUXc4SmlrX2JDYXgtTTNVaVNUMFpiOXFaWERXSy1CSkZzREJHSnFqckE3TVZyTy1CQXl6VnZQZWZLbHFCejFoVnB4ZU9nNTAxMEFEaGFsQzZzdWRPVlk5VGk5ajVXT3ltQjdfTDVCQ2Y3cHAxbms4UkhxM0dEQ01nM3lZVkpDdkswSEw1YW11LWFKaVJtRXNNY252WQ?oc=5",
+      "medio": "LaRepublica.co",
+      "fecha": "2026-12-21T15:25:52.000Z",
+      "imagen": "",
+      "tema": "Clima",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Salario mínimo de $2,2 millones en 2027, contratar un trabajador costará más de $3,2 millones mensuales",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0h3cnBfQ29HZ3d3Tk1zMXpVOUdwVzkzZzkzUXZ3YzhuSWE4ZV9yUUxOTVYtUjNmT0FIMGIzMTNfdDhlbk1URVpVNGhmN3lVeUVxRFFmSmYyWFJDQmZ5bTVDZVNlemhManFVYnowcmJjVUdGbHJqa21mdFo1RDdORTRONnZIaENFSzlpRlBNY2d0Z1FQVDJZaTlYQzZraHFqNTZBZTM2VWhhZEhWQXpHdUh3ME9BSHM?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T14:51:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La trampa de los espejos del Sur: por qué la política ganadera en Colombia debe diseñarse desde el territorio",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2dyeldkSFlTelBoNEZxWHZnaWF6cUJyVHhqdDdmOGNqNnVSQ2ZRRmhENEY4Q19RNktJcXdlajgwSllrTzZHalVNblR4dUFWU1ZwTFMzQU4xMUtXY2dyZ0JJWF9XZUE0RC1oMENPT1U0Z25xRF9XbkdSVExQNFk3dVJIbnlsaGtRblEzcGFkSkpxWkY5Y3BDeGtsMURZa2FqLVhHWnZvZjRpbHJjVDdMb0NvS2FyN0NNb0hxbUF4MVZ6alpPTkZPbXpjb0VuQUtM?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T14:06:42.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Gusano barrenador golpeó al sector ganadero: exportaciones comienzan a recuperarse",
       "resumen": "",
@@ -11,6 +51,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos deberán identificar bovinos y bufalinos con el DIN",
+      "resumen": "El dispositivo tendrá un código único para cada animal y su ausencia, cuando sea obligatorio, impedirá tramitar la guía sanitaria para movilizarlo.",
+      "link": "https://www.contextoganadero.com/articulo/ganaderos-deberan-identificar-bovinos-y-bufalinos-con-el-din",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-21T09:14:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.sAdJAU6L9YZmOgYy_UTWmw&pid=News",
+      "tema": "Sanidad"
+    },
+    {
+      "titulo": "Caquetá y Antioquia lideraron las alzas en el precio del ganado bovino durante diciembre",
+      "resumen": "Lee nuestro artículo sobre En el consolidado nacional, el precio pasó de $9.889 a $9.915 por kilo, un aumento de 0,26% frente a la semana anterior y su ...",
+      "link": "https://www.agronegocios.co/mercados/precio-del-ganado-bovino-durante-la-tercera-semana-de-diciembre-4551561",
+      "medio": "Agronegocios.co",
+      "fecha": "2026-12-21T09:10:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Sxri5eflKVvzkNIyxpfVBA&pid=News",
+      "tema": "Precios"
     },
     {
       "titulo": "Carne ilegal en Colombia: el negocio clandestino que amenaza la salud y golpea a los ganaderos",
@@ -31,6 +89,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Pronóstico del Ideam para Colombia: ¿dónde hará más calor y en qué regiones se esperan fuertes aguaceros este lunes 21?",
+      "resumen": "Aunque buena parte del país tendrá tiempo seco, otras zonas enfrentarán lluvias fuertes y tormentas eléctricas.",
+      "link": "https://www.semana.com/nacion/articulo/pronostico-del-ideam-para-colombia-donde-hara-mas-calor-y-en-que-regiones-se-esperan-fuertes-aguaceros-este-lunes-21/202625/",
+      "medio": "Semana",
+      "fecha": "2026-12-21T03:53:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Vjku9X2jJxnd83iq5INYAQ&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Ganaderos de Chihuahua reportan pérdidas millonarias por el gusano barrenador y la sequía",
@@ -122,15 +189,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
-      "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
-      "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
-      "medio": "Infobae",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "Cuidar lo que construimos",
       "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
       "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
@@ -138,6 +196,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
+      "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
+      "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ZXSyskRalUq8llWxiBiQZg&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gusano barrenador y frontera cerrada: México pierde hasta 3 mil mdd en 2026",
@@ -208,6 +275,16 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Justino Zavala advierte por precios bajos de la leche",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFMzbVhBa3dERVl6NmpNbXQ4NC1yNVlxT1d0bzNrUU12bU5NZ29rTURVb3JQNTRtYzBnWE04WFE5M2g2ZHBLUE5sbkx0T2hOb2V1MlJrTy1nZlBYRExMalV3UVNaLUc0OS00UDQ0TU1xdkdjTFZDTHUzUXJ2Zm14LS1TaTZnQlpyRGt6T1ZOY3M4T2xUTlRZNVpTR1lxa29hcjJlOTgtZENNWXRNMDd0UA?oc=5",
+      "medio": "Radio Monte Carlo CX20 AM930",
+      "fecha": "2026-12-19T14:12:28.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
       "titulo": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNExkX1JINlRuM1NPS1JNNllkTE5GYWlsU3k0c0tXTjVsWW9Ybm04a1VqVnc4UXdXZm9SVy1QMGVqUW5EOXlrY0NCTW83OWN2OHRRSjNLSnVidmR3T3B4VF82anlSM3NtVzQyVE1EaVlmeEluaEEwRVRsdmlkckJsbFIwOGppRmgzQXJOd2hWeFBzTFcwQTJvV05DUDVHaDYtSTFYZkZ6Qlg0UzNxTDJpYUxGcWE0NnY5MTgyVXE4RGl0Tm14eFd2OE11TkM5cVc2SWJxQ0Zyd3Z6LWs4QWJibDNVOXJITzY5LWJr?oc=5",
@@ -215,6 +292,16 @@
       "fecha": "2026-12-19T13:53:45.000Z",
       "imagen": "",
       "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La carne de res pierde impulso en Colombia por la suba de precios",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk5CeXBZaDhFRC01LWxtMWxpbW5Zb2pBMFhncFNoTm0zeXVRd1ZjMGRrWEc5MUZWNEFlX3MzN3g4bVhNbkxHTXM4Z0J3UFFRR0duclJrNzhIbFFJaUhtRC1STmV6T01JbEhwZmduME5IRUF4RjhxSldpYXFXbnVzNjZlNmNsNm96X3FJbVY5d1pacEdrV1dGaTV3S0hXcllzb3BCU1pHazBzWmNrNjV3YlB0YjNidE5yaVZKVWRiQQ?oc=5",
+      "medio": "Identidad Correntina",
+      "fecha": "2026-12-19T09:04:38.000Z",
+      "imagen": "",
+      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -432,8 +519,7 @@
       "medio": "Ganaderia.com",
       "fecha": "2026-12-18T08:00:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Precios del cerdo en pie en México",
@@ -442,8 +528,7 @@
       "medio": "Porcicultura.com",
       "fecha": "2026-12-18T08:00:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ferber: sin equilibrio fiscal “no va a haber competitividad” y la Asociación Rural está “de plano en contra” de Casupá",
@@ -452,8 +537,7 @@
       "medio": "Crónicas Económicas",
       "fecha": "2026-12-18T07:44:03.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "\"Estamos trabajando con el equipo técnico de Fedegan para evaluar los efectos y consecuencias del arancel”",
@@ -499,8 +583,7 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-18T00:00:21.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "De ordeñador a líder de ganadería sostenible en Tame, Arauca",
@@ -509,8 +592,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T23:27:14.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Aumento del salario mínimo podría incrementar consumo de carne y leche",
@@ -629,8 +711,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-17T15:50:01.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "EE. UU. quitará recargo a exportaciones colombianas",
@@ -766,89 +847,6 @@
       "fecha": "2026-12-17T08:50:17.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.4b70ade295b1ac82336cfaad4ad8a279&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Exportar, consumir lo nuestro y producir con eficiencia: ¿por qué no despega del todo?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5TTmluOENoT0RNbUZBc1kyMGo2V2loZnRnY3NheEYwaVZiOE9LYTBrczdKdTJzU0pkQW4zRlg0TjU2LTBHWlZ3TzM2T2d4VW4yQUlMeERmZEdfa0txRDhPVFJnaU1CYmR1TlU3a2ZlSDlZMC1zTld1NldFczZZRE1FRE0yX19kOW0wT0ZITXRXc1pHNjRtOTJvd2FwZUNKVGdhd1pYcDMtcnlFdHBBaXJFYVkzcjc4dkRXM3YzTXk?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T07:59:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Qué cambiará en la ganadería colombiana? Estas son las apuestas de Augusto Beltrán al frente de Fedegán",
-      "resumen": "El nuevo dirigente busca mejorar indicadores productivos y reproductivos, ampliar mercados y fortalecer la sanidad.",
-      "link": "https://www.msn.com/es-co/noticias/otras/qu%C3%A9-cambiar%C3%A1-en-la-ganader%C3%ADa-colombiana-estas-son-las-apuestas-de-augusto-beltr%C3%A1n-al-frente-de-fedeg%C3%A1n/ar-AA2jNmnF",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-17T06:30:37.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.p4qd1tyfW6iAZ1-ed63Dgw&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Augusto Beltrán llega a Fedegan con el respaldo de 20 organizaciones ganaderas",
-      "resumen": "Uno de los respaldos más representativos fue el de 16 organizaciones de pequeños ganaderos del sur del Atlántico, que destacaron las raíces caribeñas del nuevo presidente ejecutivo ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/augusto-beltr%C3%A1n-llega-a-fedegan-con-el-respaldo-de-20-organizaciones-ganaderas/ar-AA2jMIpW",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-17T06:11:51.000Z",
-      "imagen": "http://www.bing.com/th?id=ORMS.56a5460b13a27c44b5960b604540ccf2&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Gremios celebran acuerdo con EE.UU., pero advierten sobre los riesgos de anticipar la apertura agrícola",
-      "resumen": "Mientras Asocolflores destaca el alivio arancelario y su impacto sobre el empleo rural, los gremios de agricultores, avicultores y ganaderos advierten sobre los posibles efectos de una mayor apertura ...",
-      "link": "https://forbes.co/2026/12/17/economia-y-finanzas/gremios-celebran-acuerdo-con-ee-uu-pero-advierten-sobre-los-riesgos-de-anticipar-la-apertura-agricola/",
-      "medio": "Forbes Colombia",
-      "fecha": "2026-12-17T06:05:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.GCfT-ImEtOFaR9YTHkhTYw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Lafaurie dejó mensaje de despedida en Fedegán y lanzó advertencia sobre el futuro del gremio",
-      "resumen": "La FM reveló la carta de despedida de José Félix Lafaurie, quien dejará la Presidencia Ejecutiva de Fedegán tras 22 años. El dirigente habló de su gestión.",
-      "link": "https://www.pulzo.com/nacion/jose-felix-lafaurie-dejo-mensaje-despedida-fedegan-lanzo-advertencia-PP5382528",
-      "medio": "Pulzo",
-      "fecha": "2026-12-17T05:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.1tipnsyI22y6YWYjkdMZgQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Pide la CNOG vigilar reducción de cupo de importación de carne de res en 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG5nR3EtcVJma3RYa2xTNVVJUHlxaVFlbndQRERvTGJ2dENab3VfTFgwLVJaSWJ5N21GQW5XaUZ2SVdrR21rOXJqWDRtdnFNWlAyUlNUSlplV095TWROclJtbVZtS0ZMQ3MwWDVVVF9IMXRSYS1BeWs2YUVTdWFNcFFEREFnblpXeHBFeTV1bE5lR0p0TFVlbEU0NXdUU3N3NVoxX3FCdFFFVlJ6TFBF?oc=5",
-      "medio": "La Verdad de Tamaulipas",
-      "fecha": "2026-12-17T00:33:33.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Verrugas en el ganado: ¿riesgo para otros animales de la finca?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzlMdFQtZ0QwY1VNdUxVZWJwWnh5c3o0cTFEV0RDSzVXOWstOVVSb1V2TnhhaU8zV2VGcDZfa2ZqaHR0M3RfTVBxNXVsQ1F5bE00cXVNVzJUc1N4LUhDLUF0OVVIellyQXRkQnlZUHVaeTROa0YtdFRMN1Q2b0RPWUFNRWRyNDNnZFR0bHpEQXRGdjdYZWw2bFluRnNCeUpCcTQtYQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T22:35:35.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Círculos de excelencia de Fedegán perforan pozos en equipo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWE0ZHVtWnVTTTFJbVQ0eVFUbmkxcE1aOU5HTTJaZWhTQUtlSVltcng1ZldWaUNKd1FvWUtKRjViYkdQSkluTktMR001d08tSDEtWDR0NjdiYUktUVJWSUJHYzl6Q0ZseWM1RU50UFhDMTlmbWREcldtUVVOZUw2VTJGcDdXVlgzYzVNX2pzenhzSm5yaXFVdzRuNTVaUWI4c1E?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T22:25:43.000Z",
-      "imagen": "",
-      "tema": "Fedegán",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganaderos venezolanos le abren la puerta a Fedegán: esto proponen",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONWFZenNrV1FPYllYNS15TjY3dXFMMWJkVTJEQVF2eTc1MU1OS3hLMnRVSWxiSkg2ZHg0elZ6YlFVMHp4X0ZEX2dMYlBzQk16MDhRUFp5dGlUZHk2aks4d01ORklCQzh3NFBodkFlTE4tV3FiVXFJdzhQSWVuNlFRa2V5VjY1b2lYb2RJZy02RFJwRHhraGZsV3pWZXNtMWRrN2I2SGhxM0Z1QQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-16T21:43:51.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
