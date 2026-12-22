@@ -1,7 +1,37 @@
 {
-  "actualizado": "2026-12-22T00:55:29.657Z",
+  "actualizado": "2026-12-22T07:14:32.438Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ganado gordo: mercado firme, con mayor dinamismo en las cargas y una leve mejora de los precios.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUlMeVBiNWZzVk81aDM3UXFQVXh2Mi1BSGdqMUM2VlZVZkZxVExCcEJKV3lRa3RSc0kyZnhZZ3dkcEo2NTkxc293b0JqR1Z4b0IxQTIzQ2dtNXlJdDVFWmNRM2V2cGpyQ2lmakdVNTE4dW5zU2N4U1BVcTJEYlphVnVNeHotaFB2c0hkaWs1QUtDQXBPQzd3UGRPdFJhMW9xZzluVWV5QzhRUmgydFZqajFyaF9LMEJPdVY4SkRn?oc=5",
+      "medio": "Todo El Campo Uy",
+      "fecha": "2026-12-22T06:36:41.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-22T01:05:13.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Vuelven a subir los precios en el mercado del gordo, con la mirada puesta en las medidas sindicales",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0tSb3lfTUZHQmlkRmZzUzdfV05MU09ZNkpHcjVFeXlDNWF1WGlTMHdjYUJ5V1Y1aHQ5ZXhpMW1HVWRfOFRid0g0bUx4WjlsRTdaUm4wcExTSnlNYUQzQm0zZTM0Tzd3OVRSLW5jaU9Kcmw0U2xsUVhwOEpSOExOYWNtbl9tMnlPVjUwUk1lTkFFOHBmaTRLMHEwV0lXZVo1eVJ1N1lRVS1EZExtdjR2RmhIUXZrdUpEemgtU21hZ0JCNDRIN1FVeA?oc=5",
+      "medio": "Blasina y Asociados",
+      "fecha": "2026-12-21T23:51:09.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Insecto de tres milímetros amenaza la producción de forraje en 4 estados",
       "resumen": "",
@@ -20,16 +50,6 @@
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-21T20:44:21.000Z",
-      "imagen": "",
-      "tema": "Pastos",
       "sinFoto": true
     },
     {
@@ -113,6 +133,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Amigo empresario, sindicalízate",
+      "resumen": "En campaña, Fedegán respaldó por unanimidad a Abelardo de la Espriella, Fenalco anunció su apoyo desde una panadería y la SAC predijo el fin de los ataques ...",
+      "link": "https://www.larepublica.co/analisis/edwin-palma-egea-3515824/amigo-empresario-sindicalizate-4551748",
+      "medio": "La República",
+      "fecha": "2026-12-21T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.tHrXYrjx9z505PpWQn2UWg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "FotosIdeam anticipa una Navidad de sol y calor en el Caribe y lluvias en Antioquia: hasta 40 °C",
       "resumen": "En Bogotá el pronóstico es más fresco. El Ideam espera temperaturas mínimas entre 7 °C y 11 °C y máximas entre 19 °C y 24 °C durante la semana, con nubosidad y lluvias intermitentes en las tardes, un ...",
       "link": "https://www.minuto30.com/ideam-pronostico-navidad-2026-calor-caribe-lluvias-antioquia/2465793/",
@@ -140,6 +169,15 @@
       "imagen": "",
       "tema": "Leche",
       "sinFoto": true
+    },
+    {
+      "titulo": "Colombia y El Salvador firmaron acuerdo comercial: ministro del Comercio hizo el anuncio y detalló que pacto beneficia a más de 40 productos",
+      "resumen": "El jefe de la cartera del Comercio, Mauricio Gómez, se refirió al acuerdo entre ambos países y lo calificó como 'una herramienta para generar empleo'.",
+      "link": "https://www.msn.com/es-co/noticias/otras/colombia-y-el-salvador-firmaron-acuerdo-comercial-ministro-del-comercio-hizo-el-anuncio-y-detall%C3%B3-que-pacto-beneficia-a-m%C3%A1s-de-40-productos/ar-AA2k4ZyD",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-21T14:52:32.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.nRzOzXLSqcosXKoE0QJkWA&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Salario mínimo de $2,2 millones en 2027, contratar un trabajador costará más de $3,2 millones mensuales",
@@ -335,15 +373,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "Augusto tiene experiencia, conoce el oficio gremial y viene de una familia que ha vivido la ganadería. Estoy convencido de que sabrá hacer bien su tarea y honrar esa tradición con su propio criterio.",
-      "link": "https://www.elheraldo.co/columnas-de-opinion/2026/12/21/cuidar-lo-que-construimos/",
-      "medio": "El Heraldo",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.KPMcVU_1usFGTqVhDFLX1w&pid=News",
-      "tema": "Fedegán"
-    },
-    {
       "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
       "resumen": "La convocatoria, promovida por el Ministerio de Agricultura, Agrosavia y el Fondo Colombia en Paz, ofrece alimentación animal y capacitación para enfrentar sequías, calor extremo y reducción de agua d ...",
       "link": "https://www.infobae.com/colombia/2026/12/21/forrajes-milagro-abre-inscripciones-con-beneficios-y-apoyos-para-pequenos-ganaderos-en-colombia-asi-puede-participar/",
@@ -379,8 +408,7 @@
       "medio": "Infobae",
       "fecha": "2026-12-20T11:52:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Lafaurie denuncia que Colombia no ha enviado ni un kilo de carne a EE. UU. bajo el TLC",
@@ -418,6 +446,15 @@
       "fecha": "2026-12-20T03:06:00.000Z",
       "imagen": "",
       "tema": "Precios"
+    },
+    {
+      "titulo": "Cuidar lo que construimos",
+      "resumen": "Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran amistad con Augusto Beltrán Parej ...",
+      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363635-cuidar-lo-que-construimos",
+      "medio": "EL INFORMADOR",
+      "fecha": "2026-12-19T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
@@ -760,6 +797,33 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Producción de leche de Colombia se podría ver afectada con nuevo acuerdo comercial con Estados Unidos: Fedegán reveló serios problemas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVmF1Sm4xMDl2ajkzZEF0Nk5FdmVrb0tVbzROc1BxUVhCWmF2aVVvR0hmMUo5THkyc3lfWW05WnBhcWIwNXhtbnBYR0pFYkEzZEJ4SmNLaXB0ZTZKNExTV3BTeURydTRxRHByeFBXY0dwN1hxcHJrZ3I2NGRxLS1IbTNlRVg2eXJEYXFiLVhCSkJjaG9DTG9vZ0ZjOFpuX1czVjhEZkx3ODVFMl9XdDY1ZzhLMG5sUkVtQVRSZU1hZnJ0WlVMX201VHlKcmVVTzVhVHRCSTF1TkIyb0lmTTljbW5KRURaWXV2ZFpVNmxSVWVRWWhvelFaeUhqWmRTaHViQ0lBQ2ttR1RaUdIBpAJBVV95cUxOOWExSl9VWDRuZnZQWmgyWW8xeExLVHd3bGRhb2RDNmg1RTdGbkdraklna016OElUcm5aTU1xTjU5WUozVC1fTjR6NXI2bDFybHktUGh4TW9aTXJQSXk5LWc0NHFmWEZCR09YZjhBSFdKVkZtUTVoM0h2dUYxZzFSRWZ4SVhQb25maUpnaVJ3dlB2NEVKLU5HV0xHb1p5eGkzWVBXZVB0cTdVZVotSmdWR1hOcVhxbE9LdUdMNTBmelFqNUhzb29jYUhBUzZvVDM4RnI4Rjk5cWM2UnNPREpIVHA5SWVlUlBzTURYb3BpMWpYd1R3NGhWS3BKVVEtdWZndlBWQ08zdmFyQjFLUGNJZ2VBbm9mNElCVmlGVVhWUTRSTlE0?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-17T22:03:00.000Z",
+      "imagen": "",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "Fedegan alerta por importaciones de leche de EE.UU., pero ve oportunidad para exportar carne",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEZIMkozSXpYdGpnbDBiUi1NeXVTN0M5X3M1NTUyR3drVXVpQU93TzhvUXRFUkQta0FfUG9WdnJrRWNhcEZLQUtldnROQVhBQWNoaVZFbG1kSEsxWkpTNC01RnpvOGVqLTc2ZU9WNENNQTFMNVl0NWgxNEhDSjdhTHo3YWQ0YnF1NDM1ZlB5QkkzXy1PMW9xc3o2U0oxNERsU0gzeDY5RFo2XzdYMGJKZVg2N1RhR1htVXpFMEtsUWw1MFBYUGkxTdIByAFBVV95cUxQSi1MU0NtLVBjOUdoM0phNmxlRnd6Zk02Ymp5SnF5dFpNUmJjbkY2NURsSkMtQWh3M1ZURzVpS2NCcjhIZldRazRKOWJ5aHo3Zm5MMDlKaE1YaTJHY0xGbktwWmwtbnNrdmpHOU14WEJ1NEMzX1lDcVp3OFY4X2ZNM3daQ1M1Vm1RaUUyNllzbVhDOVJsUWlZVHgxUjladTVBRm14RTR3bHlKQXNNaXdsLXNFQVgyTlpLMkN5UVNCUFZyVkpHTHM4VQ?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-17T21:44:55.000Z",
+      "imagen": "",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "En Navidad, aproveche el Plan Ganadero Padrino que ofrece 30 % de descuento",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUFObDhFWl85T0pKR21vWkxQRndKNERvZVY4d19jTmhESzhmcHpveGttOGh6TUhMcGI5NnFnSnhVbFlFcHNXMVFLanZJM3IxMXFKN2oxZnprNU5RSkpWczhCdHctS05OZVdkWVY5VGZUaXRiaVMzd0c1TGJkVEN5WUdzOUhEU09hX0VPS3VRSVg0ZGhYZkdsOHpsbEZsMUd1Wmo0cms1NngtRFpnQlRTaXJ2Rlo?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-17T21:31:23.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Siete departamentos rompieron récord de calor en este mes de diciembre",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlF5MnR2eUNhRDl3VVpySG4tUjVlQnVFdGpYWHhhUVpwN1F4dDVpeG1YVTZTWGVYQUZWVFEyTmpINjJjMHJzZ2ZIU3Zhd01IeWFfRXhORFFqUEstS0o2al9tTGVhRHRmR2ZGRDgxN1diUmo0TTdDQWc4TWd4N0FyamNST2pobFAxUFFENkR6RkhkZ21tTld6ZFF5THQwQmJGemR1NlNvTUVxd0dMakU0SWtR?oc=5",
@@ -785,71 +849,6 @@
       "fecha": "2026-12-17T21:01:26.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.jFH5FK9bffWA1d2PRC8rwA&pid=News",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Arroceros, cañicultores y lecheros, en alerta máxima por el acuerdo arancelario con EE.UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaTFCVnlyUFltQ2NTbVYtV0lyNjFBS201R241ZHBjYTh0VzJxaTdsc3A1cnMxT19LeUpQaTNIV1lxU0ZoM28xN2FDSHRHTTJvSlAzdVBodlY3TlVxM0praFhJLVNWeWJaWkhhb0NmZzRxUUxlb0NDMXA4Vi1OUEZ5ZTBPVmFrdV9GaFFOd0h5cDdxZmFrMDJHRk1kcjU1MjZDX2ZJNnFmamJveW9NWmZNZHh1V1lpY0ExeV8tazlQVV9sNXY1eVc2dnhrN3pvTHZh0gHQAUFVX3lxTE5tSVQ4SmJRR1RqbDN3TEtEY0puM2NaSG9nN1lyUVdUUDVyTkRCOHZTX21RU1c3MEMtcnZTcE91VFFaaUFYb1J5MERNUjR5cGhoNzhZU0RJT0d0a19hcy1feF9Kcm1BMmZ2Z0c5YzE4Tlp5cHU1T1JRVzAwSi01WU9QTmhkZEhYTUZGZGZiQlBfRFdGYWkyUDBsU09qRWladTNfdzRMRUdCZXhrV3M2VWVlRlg2N0U2R0VEUk1MUkRYOHNnUVNBWGdRTjk3LUViUUM?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-17T20:37:12.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "22 años de José Félix Lafaurie al frente de Fedegán",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQkpRdEhONzBqUFVfQ3g2NC1sbEp3dUVDaXBodkdQUzdJMmRmdzN1eGEzLUhsd1lSZWk5VFRoakx3Um95RVJkYmpPQmxyOU8teVVPelFzTXlHc1VHcGFVcEpmVU82MXlSREF5bTlxQW9ncHF5aTl0MVdBc3FpTFVlR0RGUE1oWkJxTzhZRHJnUmVRdWNjTXlOTE9pN2NlZ0lwdHlOMjlHNWJWWU9WcXZDQmNKYWhqWkpXX1NTRGJFSQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T20:30:37.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Pequeños ganaderos accederían a genética y tecnología",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlZwdXg1eGFEbG1wSzN3UzN6RGdYSThpUTd6Wk51bWpCcEVOek9HS1dHYTNjOGhjZ21ST2xqU2ZaX29YV3B3bGc0SmtWUmJYNDRCOHhWZ1JfZG5IZjA2QnVoY2p0WlZ3NEFUZDZLLVdOQ1F6Z184UEk1cjBJTHp6bFltZmdiMk1PNENZaQ?oc=5",
-      "medio": "Opanoticias",
-      "fecha": "2026-12-17T19:49:45.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Fedegán alerta sobre sector lácteo tras acuerdo con EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1pJQU8wQzEtSUNrbGRhSGFmVnZSV2pZOVhWcTFqbWNlbmktWEJSdmE1ZVRMelJmZXB2RzFjMms1U3BydDJOel9QbFBYNzV3Z3pnSFY0cmtqUXFNVFdqYUF6T1p3WWhUdjRXWFYzYWVWLVFwYzBSOGtLMUxhQUNnZmszODZWcmRHaTlpV3MxVzJ3R1oyNWNkdGY4VkpseldLcGxVVHhNVWdVVmpMVUZLSlduTmRCNXE1V0ZONE9tb0pzcDlDR0RpMG1fcTJVbEUt?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T19:42:41.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "La grandeza de la ganadería colombiana",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3psMGVfZmNXTUw1RG54cWpOcTBnWU9zZGJNYjVuMFE1eElSZ0RQdnVyQXdMeHdIeWhlM3A3eU9vdHFqVjhMckVGVVlnRzFOTnNZQm9INUV2NUUxdkxjXzJBTGlKa1hmT19NOXg2RlZ5ZzFnTzhTUjhwUkNIaWZ0NEpKb1hTQQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T19:20:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "15 mil productores afectados por la sequía recibirán heno y silo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzR3Vm9wem5iZEZMTzJuN19DOVEtWDNLSEVXa254M3EzME14dmZDWmxsNFh0Y1ZxRFVweXF0ZmIzUHhGQjB2Smc1UEc1UVdJUkVKM3FMNER6WnNDSTN0d2l4cXJLX0EwNU96M3ItRlRTMm1MTWVNc3k5cHlGNkxkZmdFLXFhRmc4c3dGSFRkU0dPdDBTbzF2WlJBSlZ5RGZ1NUF4MDI2bXFVUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T18:43:46.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
-      "resumen": "La Federación Colombiana de Ganaderos reconoció los avances alcanzados por el Gobierno Nacional en las negociaciones del nuevo Acuerdo de Comercio Recíproco entre Colombia y Estados Unidos, que contem ...",
-      "link": "https://prensalibrecasanare.com/colombia/58602-fedegbn-pidiu-revisar-condiciones-de-ingreso-de-productos-estadounidenses-al-mercado-nacional-tras-nuevos-acuerdos-comerciales.html",
-      "medio": "PRENSA LIBRE CASANARE",
-      "fecha": "2026-12-17T16:59:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ULlrKDZUd8vAXPgDLlgK7A&pid=News",
-      "tema": "Fedegán"
     }
   ]
 }
