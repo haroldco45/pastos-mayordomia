@@ -1,23 +1,70 @@
 {
-  "actualizado": "2026-12-22T07:14:32.438Z",
+  "actualizado": "2026-12-22T15:11:53.059Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "COLOMBIA: Gobierno promete proteger al agro tras nuevo acuerdo comercial con EE. UU.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjhUTXl6WHo2eHBpenRPS2VpV0lZTDBSYmJNdzNWSTdDaHNTYU5OUzZkSzdKVEhhcFRGNVBhRXYwRGRuV0s0R21MSzF5bFhITTN5ZXVKeUNVVXV3SUhEbkE2S0x2STRuZE5MckdzamxtellkUGQ3TXhwZG9CS1Uzczl5cmtWSi0xUWJiTWhXNER1ZjVmQVFVVG5fWGRHVmRfSVJJeGtULXNQdnJTQTExZkFUSWpfVnZEcnc?oc=5",
+      "medio": "El Productor (Ecuador)",
+      "fecha": "2026-12-22T13:05:28.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Productores agrícolas de México, EU y Chile preparan movilización internacional para marzo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEt5T1NwSEdYNERhdUJPVG1DRE9UdU90SlJSeXdUUHlxLWg0VzBTR21qZlk1Q2xvUkFCaFlaNVVzUDF3czc3dXhCSDhnY2hHbFp2Q21SbmFXU0xHSmJ1ZHFlOFRGYURRM3ZjcTlrcUM0RWY5SHd4ODdDLVJabjBVOW04emVmXzJ3am5qU29qMDJFYVF5Q1R0eVJKRm9VTkNxMkJLSzlxX1RZMWVoaWxOdWlVNm5kRkZhcENmRDlyUS1rVzczTlExczk3dmhIN0ltM1JsUXUtcldSMUxJYUdBckQ1VU1EcWx2bjVKYg?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-22T11:12:26.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Ganado gordo: mercado firme, con mayor dinamismo en las cargas y una leve mejora de los precios.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUlMeVBiNWZzVk81aDM3UXFQVXh2Mi1BSGdqMUM2VlZVZkZxVExCcEJKV3lRa3RSc0kyZnhZZ3dkcEo2NTkxc293b0JqR1Z4b0IxQTIzQ2dtNXlJdDVFWmNRM2V2cGpyQ2lmakdVNTE4dW5zU2N4U1BVcTJEYlphVnVNeHotaFB2c0hkaWs1QUtDQXBPQzd3UGRPdFJhMW9xZzluVWV5QzhRUmgydFZqajFyaF9LMEJPdVY4SkRn?oc=5",
       "medio": "Todo El Campo Uy",
-      "fecha": "2026-12-22T06:36:41.000Z",
+      "fecha": "2026-12-22T11:06:12.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
+      "resumen": "El exdirigente gremial se refirió a los beneficios que recibirían los exportadores estadounidenses.",
+      "link": "https://www.msn.com/es-co/noticias/otras/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-m%C3%A1s-a-ellos-que-a-nosotros/ar-AA2k7kt1",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-22T04:09:27.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.befdWBrqS5T6zYK2JU4Egw&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Frigopotrero, el negocio de la ilegalidad",
+      "resumen": "El abigeato y el carneo clandestino golpean al sector ganadero y dejan cuantiosas pérdidas parafiscales y tributarias en Colombia.",
+      "link": "https://www.contextoganadero.com/columna/frigopotrero-el-negocio-de-la-ilegalidad",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-22T04:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.uIAxe_IsfoeF9bQuC-gRXg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "¿Le espera un día de sol o de lluvia? Así es el pronóstico del tiempo en Colombia según el Ideam",
+      "resumen": "Aunque buena parte del norte y centro del país tendrá tiempo seco, el panorama será diferente en el Pacífico y la Amazonía, donde se esperan precipitaciones de consideración.",
+      "link": "https://www.semana.com/nacion/articulo/le-espera-un-dia-de-sol-o-de-lluvia-asi-sera-el-pronostico-del-tiempo-en-colombia-segun-el-ideam/202615/",
+      "medio": "Semana",
+      "fecha": "2026-12-22T03:51:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lKa498dzko5zWgX60oHXuA&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
       "medio": "El Sol de México",
-      "fecha": "2026-12-22T01:05:13.000Z",
+      "fecha": "2026-12-22T02:35:29.000Z",
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
@@ -28,6 +75,16 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0tSb3lfTUZHQmlkRmZzUzdfV05MU09ZNkpHcjVFeXlDNWF1WGlTMHdjYUJ5V1Y1aHQ5ZXhpMW1HVWRfOFRid0g0bUx4WjlsRTdaUm4wcExTSnlNYUQzQm0zZTM0Tzd3OVRSLW5jaU9Kcmw0U2xsUVhwOEpSOExOYWNtbl9tMnlPVjUwUk1lTkFFOHBmaTRLMHEwV0lXZVo1eVJ1N1lRVS1EZExtdjR2RmhIUXZrdUpEemgtU21hZ0JCNDRIN1FVeA?oc=5",
       "medio": "Blasina y Asociados",
       "fecha": "2026-12-21T23:51:09.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Sonora buscarán recuperar el hato en 2027 luego de una caída de entre 30% y 40%",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLWVyTHA2a0hMTE1ySDNPaXlMck5VZ1JLZ2lubEh4VjhMR2loejM3b3pPSnRWVjV4dlJmZmQ2dDdzUnVONUFOVXJFTkVObUhjSlJwZDIyQ0lKMEJSY2h5ZzE5SFVLajdEc1hKbHJwbUFlNWNWT0FNbnhKTk1LTXZReHpjaEdKWVI5T0x6NnZtNHAwaXBpcFg4WUxuTTNQSTZ5VktyTFJUTWZPY050cGhOSVNkbVp1ZV9IS0t6eG9Ualh2Nzluck51bW1sUldUMWJqTEtvUmRWUzTSAfMBQVVfeXFMT3JCVDR5cTZjNmdyRVY5ckVtb3A4WXJrdm5sY1VKWnFGOTB6ckZvRi1YRXBQNktsRENmLUlHZDd4dHZCTGJuYzB1WXJyQ3FuT0xiaWt6dllsTE0xVG8tclpNd2RpWXY0MzZEU19qRGctS0pickF5U1NQTXR2c1BfOVdZbXIwMW90WFVxclRGNVlyalhEMHJJejZ5VTdQZHV6SUliTm1SQ09qZmR3dUZDck56bmJ6YmgzeGhjdTdrSHdWdm41QkxTUFF4RzRobGhxeXh5U0FzWXVmcFBYbFMyVWJRLWZPLUFha2FPcHYwcmVxVmUw?oc=5",
+      "medio": "El Imparcial",
+      "fecha": "2026-12-21T22:39:44.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -50,16 +107,6 @@
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ganaderos de Sonora buscarán recuperar el hato en 2027 luego de una caída de entre 30% y 40%",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLWVyTHA2a0hMTE1ySDNPaXlMck5VZ1JLZ2lubEh4VjhMR2loejM3b3pPSnRWVjV4dlJmZmQ2dDdzUnVONUFOVXJFTkVObUhjSlJwZDIyQ0lKMEJSY2h5ZzE5SFVLajdEc1hKbHJwbUFlNWNWT0FNbnhKTk1LTXZReHpjaEdKWVI5T0x6NnZtNHAwaXBpcFg4WUxuTTNQSTZ5VktyTFJUTWZPY050cGhOSVNkbVp1ZV9IS0t6eG9Ualh2Nzluck51bW1sUldUMWJqTEtvUmRWUzTSAfMBQVVfeXFMT3JCVDR5cTZjNmdyRVY5ckVtb3A4WXJrdm5sY1VKWnFGOTB6ckZvRi1YRXBQNktsRENmLUlHZDd4dHZCTGJuYzB1WXJyQ3FuT0xiaWt6dllsTE0xVG8tclpNd2RpWXY0MzZEU19qRGctS0pickF5U1NQTXR2c1BfOVdZbXIwMW90WFVxclRGNVlyalhEMHJJejZ5VTdQZHV6SUliTm1SQ09qZmR3dUZDck56bmJ6YmgzeGhjdTdrSHdWdm41QkxTUFF4RzRobGhxeXh5U0FzWXVmcFBYbFMyVWJRLWZPLUFha2FPcHYwcmVxVmUw?oc=5",
-      "medio": "El Imparcial",
-      "fecha": "2026-12-21T18:43:36.000Z",
-      "imagen": "",
-      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -304,6 +351,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Ganaderos mexicanos cierran 2026 con pérdidas millonarias por restricciones para exportar a EU",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMGlKblNKdjZLRGJYTGsyVFN4cHZUV1RneHp5ZmlWY3ROcEo4UzQ5SUdZQkVIempXM1dFRVJvU08yZ05QdWNTYmc3ZE5Ib0piTXR2ODZtZzBwYnoybEllX0RJRWNQWDI4RlVzNXZhZUw3S1YyQmhmWVBrcWxRS3NkdXRaLW5PRWxZTU9aU0g1a0pUVlp5TlY1NE9lSDZiWFBDSHBVbGxtNlVTNldWcnhCVmFBMDNtN2c4VlV3LW1IMmZrbFA3dGNQZHpSNmxab2VYRDBZN0wzd2daZHdTajlJb19B?oc=5",
+      "medio": "Notigram",
+      "fecha": "2026-12-20T23:44:58.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "Ganaderos mexicanos cierran 2026 con pérdidas millonarias y apuestan por la recuperación",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JbmFrWi01R25QX1BVWmktek1CX1dFbG1nWmEzbWtxdWtkODhIOExGWHcySGV4eWhBeF80?oc=5",
@@ -369,8 +426,7 @@
       "medio": "eltiempomx.com",
       "fecha": "2026-12-20T16:31:25.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Forrajes Milagro abre inscripciones con beneficios y apoyos para pequeños ganaderos en Colombia: así puede participar",
@@ -388,8 +444,7 @@
       "medio": "PalabrasClaras.mx",
       "fecha": "2026-12-20T15:55:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos alertan por el avance de la carne ilegal",
@@ -398,8 +453,7 @@
       "medio": "Identidad Correntina",
       "fecha": "2026-12-20T15:07:55.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Radiografía de la carne ilegal en Colombia: entre la caída del faenado formal y los mataderos sin frío",
@@ -630,8 +684,7 @@
       "medio": "AgroLatam",
       "fecha": "2026-12-18T11:30:03.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Economía colombiana perdió impulso y apenas creció 0,59 % durante octubre",
@@ -650,6 +703,15 @@
       "fecha": "2026-12-18T10:07:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Y4mkbs6eIC9mtCBijgVo3g&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc0dvaUNGUnZxRXFmYjh5SWRyV0Eyc1VKOE00dFFFeXdnRk5TMlpwOWdxNTZ4MnFNcG1Pd01tQ0hYMUV6QS1yZTF3MFQzRmRuOHFqVndkTVd3VXRSTXV5VDh4d3JUR1lxNHVncEdUaENZNnpyZjFVU2RiNVFsMlA5SEY5TjFrS3BsSS1XcC1FRkFmWm1sTEQ5QjZRQ3B1V1pndmVQVF9ibFZzV1d2bDdZZndFcTNtRzgyQTFPb3pGT2hQcmZfZDRZaTdBckdKUkplUWtRY2U1M08xRHE1LTJsNG91NGFOVlZrcUVwd2FqWDZIRjJ5SUlVZl9LdklLNUVPYl9VcVdGNTVXQQ?oc=5",
+      "medio": "PRENSA LIBRE CASANARE",
+      "fecha": "2026-12-18T09:16:12.000Z",
+      "imagen": "",
+      "tema": "Leche"
     },
     {
       "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
@@ -786,69 +848,6 @@
       "fecha": "2026-12-17T23:14:38.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Así fue el golpe de $15.921 millones al narcotráfico",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUxSdDc2bXhQQkkway13SDFDT2d1QldTQTdkMXlLb0hDeVNGNmRaWDBuQ2FIVDJ1Y0pYaEpNSmJXY25sTHl4R2tmV1BoUmV3ZEdJSXJRdi12ZnNvMTdnN28yczdSME54ZFRUWExFc1ZnVWY1MVNQMGdVZW9reE5sSWl6MFR6Sjk3bGhTT1pxTEFmRjhIcDA2NQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T22:34:47.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Producción de leche de Colombia se podría ver afectada con nuevo acuerdo comercial con Estados Unidos: Fedegán reveló serios problemas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVmF1Sm4xMDl2ajkzZEF0Nk5FdmVrb0tVbzROc1BxUVhCWmF2aVVvR0hmMUo5THkyc3lfWW05WnBhcWIwNXhtbnBYR0pFYkEzZEJ4SmNLaXB0ZTZKNExTV3BTeURydTRxRHByeFBXY0dwN1hxcHJrZ3I2NGRxLS1IbTNlRVg2eXJEYXFiLVhCSkJjaG9DTG9vZ0ZjOFpuX1czVjhEZkx3ODVFMl9XdDY1ZzhLMG5sUkVtQVRSZU1hZnJ0WlVMX201VHlKcmVVTzVhVHRCSTF1TkIyb0lmTTljbW5KRURaWXV2ZFpVNmxSVWVRWWhvelFaeUhqWmRTaHViQ0lBQ2ttR1RaUdIBpAJBVV95cUxOOWExSl9VWDRuZnZQWmgyWW8xeExLVHd3bGRhb2RDNmg1RTdGbkdraklna016OElUcm5aTU1xTjU5WUozVC1fTjR6NXI2bDFybHktUGh4TW9aTXJQSXk5LWc0NHFmWEZCR09YZjhBSFdKVkZtUTVoM0h2dUYxZzFSRWZ4SVhQb25maUpnaVJ3dlB2NEVKLU5HV0xHb1p5eGkzWVBXZVB0cTdVZVotSmdWR1hOcVhxbE9LdUdMNTBmelFqNUhzb29jYUhBUzZvVDM4RnI4Rjk5cWM2UnNPREpIVHA5SWVlUlBzTURYb3BpMWpYd1R3NGhWS3BKVVEtdWZndlBWQ08zdmFyQjFLUGNJZ2VBbm9mNElCVmlGVVhWUTRSTlE0?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-17T22:03:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Fedegan alerta por importaciones de leche de EE.UU., pero ve oportunidad para exportar carne",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEZIMkozSXpYdGpnbDBiUi1NeXVTN0M5X3M1NTUyR3drVXVpQU93TzhvUXRFUkQta0FfUG9WdnJrRWNhcEZLQUtldnROQVhBQWNoaVZFbG1kSEsxWkpTNC01RnpvOGVqLTc2ZU9WNENNQTFMNVl0NWgxNEhDSjdhTHo3YWQ0YnF1NDM1ZlB5QkkzXy1PMW9xc3o2U0oxNERsU0gzeDY5RFo2XzdYMGJKZVg2N1RhR1htVXpFMEtsUWw1MFBYUGkxTdIByAFBVV95cUxQSi1MU0NtLVBjOUdoM0phNmxlRnd6Zk02Ymp5SnF5dFpNUmJjbkY2NURsSkMtQWh3M1ZURzVpS2NCcjhIZldRazRKOWJ5aHo3Zm5MMDlKaE1YaTJHY0xGbktwWmwtbnNrdmpHOU14WEJ1NEMzX1lDcVp3OFY4X2ZNM3daQ1M1Vm1RaUUyNllzbVhDOVJsUWlZVHgxUjladTVBRm14RTR3bHlKQXNNaXdsLXNFQVgyTlpLMkN5UVNCUFZyVkpHTHM4VQ?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-17T21:44:55.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "En Navidad, aproveche el Plan Ganadero Padrino que ofrece 30 % de descuento",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUFObDhFWl85T0pKR21vWkxQRndKNERvZVY4d19jTmhESzhmcHpveGttOGh6TUhMcGI5NnFnSnhVbFlFcHNXMVFLanZJM3IxMXFKN2oxZnprNU5RSkpWczhCdHctS05OZVdkWVY5VGZUaXRiaVMzd0c1TGJkVEN5WUdzOUhEU09hX0VPS3VRSVg0ZGhYZkdsOHpsbEZsMUd1Wmo0cms1NngtRFpnQlRTaXJ2Rlo?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T21:31:23.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Siete departamentos rompieron récord de calor en este mes de diciembre",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlF5MnR2eUNhRDl3VVpySG4tUjVlQnVFdGpYWHhhUVpwN1F4dDVpeG1YVTZTWGVYQUZWVFEyTmpINjJjMHJzZ2ZIU3Zhd01IeWFfRXhORFFqUEstS0o2al9tTGVhRHRmR2ZGRDgxN1diUmo0TTdDQWc4TWd4N0FyamNST2pobFAxUFFENkR6RkhkZ21tTld6ZFF5THQwQmJGemR1NlNvTUVxd0dMakU0SWtR?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T21:27:07.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Quién gana y pierde con el acuerdo arancelario entre Colombia y Estados Unidos?",
-      "resumen": "El convenio contempla eliminar el arancel adicional de 12,5% para varios productos nacionales, entre ellos las flores, textiles, confecciones y el aceite de palma ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/qui%C3%A9n-gana-y-pierde-con-el-acuerdo-arancelario-entre-colombia-y-estados-unidos/ar-AA2jPIFL",
-      "medio": "La República on MSN",
-      "fecha": "2026-12-17T21:02:44.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ndwEreUm0-b8FRLaiPYHIw&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "\"Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel”",
-      "resumen": "Augusto Beltrán Segrera, presidente ejecutivo de Fedegan, aseguró que, además del mercado de Estados Unidos, trabajan para abrir Japón y Corea del Sur en el corto plazo ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/trabajamos-con-el-equipo-t%C3%A9cnico-de-fedegan-para-evaluar-los-efectos-del-arancel/ar-AA2jPu55",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-17T21:01:26.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.jFH5FK9bffWA1d2PRC8rwA&pid=News",
-      "tema": "Leche"
     }
   ]
 }
