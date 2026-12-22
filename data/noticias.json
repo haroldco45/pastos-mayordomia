@@ -1,7 +1,107 @@
 {
-  "actualizado": "2026-12-21T18:03:30.316Z",
+  "actualizado": "2026-12-22T00:55:29.657Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Insecto de tres milímetros amenaza la producción de forraje en 4 estados",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUi1RSjVFVGVxeHZjNG5ERmVvcWJ5Y1l0VUJ6RU9RYldZU05tWFpyUnh1Yi0zXzBmemhWTy01NFhsQ2lsdjJTLVgxLVJGSU9tY2pfY0pjakZ1ZUhnNXFMWWMxODhmOVpKRG1iNGNJZ21UQ3hrLXJsX2c3N1hLMTlvYU5neGVCZkJvSUY2eVdvb00wcFQ5Y2FiWUEzdXp3WWd1ME9xdGNfSFRQZFV4V2hJ?oc=5",
+      "medio": "Qué Pasa",
+      "fecha": "2026-12-21T22:13:45.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-21T21:58:36.000Z",
+      "imagen": "",
+      "tema": "Clima",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-21T20:44:21.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Sonora buscarán recuperar el hato en 2027 luego de una caída de entre 30% y 40%",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLWVyTHA2a0hMTE1ySDNPaXlMck5VZ1JLZ2lubEh4VjhMR2loejM3b3pPSnRWVjV4dlJmZmQ2dDdzUnVONUFOVXJFTkVObUhjSlJwZDIyQ0lKMEJSY2h5ZzE5SFVLajdEc1hKbHJwbUFlNWNWT0FNbnhKTk1LTXZReHpjaEdKWVI5T0x6NnZtNHAwaXBpcFg4WUxuTTNQSTZ5VktyTFJUTWZPY050cGhOSVNkbVp1ZV9IS0t6eG9Ualh2Nzluck51bW1sUldUMWJqTEtvUmRWUzTSAfMBQVVfeXFMT3JCVDR5cTZjNmdyRVY5ckVtb3A4WXJrdm5sY1VKWnFGOTB6ckZvRi1YRXBQNktsRENmLUlHZDd4dHZCTGJuYzB1WXJyQ3FuT0xiaWt6dllsTE0xVG8tclpNd2RpWXY0MzZEU19qRGctS0pickF5U1NQTXR2c1BfOVdZbXIwMW90WFVxclRGNVlyalhEMHJJejZ5VTdQZHV6SUliTm1SQ09qZmR3dUZDck56bmJ6YmgzeGhjdTdrSHdWdm41QkxTUFF4RzRobGhxeXh5U0FzWXVmcFBYbFMyVWJRLWZPLUFha2FPcHYwcmVxVmUw?oc=5",
+      "medio": "El Imparcial",
+      "fecha": "2026-12-21T18:43:36.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Compras y precios del ganado en Colorado: semana finalizada el 20 de diciembre - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmZfdGNfSFpYWVRYUDg5YWFGZ1gwTzdvb1ZXTGFhcnJLdW5VSDhlOWM4X1FHMFlWdTI1d2xqN09TQnZGb2cySXZGR2RZdUIzcERkZmJQQmNLUTJpZWpOb2ZYRlNRSnZudFNxZmVhaHFZU2t5TW5KVE5fay1EZDE3U25IcC1aZDFnMnJHQkYxZ2Q4UUl3NnNUVHdqTjNQSlE?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-21T18:33:58.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Compras de ganado para sacrificio en Nebraska alcanzan 34,796 cabezas - Noticias y Estadísticas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGJJVkxqRTgxMUxMT0lqejV4Z3dzUk1OWkdRZnVadU44ZXV4QmN1YWxERnVQQ1JjX01yamtURHJPakh6M2RXeHpJdGFyUEJjeV95S0pQU09UZEVMbWxMMlJCVFp1REZScGtwaW9aVXlNR1ZVay1rSHJoZDNxbWMtanFWZ0xSRWZSclBFWU13?oc=5",
+      "medio": "IndexBox",
+      "fecha": "2026-12-21T18:33:23.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Producción agrícola creció 62 %, pero pierde impulso",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemdTRWZQMEwtZmJ0VV9tT2I1S28ydV9LUzNHcmdMSHh0cEYxT0FBQ2Y4NTl2bDNCZ0dfTms0d091eWxKTHI1dEdEZjFNYUNleFBLMXFPbzdtYXBTem51Wl9KTFUzTjFoMXlHVDA4NDVEM3ZCQmE2OEVuZTQtVUQ5V1Jvczd4dlFHRDMyc3RBVEZjTzZqQUE?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T18:16:13.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Así es como esta ganadería produce carne de calidad con Brangus a 18 meses",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2tCZi1OMFNQMjVHOHRIRlk3T090cEFrZTNOd2RxNXNFQWt4TGRGZHFZdXBWVWxIWU9YYXVNbm9ITG9lbzA2eDJrc1Q4UTAxTlJQNndXYjB0Z1pZOWw3Z3ZEM1VUNGdWV29OeTBUT3l3UEZQZFYtM3NpMlBZOUlQWGtRLUZzR28xbEFCeVRwVjYtbGlvYW9YMTlONDdMQ3VlSWJpZVVnREp5T1RYaVpYVTN5enZHc1k?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T18:15:06.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "EE. UU. importa US$16.800 millones en carne y lácteos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVRfc0ZzdmpqTnU2MTVSUkVsU3U4U2wyRnF2VTBtSmF5MW8xQzdzRmFhR1U1SGpGUXFELTUzanQwLXlkUnlHUkpKQnRYRlVObm5xYkVBTHdFU0xUU1A3bE56ZEgxbGxKWDktR29VY2JET2tIVk9aVEFYazNUSjFvWHBQWG9uZ240Smtvcm0xRVRsbFRzajEtcQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T18:07:55.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Finagro mantiene créditos subsidiados para enfrentar El Niño",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGhYcm9BTEdCZEY1UHJGWEFwQnlLdk14UTBDOUktQlJ0VnlFTEhyOU9fVi1RX0g1aXJhcUJBYUlObzRRdTd4NEk2ZE9kYUVmcE1hSkl2b05rNk1aRWdvTlJzTTZzbDIxdTR3eEtsa215VHlhV3d0UnUtV1JSaTlYMHBubUkzZGdSZ2xSOGJKVngzSzRoUnNCdGFSbGVSYTBZZ1pXbQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-21T18:05:12.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Colombia rompe récords de calor en 18 departamentos",
       "resumen": "",
@@ -13,6 +113,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "FotosIdeam anticipa una Navidad de sol y calor en el Caribe y lluvias en Antioquia: hasta 40 °C",
+      "resumen": "En Bogotá el pronóstico es más fresco. El Ideam espera temperaturas mínimas entre 7 °C y 11 °C y máximas entre 19 °C y 24 °C durante la semana, con nubosidad y lluvias intermitentes en las tardes, un ...",
+      "link": "https://www.minuto30.com/ideam-pronostico-navidad-2026-calor-caribe-lluvias-antioquia/2465793/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-21T15:30:00.000Z",
+      "imagen": "https://www.minuto30.com/og/465793.jpg?v=43179f4cb7",
+      "tema": "Clima"
+    },
+    {
       "titulo": "Bogotá tendrá temperaturas de hasta 22 °C este 21 de diciembre, según reportes de Ideam",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVNuSkY2aHRhcGtIQWdtYlZPZFNuamJSMmpmYkJCY3pGYWRGcEU3VGtXc0VQV0h2VE00VGJfdGw0ZFNSMkpmbDRaSG9YeGw0SFFQQW5CQkYzREdtMGY0YXF1MVBxZDdNS09MSXRWWWpJbVp4Ri12VGNWb1hIVnRSYmxYcmVIaEs2STAya3pGRklYUWxJLVJTcEVYQ3M1TXJJRVpteHlwRGJiTGtFYndiQURkVTBOWERlcWhkaNIBvAFBVV95cUxQSVc1WVBXaUc5bmdUNlotaHBBZUNhVWZ4OUxNcXFleTdjUXc4SmlrX2JDYXgtTTNVaVNUMFpiOXFaWERXSy1CSkZzREJHSnFqckE3TVZyTy1CQXl6VnZQZWZLbHFCejFoVnB4ZU9nNTAxMEFEaGFsQzZzdWRPVlk5VGk5ajVXT3ltQjdfTDVCQ2Y3cHAxbms4UkhxM0dEQ01nM3lZVkpDdkswSEw1YW11LWFKaVJtRXNNY252WQ?oc=5",
@@ -20,6 +129,16 @@
       "fecha": "2026-12-21T15:25:52.000Z",
       "imagen": "",
       "tema": "Clima",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Semáforo de Economías Regionales: con el repunte de una nueva producción, ya son seis las actividades en verde",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbTR4VGlTb2JuOVBKemsyZUZTT3Q4NXhOY3hnMXhJSnM5bWZrZXhzdVVveFlUS2xBaXQxN3RPUmc1R0hJYUwxdnRHcWtXMVlBRE91YWdIb2NmNy02dUFJdFZXY2lhRlNSN0tVV1F0R0M0LXpXMHdWY0xSMjZMaFltUkZhdnFpUWx5TFBESWxRdHBQSkQ3OWdyZl9EZjFCWW1aWVp2VDVQbk4xVnhCSWhzNlA3d3J0OXE1SlJwaUczd0doOFB0Y3ZpeFp2Z05NNXJPNEhtWA?oc=5",
+      "medio": "Confederación Intercooperativa Agropecuaria - Coninagro",
+      "fecha": "2026-12-21T14:59:10.000Z",
+      "imagen": "",
+      "tema": "Leche",
       "sinFoto": true
     },
     {
@@ -43,6 +162,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Nace Cadenalac, el único gremio que reúne a toda la cadena láctea para impulsar su competitividad en Colombia",
+      "resumen": "Ya suma 55 millones de litros y busca exportar leche diferenciada, formalizar el acopio y subir el consumo.",
+      "link": "https://www.msn.com/es-co/dinero/other/nace-cadenalac-el-%C3%BAnico-gremio-que-re%C3%BAne-a-toda-la-cadena-l%C3%A1ctea-para-impulsar-su-competitividad-en-colombia/ar-AA2k4OSb",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-21T11:01:48.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VbU05wsF-zoFmvssHnWYIg&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Gusano barrenador golpeó al sector ganadero: exportaciones comienzan a recuperarse",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXZ3Nmo4amhBcDZxU3p5Mk1SeHhlOXo2YTg2cDNJVEhoaW1GZTgzNGFHNzFBWVlaSTFudUV2LVU4aDgzMkpuQVgyOWJVbUlDckNvNkM3bER2SG83a21VT3hyaVBjU0ZzNXhZM3FWQjR2NnhCM3JCemg2UHpRUlQ3UHNDdzVEZUs0LUtwTlFCTUZZU3EyckZPLUdFWW9XTUUzOXFiQnZwRVBUV2lrdllWY1F3R1RQcmM1WWtXb3dwNmlNQkxzWW5RRFBzbw?oc=5",
@@ -63,11 +191,11 @@
     },
     {
       "titulo": "Caquetá y Antioquia lideraron las alzas en el precio del ganado bovino durante diciembre",
-      "resumen": "Lee nuestro artículo sobre En el consolidado nacional, el precio pasó de $9.889 a $9.915 por kilo, un aumento de 0,26% frente a la semana anterior y su ...",
-      "link": "https://www.agronegocios.co/mercados/precio-del-ganado-bovino-durante-la-tercera-semana-de-diciembre-4551561",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-21T09:10:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Sxri5eflKVvzkNIyxpfVBA&pid=News",
+      "resumen": "En el consolidado nacional, el precio pasó de $9.889 a $9.915 por kilo, un aumento de 0,26% frente a la semana anterior ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/caquet%C3%A1-y-antioquia-lideraron-las-alzas-en-el-precio-del-ganado-bovino-durante-diciembre/ar-AA2k4oGW",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-21T09:10:20.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.7eee5cd873be91ba3f1b6c91e44ae2f3&pid=News",
       "tema": "Precios"
     },
     {
@@ -89,6 +217,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Clima en Colombia: estas son las regiones donde lloverá y habrá tormentas eléctricas hoy 21 de diciembre",
+      "resumen": "El Ideam prevé precipitaciones en las regiones Pacífica, Amazónica y Orinoquía, mientras que en amplios sectores del Caribe predominará el tiempo seco ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/clima-en-colombia-estas-son-las-regiones-donde-llover%C3%A1-y-habr%C3%A1-tormentas-el%C3%A9ctricas-hoy-21-de-diciembre/ar-AA2k3PsY",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-21T08:04:01.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ddh0G95w48qMzgTpVhyYgQ&pid=News",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "Temperaturas extremas y lluvias: el pronóstico del IDEAM para este 24 de diciembre",
+      "resumen": "Semana de Navidad en Colombia: Caribe y Orinoquía con tiempo seco y hasta 40°C; en Pacífico, Andina y Amazonía, lluvias, según IDEAM.",
+      "link": "https://www.lafm.com.co/sociedad/ideam-temperaturas-extremas-lluvias-pronostico-diciembre-nochebuena-420907",
+      "medio": "La FM",
+      "fecha": "2026-12-21T04:44:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1pTsYCLpUa-URz94-0vUPg&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Pronóstico del Ideam para Colombia: ¿dónde hará más calor y en qué regiones se esperan fuertes aguaceros este lunes 21?",
@@ -246,6 +392,15 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "La ‘porcella' negra se agota en Navidad, pero el ganadero cobra menos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHo3ZVpxeDJKaWNQbmJXQl9XX0prUVVCUmVQV3p5QmhDSi1uOVRBbmVCMW9pYkpwS29MVWhhaEY1ZWh6c0dUUm45OWFSOEloWDB6NWlHREZrQjh5dHRGQk1WNGJKY1pDMng3VnFkNjU5NGNxcmwwU1hPQjBrWHlsSzB1djk2WVJHWUI5RThTWEF3YlJOTGEyNGNnME15Mlh1Ulk1eVFzaHB1cDBHdG9lYklqWG5Vc01POVBFNExlSQ?oc=5",
+      "medio": "Ultima Hora",
+      "fecha": "2026-12-20T03:48:01.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "El precio del cordero sube un 12,9% mientras el consumo en los hogares cae un 16,6%: las claves del ovino",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGRoN0xEWDdsbjdCb2dsYkVveS1ka3YtT0loX2k1d2x6XzRqaTFUNEZLdjNkV092XzVNcWpEcEc2eHpvVWc5ZlBwUmNuU2lzeFhwRnBZTXNHMTJMT2w1aVFjbkV2QlNYTmRRbHlEeXY4anB4UTlQRXdhd3ZGNjF2R0dPZ0cwVWc?oc=5",
@@ -262,8 +417,7 @@
       "medio": "El Telégrafo",
       "fecha": "2026-12-20T03:06:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
@@ -281,8 +435,7 @@
       "medio": "Radio Monte Carlo CX20 AM930",
       "fecha": "2026-12-19T14:12:28.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña",
@@ -301,8 +454,7 @@
       "medio": "Identidad Correntina",
       "fecha": "2026-12-19T09:04:38.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Detalles del acuerdo comercial entre Colombia y Estados Unidos",
@@ -352,14 +504,22 @@
       "sinFoto": true
     },
     {
+      "titulo": "Mauricio Gómez responde a críticas de Petro por acuerdo comercial con EE. UU.: “Usted dejó a Colombia castigada”",
+      "resumen": "El ministro de Comercio, Industria y Turismo, Mauricio Gómez Amín, respondió a los cuestionamientos del expresidente Gustavo Petro en medio de la controversia por el Acuerdo de Comercio Recíproco (ART ...",
+      "link": "https://www.elheraldo.co/colombia/2026/12/19/mauricio-gomez-responde-a-criticas-de-petro-por-acuerdo-comercial-con-ee-uu-usted-dejo-a-colombia-castigada/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-18T17:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.kHavR4d29gDn5muJsFYbCA&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "La Xunta constata una subida de los precios de la leche en los últimos contratos firmados, pero \"insuficiente\"",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRHFIazNhN0FZV29FSS01d0xvVnB6VVhxM1Y0Q3JKbkNJVVBZd2tRc1ZvX29xdE8wR0o0VlVnN2p6X3RYRVpFLWl1QzdpMG9ZQnQzTnQ3VWhBQWpmQzNDaHNvb3NQRGREbzJsT1pUS2xELUpoR0NDczF1R0hLNDRfMHBjeDE3SF9rNTUtWEc2US1QWldnVlFQclF3aHpvdlRTV0FhbmFKS21PVjBlUDF0aE45bnR3MXlkVUZRTXlla2d6QjVSRHM4TXNaLTJoVDdhNG5rUHlzNl9MLXZnZ0E?oc=5",
       "medio": "PressDigital",
       "fecha": "2026-12-18T17:17:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "La nueva era genómica Cebú en Colombia: todo lo que debe saber",
@@ -371,23 +531,13 @@
       "tema": "Ganadería"
     },
     {
-      "titulo": "Mauricio Gómez responde a críticas de Petro por acuerdo comercial con EE. UU.: “Usted dejó a Colombia castigada”",
-      "resumen": "El ministro de Comercio, Industria y Turismo, Mauricio Gómez Amín, respondió a los cuestionamientos del expresidente Gustavo Petro en medio de la controversia por el Acuerdo de Comercio Recíproco (ART ...",
-      "link": "https://www.elheraldo.co/colombia/2026/12/19/mauricio-gomez-responde-a-criticas-de-petro-por-acuerdo-comercial-con-ee-uu-usted-dejo-a-colombia-castigada/",
-      "medio": "El Heraldo",
-      "fecha": "2026-12-18T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.kHavR4d29gDn5muJsFYbCA&pid=News",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "Asocebú y Minagricultura se articulan para impulsar la productividad ganadera",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3Yxc29HNlhIX0VTby1KRDQxOTlIcWNpaHlCYVhrbUFKdDM4SzBrQVRGY2lZZHpiaGJsMlI1YWtVaFBPbnFUVzBlYWVfbTZ2TWFVNGJNcWZzVTVmdW9jdnpVb2tzZU1ZOHNTSEh5LVJmYWdrTndhbEpkbnN4OWFBb2hNSl94R3dxMlV2ZXNTMEMxMmFGSWU3Vi1TSkk0aHhSSFBPLTExbGVwaWVjWU1MbURqODUwSU01Vl9n?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-18T14:45:18.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Asocebú y Minagricultura impulsan la genética ganadera",
@@ -400,17 +550,16 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
+      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-18T13:53:42.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
-      "titulo": "Fedegán destaca avance comercial con EE. UU. pero alerta por la leche",
+      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
       "medio": "CONtexto ganadero",
@@ -426,8 +575,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-18T13:51:20.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Fedegán alerta por posible impacto de los lácteos estadounidenses en Colombia",
@@ -436,8 +584,7 @@
       "medio": "El Productor (Ecuador)",
       "fecha": "2026-12-18T13:34:57.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Colombia: el acuerdo con Estados Unidos preocupa a los productores de leche",
@@ -703,150 +850,6 @@
       "fecha": "2026-12-17T16:59:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ULlrKDZUd8vAXPgDLlgK7A&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ejército incauta 15 semovientes cebú, avaluados en $45 millones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVzRqbVRKOTlMUjVndFFvUldvcGxyZ0dKYkFPdG5tSHdQN3pvZTZRejdWZ0JtMnI2TjhDbnNlRFN2cEh5UjZESnBZOXJ1WUswYnJpcUtNTjc5Nmp5a2h2TC10NWMxUzgzMmhCUGx0WElZRzU3NFFZSG8tMnZwTW1uQVBxRVZGSjNtY2M3WVFWQnNnMk9EOUh1T0RoUzJvY1hZdUtyMG1B?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T15:50:01.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "EE. UU. quitará recargo a exportaciones colombianas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNXZpdVVBal85TDJ3OGRMZkpzeW1BWkt6ZlN5YkFmTV9Pa2F5bGxicXBkMnRSNGJqS3FYNlEydE1YUG9xZmNLWDZZYVBhUG1LT0x0MzF3ZEg2eXlqNHpQaVJLRmFwNlhIZlNGclFaMEtEcEtsMENPbkRjMUtyRlNqYllfajJ4eWxMMHR3cWQyYkhKcW9KaUE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T15:39:18.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán pide revisar el impacto del acuerdo con EE. UU. sobre el sector lácteo",
-      "resumen": "El gremio pidió vigilar los precios que reciben los ganaderos por la leche y acelerar el trámite sanitario para vender carne bovina en Estados Unidos.",
-      "link": "https://revistaclevel.com/fedegan-pide-revisar-el-impacto-del-acuerdo-con-ee-uu-sobre-el-sector-lacteo",
-      "medio": "Revista C-Level",
-      "fecha": "2026-12-17T14:41:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.LXVfr7kg-jfgw3Z41T5d4A&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Cae el consumo de carne vacuna en Argentina: llegó a 44,4 kilos por persona",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmxydFlSOXJ3WHlqMmp3M1YzRFRPcjJPMnR0UXBtSU9xTVEwcXoybjIwWXNyTVMzZnNYNUtibm5yLXpFLTdEYkZnenJhdXVERG12eGRFWXFSb2RoQ19NRUZHZGx6Qi1COWZiODc2ZldQZ0NsZHJrQU5Dd181UUtCNVJ1anhZOEJycTBxZDcwTC1UVE15UndCV3JBZVlJbk5QeTh0YUF6dlk0SXR6Tk04YlVoRmw3WW9BTFE4MUpnRlY?oc=5",
-      "medio": "Fuego24",
-      "fecha": "2026-12-17T14:38:15.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Fedegán destaca avances comerciales con Estados Unidos, pero advierte sobre los desafíos para el sector lácteo colombiano",
-      "resumen": "La Federación Colombiana de Ganaderos (FEDEGÁN) reconoce los avances alcanzados por el Gobierno nacional en las negociaciones del nuevo Acuerdo de Comercio ...",
-      "link": "https://emisoraatlantico.com.co/economia/fedegan-destaca-avances-comerciales-con-estados-unidos-pero-advierte-sobre-los-desafios-para-el-sector-lacteo-colombiano/",
-      "medio": "Emisora Atlántico",
-      "fecha": "2026-12-17T14:15:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cozH8P9dHGkYu4Fdoo1eLg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Producción de leche de Colombia se podría ver afectada con nuevo acuerdo comercial con Estados Unidos: Fedegán reveló serios problemas",
-      "resumen": "La medida prevé quitar el gravamen adicional del 12,5% a ciertos bienes nacionales, pero el gremio alertó que “el sector lácteo requiere especial atención” ...",
-      "link": "https://www.infobae.com/colombia/2026/12/17/produccion-de-leche-de-colombia-se-podria-ver-afectada-con-nuevo-acuerdo-comercial-con-estados-unidos-fedegan-revelo-serios-problemas/",
-      "medio": "Infobae",
-      "fecha": "2026-12-17T14:02:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.tzY-vjD3kSUi_mDapFtGOw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán destaca oportunidades del acuerdo comercial con EE. UU., pero pide atención al sector lácteo",
-      "resumen": "La Federación Colombiana de Ganaderos –Fedegán – celebró la eliminación del arancel adicional del 12,5 % para determinados productos colombianos establecido durante las negociaciones del nuevo Acuerdo ...",
-      "link": "https://www.elheraldo.co/economia/2026/12/17/fedegan-destaca-oportunidades-del-acuerdo-comercial-con-ee-uu-pero-pide-atencion-al-sector-lacteo/",
-      "medio": "El Heraldo",
-      "fecha": "2026-12-17T13:50:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.E1hxNbGJDiU08aq897twUg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegan alerta por importaciones de leche de EE.UU., pero ve oportunidad para exportar carne",
-      "resumen": "El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, ls cuales podrían agravarse con el aumento de las importaciones ...",
-      "link": "https://www.msn.com/es-co/dinero/general/fedegan-alerta-por-importaciones-de-leche-de-ee-uu-pero-ve-oportunidad-para-exportar-carne/ar-AA2jNU0K",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-17T13:44:55.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.UGwZ1qLvj-MY9Rcjx7KRZw&pid=News",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Fedegán analiza el nuevo acuerdo comercial con Estados Unidos y advierte retos para los lecheros",
-      "resumen": "Fedegán valora la reducción arancelaria en el nuevo acuerdo con Estados Unidos, pero advierte sobre los riesgos para los productores de leche y ...",
-      "link": "https://ifmnoticias.com/economicas/fedegan-analiza-el-nuevo-acuerdo-comercial-con-estados-unidos-y-advierte-retos-para-los-lecheros/",
-      "medio": "ifmnoticias",
-      "fecha": "2026-12-17T13:44:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.4As5ve8N7brALy9a0wy0mA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "En Navidad, aproveche el Plan Ganadero Padrino que ofrece 30 % de descuento",
-      "resumen": "Fedegán y Areandina ofrecen el Plan Ganadero Padrino en Navidad con 30 % de descuento para estudiar la Tecnología en Ganadería Sostenible.",
-      "link": "https://www.contextoganadero.com/articulo/en-navidad-aproveche-el-plan-ganadero-padrino-que-ofrece-30-de-descuento",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-17T13:31:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qNeZZ_QW38Zid0p9uFCt0w&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "El negocio tambero encara 2027 con cambios en las reglas de juego",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUWFKTlhkWjA0eFFFdnpfUExTSDNkaWJLWTlHemh2aHZVdUZpUFQ5QndvZmtBVTVyMzNjU2NjcHoyR0swenlmZjhFd2ZLaWFmV19HNWs4bmN4YVAyeTNyaVpmYmxvMjlIaEtKbnE4QVFOZDZTQm9uM3hVLVBPTVJsdGxBTnRJeUZMd3ZORExPMWY2b3ZWejV3TG4xQVlxSTc1NHpLU3p5a1ZSaHRWR0FHUkFacUFaZnPSAdIBQVVfeXFMT01LSVAxN2RHYzhsQTBHQlBRb2QwaXVsR3AxQXdqc3lLYUxEandfNGtOR29razkzVUU1QmpWR0Q4LVotWUwtdXIzQTR0NHk5LWh0WjE1bThNZkN6NkhHd0phQmplMHVLa1diVjhVOGJHbjFtSG9XWDEwcUJQWDg1dXEzQnpVRjkxclJjbE9fMWh3NFFQbzBJYV9FY29odms0MThCT3VZYmtZXzZjWTh6NEQycHV6VXF0cnp0eHBPeTFPbUJMTlBXWUtPNFJLOEE0ZnRn?oc=5",
-      "medio": "Infobae",
-      "fecha": "2026-12-17T12:38:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Fedegán destaca avances comerciales con Estados Unidos y llama la atención sobre los desafíos para el sector lácteo colombiano",
-      "resumen": "La Federación resalta acuerdos con Estados Unidos, pero pide evaluar el impacto en el sector lácteo y avanzar en la admisibilidad de la carne bovina.",
-      "link": "https://www.contextoganadero.com/articulo/fedegan-destaca-avances-comerciales-con-estados-unidos-y-llama-la-atencion-sobre-los-desafios",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-17T11:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.FzyAyeseFa6ZXRaG_TfYzw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Uruguay alcanzará récord en consumo de carne en 2026 con más de 104 kilos por persona",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHowdjdjOGhyWXlZSXMyVnc2OGlaVEkwbDRLVmNqaUJmOFItR01neU1WWlFxS1hDbEVCWmhhbHhrb0hramJISWhJTlQydExBaHZZVmtoZ2RCNTNNWVFOVThzRC15M3dqZnVaUzEtNHl3dGE5QkxvbEdaaW9wVDBSY1FnWkxtRUFiUkc4YzFaWWZFTkdyRHRMS2VCVWJCejVCVkpGUTV4eUpIQ2dLSDlDb0ZGWks0N3ljNWZ0eQ?oc=5",
-      "medio": "Ganaderia.com",
-      "fecha": "2026-12-17T11:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Centro Cultural de la Música Vallenata recibe sus primeros ingresos por arrendamiento: $70 millones pagó Fedegán",
-      "resumen": "El secretario de Cultura y Turismo del Cesar, Manuel Rangel, confirmó que los recursos corresponden al alquiler del Centro de Convenciones durante el Congreso Nacional de Ganaderos.",
-      "link": "https://radioguatapuri.com/noticias/centro-cultural-musica-vallenata-recibe-primeros-ingresos",
-      "medio": "radioguatapuri",
-      "fecha": "2026-12-17T09:47:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.kOYZYAilniQBacdJqnUvcA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Greenpeace advierte sobre los desafíos ambientales de Colombia: deforestación, El Niño y crisis energética",
-      "resumen": "Greenpeace advierte que 2026 dejó deforestación amazónica y El Niño; pese a la Ley de Ganadería sin deforestar, 2027 exige reglamentar y prevenir.",
-      "link": "https://www.lafm.com.co/sociedad/greenpeace-advierte-desafios-ambientales-colombia-deforestacion-nino-crisis-energetica-420546",
-      "medio": "La FM",
-      "fecha": "2026-12-17T09:16:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Z4oa2rgCEwqo1jWKx0sb_g&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Pronóstico del clima en Colombia: el Ideam advierte por cambios climáticos por el fenómeno de El Niño hoy 17 de diciembre",
-      "resumen": "El tiempo seco predominará en el Caribe y la Orinoquía, mientras que se esperan precipitaciones en las regiones Pacífica, Amazónica y Andina.",
-      "link": "https://www.msn.com/es-co/noticias/otras/pron%C3%B3stico-del-clima-en-colombia-el-ideam-advierte-por-cambios-clim%C3%A1ticos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o-hoy-17-de-diciembre/ar-AA2jNnIa",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-17T08:50:17.000Z",
-      "imagen": "http://www.bing.com/th?id=ORMS.4b70ade295b1ac82336cfaad4ad8a279&pid=News",
-      "tema": "Clima"
     }
   ]
 }
