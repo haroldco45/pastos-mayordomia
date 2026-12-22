@@ -1,7 +1,57 @@
 {
-  "actualizado": "2026-12-22T15:11:53.059Z",
+  "actualizado": "2026-12-22T20:56:26.851Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Del frente frío a El Niño: la prueba ganadera en 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGI0dGRpWHRYMEhFU3BWLU1yT2VWdjAxYkxwckJ5bFdIRzhSVDRRMmdiZ1B2Rzd4TzJ5YVN6S0ttOWxidk9nVkI5Q2Eta0dzTVh0Yk54aExfWHR5OGkxRk44U2ZWd1cyR2Zxb1d1eTVDeFNadE9iNEpRYUFKLW5sMHp2Nk1aTHp6UmZYS2pyanJLVHF4RjZLNkR2ZUdQS01xQ3RLLWhxYW1JdUJEMmc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-22T20:30:10.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Ley de ganadería libre de deforestación: ¿una oportunidad que Colombia está dejando pasar?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFc0WmwwTWJSZ2k2Ym5KZ1lLWTY5T2RrZnNIYmJBUjVWWjZCU21kejNUanVBeXBzMkdMbGdnQnF1MXFHVnhuNXZLWWJNUF9iZ1ZQRzdTdkFEY2o2RW5BSHVoT1FWcXdjWGh4bmdjckZ4eGpkVjJmdElXX0F3aEVwY0RybFdxNmFBYmFLaU1fMVZhUFhJZTJybE5kNDRFbUN4MWJrSDRLNTJwQ3ZXMDhSN1NydXd6Zw?oc=5",
+      "medio": "Dejusticia",
+      "fecha": "2026-12-22T19:36:05.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Balance de Fedegán 2026: giras técnicas y Fedegán 5.0",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczJvcll5LW1TZU96SlZrZXZHQUVNOV83MlBueEtBRC1aUlo1QkFJaGhHTWtYRENhRVpFZzZHUW1OdkREeTV2QnJrWFhNOEVWdlVfMXFocUVCNGZaVTJNS1hJSlZOWC1PandhcEpPMmJROW11NndrdkItUmVrN2xOblhKM1RhdWFXZmdDdnMzcGxZcnk1REE?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-22T17:20:14.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Sin más hectáreas, duplicó su leche pasando de 4 a 51 potreros",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSU5xQktDMG9hOEJOaWRJaWVDX3ZGRmVBaEZld3BhRkFpblZpNFlnajg5TzZHdVhSbjdkeUNJbWktYnlxT0dTeEFINThSclViSWdIMDZ6VGctRzFTRlROa1JSM0lraXo5LWppTW5hTDc4cGFOaFR0S1lmZm83bDlOcldMSTNKT3N5YTJLeURuUWVKYk43X1FZdk9aOXRad3BSdVZxQmxR?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-22T17:11:42.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Del campo a la góndola: el productor de trigo recibe apenas el 8,5 % del precio del pan",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMkpCZnhaWlNUTWl6NDlrSnpuSEFtMG9pX0F0bGhxaUVuS0lZQWlycHhMOENrdkN0RGxCR1FaV2RZcHM0aEtzdFZ1NGh6a2lfUmFFb1c0TTAyMGRNWGFYZ2p6UFJUbWs2TXFrbjF2NDlONmhzcnM0aUl1WjhoTzNZVFdvRm1xYWlUUG9qeG9kYkVSSjZJMHBSWEhVVnFvaVJWWWpKc3RuQmxET003c0I0WlRQNFBmc1kzbGZ5M3U2cTdEc0l6Z0hKNThWbFc?oc=5",
+      "medio": "AgroLatam",
+      "fecha": "2026-12-22T15:31:57.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
     {
       "titulo": "COLOMBIA: Gobierno promete proteger al agro tras nuevo acuerdo comercial con EE. UU.",
       "resumen": "",
@@ -11,6 +61,15 @@
       "imagen": "",
       "tema": "Leche",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos cumplieron con la vacunación contra la fiebre aftosa",
+      "resumen": "Con este segundo ciclo, Fedegan- Fondo Nacional del Ganado logran otra cobertura para que el país siga certificado como libre de la enfermedad ...",
+      "link": "https://www.contextoganadero.com/articulo/ganaderos-cumplieron-con-la-vacunacion-contra-la-fiebre-aftosa",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-22T12:40:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ApjNfe5-OUyxNQMiSqWbpw&pid=News",
+      "tema": "Vacunación"
     },
     {
       "titulo": "Productores agrícolas de México, EU y Chile preparan movilización internacional para marzo",
@@ -33,12 +92,12 @@
       "sinFoto": true
     },
     {
-      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
-      "resumen": "El exdirigente gremial se refirió a los beneficios que recibirían los exportadores estadounidenses.",
-      "link": "https://www.msn.com/es-co/noticias/otras/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-m%C3%A1s-a-ellos-que-a-nosotros/ar-AA2k7kt1",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-22T04:09:27.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.befdWBrqS5T6zYK2JU4Egw&pid=News",
+      "titulo": "José Félix Lafaurie advierte sobre las desventajas del nuevo acuerdo comercial entre Colombia y Estados Unidos",
+      "resumen": "José Félix Lafaurie, expresidente de Fedegán, advirtió que el nuevo Acuerdo de Comercio Recíproco con Estados Unidos favorece desproporcionadamente a ...",
+      "link": "https://ifmnoticias.com/economicas/jose-felix-lafaurie-advierte-sobre-las-desventajas-del-nuevo-acuerdo-comercial-entre-colombia-y-estados-unidos/",
+      "medio": "ifmnoticias",
+      "fecha": "2026-12-22T07:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.r63ZhXfFGvmhi9ybyFmvzA&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -108,6 +167,15 @@
       "imagen": "",
       "tema": "Clima",
       "sinFoto": true
+    },
+    {
+      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
+      "resumen": "“Muy preocupante esto para el campo colombiano. Los productores norteamericanos están felices por este Acuerdo de Comercio Recíproco que los beneficia más a ellos que a nosotros”, manifestó Lafaurie a ...",
+      "link": "https://www.portafolio.co/economia/gobierno/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-mas-a-ellos-que-a-nosotros-508789",
+      "medio": "Portafolio",
+      "fecha": "2026-12-21T20:10:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.wxdgyxzlg7o3gi1R4dT18w&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Compras y precios del ganado en Colorado: semana finalizada el 20 de diciembre - Noticias y Estadísticas",
@@ -357,8 +425,7 @@
       "medio": "Notigram",
       "fecha": "2026-12-20T23:44:58.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos mexicanos cierran 2026 con pérdidas millonarias y apuestan por la recuperación",
@@ -386,8 +453,7 @@
       "medio": "El Horizonte",
       "fecha": "2026-12-20T20:13:21.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "La crisis del gusano barrenador costó 2 mil 800 millones de dólares a la exportación de ganado mexicano",
@@ -396,8 +462,7 @@
       "medio": "Reporte Indigo",
       "fecha": "2026-12-20T17:38:31.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos cierran 2026 con pérdidas millonarias; le apuestan a la recuperación",
@@ -416,8 +481,7 @@
       "medio": "El Informador",
       "fecha": "2026-12-20T17:12:58.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "México prevé exportar 1.09 millones de cabezas de ganado a Estados Unidos en 2027",
@@ -613,6 +677,15 @@
       "tema": "Leche"
     },
     {
+      "titulo": "\"Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmRPWWxOYmhJS3lCYWIwNC1nVFlVdEtST0RxM2Y4R0hCeXR2aXpGVnFXekN4cTlab00tcEZJdmdna3p3MFZCZi0waHY0dl9wcmN6a1NEVC1yTGZzbzhOaVlOcXRSbnBnU0pqbWQxd1FoSExNeWdUdDNnWWhWNnVYV3VGT1VQSTdXbVpkZVVtTkZKTjJyeDNTekM4LU9wMGdrZFVJYkZIVWNJRDFLTGN3NjAwN090aVRBamVjaWxMQUE5cGFqRXFn0gHHAUFVX3lxTE8yQXI5aWtpdlZRY0t5V1NJamtKR3pqbTBNOWRONFZsLVFXUWtHTXVjQ1FldmVzbXMzb0N2U0dsampPbHpMY2R2amtMU0tZQWZMUjZTaTFsUGREaU85U0VRcGFQV21icnlUZnZiRW9saG8yM2V2Q0RZU2ZyY19QX2RROC1IRmdmc0tSWG9mVUdMWktPejhFZy1fdUZGUWdudGFRa1VYcmxuSmxNUWZDVFUweHp1cXJDa09aMzM3RDZrclQ1ZzcwRXc?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-18T17:14:14.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "La nueva era genómica Cebú en Colombia: todo lo que debe saber",
       "resumen": "La ganadería del país tiene una gran oportunidad de crecimiento con la aplicación de tecnología. Asocebú lidera la carrera por implementar tecnología genómica para mejorar rentabilidad, competitividad ...",
       "link": "https://www.vanguardia.com/economia/agro/2026/12/19/la-nueva-era-genomica-cebu-en-colombia-todo-lo-que-debe-saber/",
@@ -705,15 +778,6 @@
       "tema": "Ganadería"
     },
     {
-      "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc0dvaUNGUnZxRXFmYjh5SWRyV0Eyc1VKOE00dFFFeXdnRk5TMlpwOWdxNTZ4MnFNcG1Pd01tQ0hYMUV6QS1yZTF3MFQzRmRuOHFqVndkTVd3VXRSTXV5VDh4d3JUR1lxNHVncEdUaENZNnpyZjFVU2RiNVFsMlA5SEY5TjFrS3BsSS1XcC1FRkFmWm1sTEQ5QjZRQ3B1V1pndmVQVF9ibFZzV1d2bDdZZndFcTNtRzgyQTFPb3pGT2hQcmZfZDRZaTdBckdKUkplUWtRY2U1M08xRHE1LTJsNG91NGFOVlZrcUVwd2FqWDZIRjJ5SUlVZl9LdklLNUVPYl9VcVdGNTVXQQ?oc=5",
-      "medio": "PRENSA LIBRE CASANARE",
-      "fecha": "2026-12-18T09:16:12.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
       "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
       "resumen": "Las expectativas del mercado de ganado gordo apuntan a una recuperación de precios en enero condicionada por la llegada de lluvias ...",
       "link": "https://www.elobservador.com.uy/agro/estabilizacion-del-precio-el-ganado-gordo-las-claves-del-mercado-el-cierre-del-ano-n6067673",
@@ -784,70 +848,6 @@
       "fecha": "2026-12-18T07:44:03.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "\"Estamos trabajando con el equipo técnico de Fedegan para evaluar los efectos y consecuencias del arancel”",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmRPWWxOYmhJS3lCYWIwNC1nVFlVdEtST0RxM2Y4R0hCeXR2aXpGVnFXekN4cTlab00tcEZJdmdna3p3MFZCZi0waHY0dl9wcmN6a1NEVC1yTGZzbzhOaVlOcXRSbnBnU0pqbWQxd1FoSExNeWdUdDNnWWhWNnVYV3VGT1VQSTdXbVpkZVVtTkZKTjJyeDNTekM4LU9wMGdrZFVJYkZIVWNJRDFLTGN3NjAwN090aVRBamVjaWxMQUE5cGFqRXFn0gHHAUFVX3lxTE8yQXI5aWtpdlZRY0t5V1NJamtKR3pqbTBNOWRONFZsLVFXUWtHTXVjQ1FldmVzbXMzb0N2U0dsampPbHpMY2R2amtMU0tZQWZMUjZTaTFsUGREaU85U0VRcGFQV21icnlUZnZiRW9saG8yM2V2Q0RZU2ZyY19QX2RROC1IRmdmc0tSWG9mVUdMWktPejhFZy1fdUZGUWdudGFRa1VYcmxuSmxNUWZDVFUweHp1cXJDa09aMzM3RDZrclQ1ZzcwRXc?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-18T05:01:26.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ideam prevé alta sensación de calor para esta tarde. Este es el pronóstico",
-      "resumen": "Este viernes, de acuerdo con el Ideam, se esperan condiciones favorables para el registro de temperaturas cercanas y ligeramente por encima de los promedios climatológicos de diciembre en algunas regi ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/ideam-prev%C3%A9-alta-sensaci%C3%B3n-de-calor-para-esta-tarde-este-es-el-pron%C3%B3stico/ar-AA2jRJNZ",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-18T04:44:53.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.6-ANGr56PsWQyNqAXJPsKA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Tras el anuncio del acuerdo entre EE. UU. y Colombia, ¿cuál es la preocupación de algunos gremios?",
-      "resumen": "Leche, ingenios azucareros y productores de etanol, así como arroceros, han manifestado inquietudes frente a este acuerdo y sus implicaciones para estos sectores.",
-      "link": "https://www.semana.com/economia/macroeconomia/articulo/tras-el-anuncio-del-acuerdo-entre-ee-uu-y-colombia-cual-es-la-preocupacion-de-algunos-gremios/202634/",
-      "medio": "Semana",
-      "fecha": "2026-12-18T02:12:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ObcGE45P7JIhS9ZITd4uRg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "El precio que podría pagar el agro colombiano por el acuerdo de De la Espriella con Trump",
-      "resumen": "Los gremios agropecuarios celebran la reducción de los aranceles en Estados Unidos, pero advierten sobre los compromisos adquiridos por Colombia en materia de desgravación, eliminación de cuotas de im ...",
-      "link": "https://www.bloomberglinea.com/latinoamerica/colombia/el-precio-que-podria-pagar-el-agro-colombiano-por-el-acuerdo-de-de-la-espriella-con-trump/",
-      "medio": "Bloomberg Línea",
-      "fecha": "2026-12-18T02:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.N0dCjffzz2GYdo8uMPduLg&pid=News",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Lluvias destruyen pastizales en el sur de Veracruz y ponen en riesgo la alimentación del ganado - Diario de Xalapa",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR0h5dFZ3WWFSNVRDT3NLZ1JvY05rWVFCX2NoOHpGTDBBMTJybU90d0NiSHlIV09RVndpck5XTWdGTG9ZUV82Z3pOZWFNUzlXX3RsQjVhT0RsSHBMTmNSa250cjJCYUQ3NXlkY0V2UTNudDQ0ZGNyZ2haeGFUWVh2a2FvMThkZDVhVURqeXpjM3hBQy1fdHgyMWNaUmc2OE5EcEZOUzdXbWVtWTBneno5SFFVbHV5b3RhRUFWRDh5RFh4bTFZSDI1THRReWdhRFg1NmxTTlJac2txNDVX?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-18T00:00:21.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "De ordeñador a líder de ganadería sostenible en Tame, Arauca",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcW91WWZja012QTM4cDdtY3kzYkNCT0R3Z2hvb0VEVW4teGd6ZnkycW1VTzhXV1ctUEZDalFsRXppYmlwM3FhNXVwUVBMeVR3Vk5VTFl6NlR6dVo1dERNWGNyTFIwVERHRHUxRFFzcUQ0dmxyaTVBdkdJS2E0aF9rT1BHOHRla1VpcGR2YTl5dTNwSEVlRFhkeDVtbmViZW12bzhvcXpjNEZaZmVTalEtOWUxTy0tNHpJUmc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T23:27:14.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Aumento del salario mínimo podría incrementar consumo de carne y leche",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWVHWE8tdXNhT3k0MW9HakhMLTdxLUZIdmxseUdFb3VBc1lhQVRTRGNDWEpjSW5NQjR5anFDV2hNTnpDeUxxbEpqZG9qeC1iVlN6NEdDMWdyeXJsVHFLTnp4NXkyUnNoSV93cHZzMUJfS1liUTdQOThvNlN5cWRMSGpyZXp2M05KUUVzekNJT2kzRXd4emxsZDd1b1VQTkFCcGxOSnlGVWxvdERNUzBRaC1R?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-17T23:14:38.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
