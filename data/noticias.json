@@ -1,7 +1,46 @@
 {
-  "actualizado": "2026-12-23T06:57:28.843Z",
+  "actualizado": "2026-12-23T14:40:03.376Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "La Navidad empieza en el ordeño",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMVpSVDdZdUJjZlVyUDY1YkpsNzdNeWNBUGNESERlNkxGQ0U2YXhXRUcxVEVPQVcyNzFSUkpHSW9LMmk5YzdtcEF2cWdkOHhyM0dqWEVheXNGVkg3MzJvNkNOV25OQTViSkEwa213Z2U0NjRtam13M3RVS1c?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-23T14:35:22.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kdjFrWG5oaERHc2N1RkF6bV95N3JMd0VoWnk5TDVTS3dmQ241SzZja1FCTVJ0REhZOTFSazR3U1VLN3c4eVBBVHNsaWxaX2N3dEMwV3F1dXNsb24wV3BSMFZjTVMycHcyck9JV1pEVmpxNG9OZ21N?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-23T12:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "AMEG: Oferta de carne de res supera los 2.6 millones de toneladas; precios al productor caen hasta 16%",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNl9iNHVjYnJVTUZLZUxjSUhaVERYeE10Y1lDdkxDWHdSWGdSNHlmNE01bE11c2pSS2FZNnZKMDNjeXJwSHdkNm41Ukxyck9MUktrSHVqU3QxdlAzdldSODN6bWgxdTUzWG9QQV94dE1nUTVncy1IQXZ4MFVPRTliM2VvOEVHMWVVcElLd3Rwa0ZEWS0zd19pcllYSTZFV3RKVnBjLTBWTVd4MFJtZU1FbEt2VUpzSVFaR21pVEFxTFlDTkRSeEtuOVk4dW5aLVk?oc=5",
+      "medio": "Ganaderia.com",
+      "fecha": "2026-12-23T11:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
+      "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
+      "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
+      "medio": "El Universal",
+      "fecha": "2026-12-23T06:39:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VmAtNCP061TYZA0gYaxtcQ&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
       "resumen": "",
@@ -11,6 +50,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
+      "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/ganaderos-deber%C3%A1n-identificar-individualmente-a-sus-bovinos-y-b%C3%BAfalos-para-movilizarlos/ar-AA2kcQmF",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-23T06:10:32.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
+      "tema": "Sanidad"
+    },
+    {
+      "titulo": "Navidad se acerca y el clima tendrá sorpresas: Ideam advierte lluvias en varias regiones de Colombia",
+      "resumen": "Aunque predominará el tiempo seco en buena parte del país, hay departamentos donde se esperan precipitaciones, especialmente durante la tarde y la noche.",
+      "link": "https://www.semana.com/nacion/articulo/navidad-se-acerca-y-el-clima-tendra-sorpresas-ideam-advierte-lluvias-en-varias-regiones-de-colombia/202639/",
+      "medio": "Semana",
+      "fecha": "2026-12-23T04:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.EG-ldDS8aSaO6wqBKW3fMw&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Del frente frío a El Niño: la prueba ganadera en 2026",
@@ -28,6 +85,16 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFc0WmwwTWJSZ2k2Ym5KZ1lLWTY5T2RrZnNIYmJBUjVWWjZCU21kejNUanVBeXBzMkdMbGdnQnF1MXFHVnhuNXZLWWJNUF9iZ1ZQRzdTdkFEY2o2RW5BSHVoT1FWcXdjWGh4bmdjckZ4eGpkVjJmdElXX0F3aEVwY0RybFdxNmFBYmFLaU1fMVZhUFhJZTJybE5kNDRFbUN4MWJrSDRLNTJwQ3ZXMDhSN1NydXd6Zw?oc=5",
       "medio": "Dejusticia",
       "fecha": "2026-12-22T19:36:05.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Se encienden alarmas en el sur del Atlántico por descenso del río Magdalena y del embalse del Guájaro: pescadores y ganaderos reportan afectaciones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWHZwcEFYc0xrVGxReUtWclRPcl8ydGl2dDNVMDUzd2RHYk5KckpDTGFjQTM2ZWxMUjJHbThYOE0yX182Y3hWcDhveU82TUxvUXlaNlZqVE1EZWg4bFBPc0ZySU9oVXd5R19DTWxjejhreXYzUzFmeXItbmZTQkF5ZkZ2R0xuVjEyYWRWbTJvbWplbmpmbFpPUDhYYjJfY09BTmk1MmZ2RzBEVFBJOHI2TkNTRE0yM0Z6YjlKblgzTGpTSEIwQVpFaGRlTWpyQUdKalhFTzd3dmJLdF9EbEV3Wm01U240aE1VNm44MU5abklhTllIX2FvR1N0dHVpd1ZsNGpGZ2RQRVd1bmxSVWc1bWlDeWswSlN5QnE0cm1adXk3cGJveS1HeNIBrgJBVV95cUxOOUs1ekV3Nkh0NFNRREEtSkJ3TFljaVJsemZWcWhGNW9aRUwtSTdFYWpQZkp6V3hBcFBzeklCSUdFSTRzbk1hQjY3MU9fdUxaWWtMMmZxMXNfd3JMbHU3bEVITF83eHFEYmptNUQ0RDloNkFOQTdDbEhBeE5IVjAxNi1WX0FDTTI0ckl4VDZZbzltRHVaYTVIZFRoUXBxSF9BSWdKSlZiS2dSbVloSjJkbzBoeE5ld0lBcWR1cEVnQ3lQMWVnTjZwSmFkV0pVYnR0UzlWT1ZkRkZsa2dhYVp4T3RVcHY2dWRBMzNHS0ZlZzJSejZmbm9qTk9qVllKNG9TTVZfVUZKOUk5VDJtdUl3QnJJaXBIYnpUZzdNNW5JMjN5OHpoQmRneE5kU0w0dw?oc=5",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-22T18:01:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -62,15 +129,6 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
-      "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
-      "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
-      "medio": "El Universal",
-      "fecha": "2026-12-22T16:01:00.000Z",
-      "imagen": "https://www.eluniversal.com.co/resizer/v2/MJGMFMXVU5HCLAYWXJOS4H3EXE.JPG?auth=2593534d50e8bbec94f1483d7dbf7f269afae5c1988a11e2b025e7618f5b2119&smart=true&width=1200&height=630&quality=70",
-      "tema": "Fedegán"
-    },
-    {
       "titulo": "¿Llegará más leche de EE. UU. a Colombia? Las cifras que preocupan a los ganaderos",
       "resumen": "Productores de leche de ese país festejan que sus productos seguirán entrando al mercado colombiano sin arancel y ahora con menos trabas.",
       "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/llegar%C3%A1-m%C3%A1s-leche-de-ee-uu-a-colombia-las-cifras-que-preocupan-a-los-ganaderos/ar-AA2k9nIZ",
@@ -97,6 +155,16 @@
       "fecha": "2026-12-22T13:05:28.000Z",
       "imagen": "",
       "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La Unión reclama revisar el saneamiento ganadero para evitar sacrificios y pérdidas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMk11ZmtXNXFyY2NIMmt6SEpNWUktZzlmSS1tN2hKaHZMRmIxUkJkeTRBTEhIUGI3RXR2U25MLTMyWDhTTC1DakRyQ0xXeVdGQjlySS1PTlM2WWNVMXNsZXE3d1lrRTlLRFVZYk1DX2VJVkE3R2JKbDFmQ0hxLURzZ2V5VTBEODlmdW9JT3daSkREcGZzY3dWOUYxZmExaTBfV2NsVGZuRUlCMEh0VEF1cDIxX2VGUnhFQVVrbzYzdzZvOURsUWdUT3NWZlZwZGPSAdQBQVVfeXFMT2w1bWpaWVRFNVZpZE5zOHQwNmNFM3BzajZjTnV1MG9VTnRRNUdITmIxMUpEVUlpNUNvNElORlRIeHVfeGFvTmJESWhCUEZVMzFrT3F4ckd3VV8za1hFWHpNV1FqU2t1R25SYy1TZk90anV2TmNaZnhaVjBSbXBnRndleVRWUVNwblowVnliR0YyZUNUYzZRT2VxMlVTblhRaTEzUE5PRGp0WHV2WnFkcXI3U2ZBSlpyYndSNHVzMjJBaFdMczdrb1hWbUxfMTZiSG1hNVU?oc=5",
+      "medio": "Demócrata",
+      "fecha": "2026-12-22T12:46:24.000Z",
+      "imagen": "",
+      "tema": "Precios",
       "sinFoto": true
     },
     {
@@ -156,6 +224,15 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
+      "resumen": "El exdirigente gremial se refirió a los beneficios que recibirían los exportadores estadounidenses.",
+      "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-m%C3%A1s-a-ellos-que-a-nosotros/ar-AA2k7kt1",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-22T04:09:27.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1C0AMmJOyw31VWgRfkU0lw&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Frigopotrero, el negocio de la ilegalidad",
       "resumen": "El abigeato y el carneo clandestino golpean al sector ganadero y dejan cuantiosas pérdidas parafiscales y tributarias en Colombia.",
       "link": "https://www.contextoganadero.com/columna/frigopotrero-el-negocio-de-la-ilegalidad",
@@ -174,7 +251,7 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje",
+      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
       "medio": "El Sol de México",
@@ -217,20 +294,11 @@
       "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "agronegocios",
+      "medio": "Agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima",
       "sinFoto": true
-    },
-    {
-      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
-      "resumen": "“Muy preocupante esto para el campo colombiano. Los productores norteamericanos están felices por este Acuerdo de Comercio Recíproco que los beneficia más a ellos que a nosotros”, manifestó Lafaurie a ...",
-      "link": "https://www.portafolio.co/economia/gobierno/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-mas-a-ellos-que-a-nosotros-508789",
-      "medio": "Portafolio",
-      "fecha": "2026-12-21T20:10:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.wxdgyxzlg7o3gi1R4dT18w&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Compras y precios del ganado en Colorado: semana finalizada el 20 de diciembre - Noticias y Estadísticas",
@@ -337,8 +405,7 @@
       "medio": "LaRepublica.co",
       "fecha": "2026-12-21T15:25:52.000Z",
       "imagen": "",
-      "tema": "Clima",
-      "sinFoto": true
+      "tema": "Clima"
     },
     {
       "titulo": "Semáforo de Economías Regionales: con el repunte de una nueva producción, ya son seis las actividades en verde",
@@ -347,8 +414,7 @@
       "medio": "Confederación Intercooperativa Agropecuaria - Coninagro",
       "fecha": "2026-12-21T14:59:10.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Colombia y El Salvador firmaron acuerdo comercial: ministro del Comercio hizo el anuncio y detalló que pacto beneficia a más de 40 productos",
@@ -376,8 +442,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-21T14:06:42.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Nace Cadenalac, el único gremio que reúne a toda la cadena láctea para impulsar su competitividad en Colombia",
@@ -422,8 +487,7 @@
       "medio": "Diario del Huila",
       "fecha": "2026-12-21T08:55:21.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "La ganadería de México cierra el año con pérdidas millonarias y espera su recuperación",
@@ -739,11 +803,11 @@
       "tema": "Leche"
     },
     {
-      "titulo": "\"Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel”",
+      "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmRPWWxOYmhJS3lCYWIwNC1nVFlVdEtST0RxM2Y4R0hCeXR2aXpGVnFXekN4cTlab00tcEZJdmdna3p3MFZCZi0waHY0dl9wcmN6a1NEVC1yTGZzbzhOaVlOcXRSbnBnU0pqbWQxd1FoSExNeWdUdDNnWWhWNnVYV3VGT1VQSTdXbVpkZVVtTkZKTjJyeDNTekM4LU9wMGdrZFVJYkZIVWNJRDFLTGN3NjAwN090aVRBamVjaWxMQUE5cGFqRXFn0gHHAUFVX3lxTE8yQXI5aWtpdlZRY0t5V1NJamtKR3pqbTBNOWRONFZsLVFXUWtHTXVjQ1FldmVzbXMzb0N2U0dsampPbHpMY2R2amtMU0tZQWZMUjZTaTFsUGREaU85U0VRcGFQV21icnlUZnZiRW9saG8yM2V2Q0RZU2ZyY19QX2RROC1IRmdmc0tSWG9mVUdMWktPejhFZy1fdUZGUWdudGFRa1VYcmxuSmxNUWZDVFUweHp1cXJDa09aMzM3RDZrclQ1ZzcwRXc?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-18T17:14:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkxCbTdpai1KdXMwcVFLZVlzcFJuYzVRbUtwdEtIdlRvdHV2VVB0SG13eVdwd3RudktUU2ZYOHJPSGdxRVhrT19DRHZUWkhLblRzbmNQS1drdWQyLVdQNFFuVFlGeW9Kc3RZLThpYnNtblN0Y3ZxbzZkclNuNGNZNzVRQldvOFIzM2cxNEh4WUdvdXpUY3JySFNQMkZmVVpaYlV1LUw1RFY5WHdlTmhhMUljWUl0RlY2bHB2UUUxcW00ZVZaeDJB0gHMAUFVX3lxTE1sZ3VrRFIwRFRnWmdRNl9YellQNlVjUnUwTkVuRWYyTEtuMkhPT2QycEU3THhqVmNhM0h5SGF4ZC1PUGl4WHhydk1acU8xc0lpVHBTXzA3Q2U5UEc0VlBaMjVlUWd2bm1IWFdkdHNSZllqRlNqWmQtUVkyZ3VVRXFGTkdIRExGTzlBX0JhTm5rRVFWRlFveTh5aEgxQXJoazJIcUNTYnB3ejE4T0R4MTA2OTNKWFN3M1BKbmlMMWZaM2J1VUpMeXkyRGxJUQ?oc=5",
+      "medio": "El Observador",
+      "fecha": "2026-12-18T16:36:00.000Z",
       "imagen": "",
       "tema": "Precios"
     },
@@ -782,70 +846,6 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-18T13:53:42.000Z",
       "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán alerta por lácteos ante acuerdo con EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0VLaUUwTmg3Vnl0ZXdTM18zTjhTSlZ0d19XTlJkNmZaUkpXbHVGMThzOEtfRGxqT0xPSGxYZXJVMTRiRjNkbjNvX3B4S3RJYXJLeFNzTTVacU9oWTQzNi1nY3dlbDdOb3h2Y1ZiYlluYVNtUF82WGZUVlZGaEswV0JTUEZyUzNFVFNkUTRHOTg5X2cybkpUbXR3eEFsbzV0LUpBV2Fsb3VCSXA0dHc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-18T13:53:42.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "El agro no puede pagar la factura del acuerdo con Estados Unidos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2xaNk1aVWo1Tm1sTmJzSVF4eDZULXZhb2U4S3BLbjNMekdaa1Z5Y3RWWXZOMWZDd3RiWUw1cGxrd0xUUHFLTmt2VG9rSFFBaUpFNTJIU3gxNExvQ3AycWNMUnlnVXBuTTBzeFlTcTVrV1laZmN5VzJRSjM4cG1VR0otTWRtSWJDLURaNUFnQnh0aFFfMmY1QjFhQ2txME53cEVHbjFYWk0?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-18T13:51:20.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán alerta por posible impacto de los lácteos estadounidenses en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalJRRGpPMHcyZWRpWlRscmdBRV84SktlSVZlWDNfMlYxbkgxT00zTm9vdVBDbWRDd1RyRHZSSllmNnA2RkZxMHRHSG9GUDhsUUV5MUdERWQtQlFyWU8xbXFvX1BHMzlfTFNNeHhjQVBleUhka2tZMkhfeUIzd2hFR2JENkgwZlIzNGN2VjZnM2Q1UE5hSGxKUmJOc01VUjJfdzV6ZGNfTGktRkFoSzRjTndxUWw?oc=5",
-      "medio": "El Productor (Ecuador)",
-      "fecha": "2026-12-18T13:34:57.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Colombia: el acuerdo con Estados Unidos preocupa a los productores de leche",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeGk0NlkyS3Y4SnVzWU1PQ1RTQW5mTjZLeEhRaUlLYnlFNEwwR1FJQVVielFDellmR2FyVlM3NXhCaC1KUzhmRmF0QXJvMjVfMUZlWXFkbHFtVGJQM2o1eDd2UkJRT3AtZk9YcnhWTkYtSE1CSE13Skg2WTNfVEt3NGEybHA0Y09nM01nU2NmTWEzMlY0bFUtcldNUTRYcV9FMEVLUHVQa1Z0c0s2ck1iOUxWLThLZTRsRHNydDVMNA?oc=5",
-      "medio": "AgroLatam",
-      "fecha": "2026-12-18T11:30:03.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Economía colombiana perdió impulso y apenas creció 0,59 % durante octubre",
-      "resumen": "El crecimiento de la economía colombiana volvió a mostrar señales de debilidad. En octubre de 2026, la actividad económica avanzó apenas un 0,59 % frente al ...",
-      "link": "https://diariolalibertad.com/2026/12/18/economia-colombiana-perdio-impulso-y-apenas-crecio-059-durante-octubre/",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-18T10:49:00.000Z",
-      "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/construccion1.webp",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Tras el anuncio del acuerdo entre EE. UU. y Colombia, ¿cuál es la preocupación de algunos gremios?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQmc5OEcxaDU1WkdfbzZhem9wWmFPbHdsRFd6UUV5bW9jeDZ6VXBvMk1PSHZFYzhvUjViTFEwVjE4UU92NUx1eVltMXlmWnZtTzBxUFVnak5saU96V3c0Q285X29aYWdfOHFDZFlhaWY2VDZyWVhoQVh0TUVkeEVaUHgyYUU5aGI4UlVSdFBvZU9JRzh5cXFKZmJ3eWhabUt3MnBEM09vZFdlTVh1VUV5ek1qc2RNXzh1LVFNUWxlcjdUM0hGMTROWTlmMWtjTktadFFJVXJoelJwaElaUDB6S2RsZ2RMZWxNMER3M9IB8gFBVV95cUxOMXpyM2NOdDlWckhvSkl4YmJtMXZKZjQxbE9zT2dNUEFKSVdzUTNzbmVWdXRmaDRGWnY5S2NwNkZHSzVhaC1od3lGRjFrRnMzei1vYnF2dnpib3BpSFZyMC1VM2xTTy1LQ3lLRXBpeHpvRU1ZMm01alRGalRvX1VpYmdqNlFBN0xLUDFPQ21TaWRWTUw5MGFyVTdwVEtMVUw1cFRLZUhKLWVjVnltYXFwYkhiOU1Ecm5lNHptdF8wc1RJNVo4UEcyWTBxTDJYQVIza1lmQjVCY0V1UTVaUEJTU0VEQ0dna0JrbGhxUDZfSlZvZw?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-18T10:19:58.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Germán Bahamón ve a Colombia para ser potencia agroexportadora en los próximos 10 años",
-      "resumen": "Lee nuestro artículo sobre El gremio advirtió las diversas dificultades que enfrentan actualmente los productores de leche, las cuales podrían agravarse ...",
-      "link": "https://www.agronegocios.co/agricultura/german-bahamon-ve-a-colombia-para-ser-potencia-agroexportadora-en-los-proximos-10-anos-4549958",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-18T10:07:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Y4mkbs6eIC9mtCBijgVo3g&pid=News",
       "tema": "Ganadería"
     }
   ]
