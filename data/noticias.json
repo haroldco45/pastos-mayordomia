@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-23T00:59:12.440Z",
+  "actualizado": "2026-12-23T06:57:28.843Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZm9oS01lUkRYc0RkQWhvYjNmR05aa1NoWmxlcFN0cGUtVWQ2b09MZUNJakVDbHM3WFdEV1RDVkJFQUpZb0Nuc0xuMzB4VUdFbS1YUmpVTVlEZ1BYNzdyZjR2VE9ETDY3U19JTjN1LTQ1VzVadG9HalFtaWRVZklGOEJUc3YyUTIycFgzVC1yalVlSlNTSmlnN3BsaThjNFVWeDROelVRZEFCUldCV0Z4QWFpZi1TNjBZd1UzV0RhOUU1WUNCZGNoSFoyWktDY1BaU0d5MHp4MFBDdzQ?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-23T06:15:45.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Del frente frío a El Niño: la prueba ganadera en 2026",
       "resumen": "",
@@ -50,6 +60,15 @@
       "fecha": "2026-12-22T16:22:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.PFdIythOZw4oDfCN6Yt-DQ&pid=News",
       "tema": "Clima"
+    },
+    {
+      "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
+      "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
+      "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
+      "medio": "El Universal",
+      "fecha": "2026-12-22T16:01:00.000Z",
+      "imagen": "https://www.eluniversal.com.co/resizer/v2/MJGMFMXVU5HCLAYWXJOS4H3EXE.JPG?auth=2593534d50e8bbec94f1483d7dbf7f269afae5c1988a11e2b025e7618f5b2119&smart=true&width=1200&height=630&quality=70",
+      "tema": "Fedegán"
     },
     {
       "titulo": "¿Llegará más leche de EE. UU. a Colombia? Las cifras que preocupan a los ganaderos",
@@ -128,6 +147,15 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
+      "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
+      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
+      "medio": "El Colombiano on MSN",
+      "fecha": "2026-12-22T05:57:52.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
+      "tema": "Clima"
+    },
+    {
       "titulo": "Frigopotrero, el negocio de la ilegalidad",
       "resumen": "El abigeato y el carneo clandestino golpean al sector ganadero y dejan cuantiosas pérdidas parafiscales y tributarias en Colombia.",
       "link": "https://www.contextoganadero.com/columna/frigopotrero-el-negocio-de-la-ilegalidad",
@@ -146,7 +174,7 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
+      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
       "medio": "El Sol de México",
@@ -189,7 +217,7 @@
       "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima",
@@ -367,8 +395,7 @@
       "medio": "Diario de Yucatán",
       "fecha": "2026-12-21T09:30:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos deberán identificar bovinos y bufalinos con el DIN",
@@ -405,8 +432,7 @@
       "medio": "EFEAgro",
       "fecha": "2026-12-21T08:50:13.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Clima en Colombia: estas son las regiones donde lloverá y habrá tormentas eléctricas hoy 21 de diciembre",
@@ -442,8 +468,7 @@
       "medio": "Crónica Regional",
       "fecha": "2026-12-21T02:00:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "¿Qué negoció ‘El Tigre’ con Estados Unidos y a favor de quién?",
@@ -785,7 +810,7 @@
       "medio": "El Productor (Ecuador)",
       "fecha": "2026-12-18T13:34:57.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Leche"
     },
     {
       "titulo": "Colombia: el acuerdo con Estados Unidos preocupa a los productores de leche",
@@ -821,33 +846,6 @@
       "medio": "Agronegocios.co",
       "fecha": "2026-12-18T10:07:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Y4mkbs6eIC9mtCBijgVo3g&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán pidió revisar condiciones de ingreso de productos estadounidenses al mercado nacional tras nuevos acuerdos comerciales",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOc0dvaUNGUnZxRXFmYjh5SWRyV0Eyc1VKOE00dFFFeXdnRk5TMlpwOWdxNTZ4MnFNcG1Pd01tQ0hYMUV6QS1yZTF3MFQzRmRuOHFqVndkTVd3VXRSTXV5VDh4d3JUR1lxNHVncEdUaENZNnpyZjFVU2RiNVFsMlA5SEY5TjFrS3BsSS1XcC1FRkFmWm1sTEQ5QjZRQ3B1V1pndmVQVF9ibFZzV1d2bDdZZndFcTNtRzgyQTFPb3pGT2hQcmZfZDRZaTdBckdKUkplUWtRY2U1M08xRHE1LTJsNG91NGFOVlZrcUVwd2FqWDZIRjJ5SUlVZl9LdklLNUVPYl9VcVdGNTVXQQ?oc=5",
-      "medio": "PRENSA LIBRE CASANARE",
-      "fecha": "2026-12-18T09:16:12.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Estabilización del precio por el ganado gordo: las claves del mercado en el cierre del año",
-      "resumen": "Las expectativas del mercado de ganado gordo apuntan a una recuperación de precios en enero condicionada por la llegada de lluvias ...",
-      "link": "https://www.elobservador.com.uy/agro/estabilizacion-del-precio-el-ganado-gordo-las-claves-del-mercado-el-cierre-del-ano-n6067673",
-      "medio": "El Observador",
-      "fecha": "2026-12-18T08:36:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.2ywbH32C2B31iIM17cm3uQ&pid=News",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Economía colombiana creció 0,59 % en octubre: industria, construcción y agro registraron caídas",
-      "resumen": "La actividad económica en Colombia perdió ritmo en octubre de 2026. El Indicador de Seguimiento a la Economía (ISE), publicado por el Departamento ...",
-      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317375/economia-colombiana-crecio-059-en-octubre-industria-construccion-y-agro-registraron-caidas/",
-      "medio": "HOY DIARIO DEL MAGDALENA",
-      "fecha": "2026-12-18T08:22:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.N_wjI2Q6MTkmy8IbTVwXeg&pid=News",
       "tema": "Ganadería"
     }
   ]
