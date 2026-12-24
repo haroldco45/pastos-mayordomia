@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-24T00:36:37.741Z",
+  "actualizado": "2026-12-24T06:57:13.855Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "¿Cómo les fue a los productores de leche del Huila en 2026?",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGUzdVc3Q2TGFZYkFvWmNhNnh2WjhLZ3VQbTJmOUJUcVNUUzk0Z2hmTXdPQ2FpVFhJOGxNYjk3ZXQtaUZOZ0NTM1hMY1VQb3hRU01uQmhBY05qUEpMcVZEYmhNczM5d0pKcWZZekhjN3pFSG1JOFFhZXlkSlVKSm1XSjZRaHBHSHRmZGlB?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-24T06:52:41.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
     {
       "titulo": "Preparan subasta de ganado para iniciar en 2027",
       "resumen": "",
@@ -61,6 +71,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Transición ganadera",
+      "resumen": "Más allá del cambio de directivas en Fedegán, en Colombia hace años se inició una transición ganadera fundamental para el futuro del planeta. Y aunque parece grandilocuente, lo cierto es que lograr qu ...",
+      "link": "https://www.elespectador.com/opinion/columnistas/brigitte-lg-baptiste/transicion-ganadera/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-23T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1BLijuIqQKyzVDOkkdJGdg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Cundinamarca declarará calamidad pública por el fenómeno de El Niño tras 962 incendios y problemas de agua en 46 municipios",
+      "resumen": "La medida busca facilitar la gestión de recursos para atender las emergencias forestales y las afectaciones agropecuarias. El Ideam advierte que las condiciones asociadas al fenómeno climático podrían ...",
+      "link": "https://www.infobae.com/colombia/2026/12/24/cundinamarca-declarara-calamidad-publica-por-el-fenomeno-de-el-nino-tras-962-incendios-y-problemas-de-agua-en-46-municipios/",
+      "medio": "Infobae",
+      "fecha": "2026-12-23T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Tc75NBIQgODEkm07A5t5Ng&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "¿Por qué no preñan sus vacas? Este video explica cómo solucionarlo",
@@ -147,6 +175,15 @@
       "fecha": "2026-12-23T12:10:02.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
       "tema": "Sanidad"
+    },
+    {
+      "titulo": "¿Variaciones de lluvia y calor en Nochebuena? Ideam informó cómo estará el clima en Colombia para este 24 de diciembre",
+      "resumen": "Algunas ciudades tendrán temperaturas cercanas a los 40 °C, mientras que en otras zonas se esperan precipitaciones de distinta intensidad.",
+      "link": "https://www.eltiempo.com/clima/variaciones-de-lluvia-y-calor-en-nochebuena-ideam-informo-como-estara-el-clima-en-colombia-para-este-24-de-diciembre-3611505",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-23T12:07:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.mxX2wZLuYn4cYCa1BdlByQ&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
@@ -352,7 +389,7 @@
     {
       "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
       "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
-      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
+      "link": "https://www.msn.com/es-co/noticias/otras/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
       "medio": "El Colombiano on MSN",
       "fecha": "2026-12-22T05:57:52.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
@@ -809,42 +846,6 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
-    },
-    {
-      "titulo": "Cierre de año de Plaza Rural: 96,38% de ventas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnQwUDdjNTAwZXFCMXJFRmMwSFI3MnhLVmJ6TW5FSnZPRXRIVkh2RG5qM0xtSjNIZ250OExMNG1kVF9rS1pjVXZOa2oyekNRaVRZUkdKMXFRSHBKQUtmRVVzNjdxR0JucGVFZTVIQTBfMHVQb3U1TUFCa21oS2swNVRkMHdQbGM?oc=5",
-      "medio": "El Telégrafo",
-      "fecha": "2026-12-20T03:06:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de Fedegán, pienso en su padre. Tuve una gran amistad con Augusto Beltrán Parej ...",
-      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363635-cuidar-lo-que-construimos",
-      "medio": "EL INFORMADOR",
-      "fecha": "2026-12-19T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Producción de carne de búfalo en Colombia: alternativa ganadera con grandes oportunidades",
-      "resumen": "Conozca cómo se desarrolla la producción de carne de búfalo en Colombia, sus beneficios nutricionales, características, ventajas ganaderas y oportunidades comer ...",
-      "link": "https://www.hsbnoticias.com/noticias/produccion-de-carne-de-bufalo-en-colombia-alternativa-ganadera-con-grandes-oportunidades",
-      "medio": "HSB Noticias",
-      "fecha": "2026-12-19T14:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.aT2rp1XbmSPlhgsUrSAelA&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Justino Zavala advierte por precios bajos de la leche",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFMzbVhBa3dERVl6NmpNbXQ4NC1yNVlxT1d0bzNrUU12bU5NZ29rTURVb3JQNTRtYzBnWE04WFE5M2g2ZHBLUE5sbkx0T2hOb2V1MlJrTy1nZlBYRExMalV3UVNaLUc0OS00UDQ0TU1xdkdjTFZDTHUzUXJ2Zm14LS1TaTZnQlpyRGt6T1ZOY3M4T2xUTlRZNVpTR1lxa29hcjJlOTgtZENNWXRNMDd0UA?oc=5",
-      "medio": "Radio Monte Carlo CX20 AM930",
-      "fecha": "2026-12-19T14:12:28.000Z",
-      "imagen": "",
-      "tema": "Leche"
     }
   ]
 }
