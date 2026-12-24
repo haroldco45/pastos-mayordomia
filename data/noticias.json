@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-23T20:22:15.083Z",
+  "actualizado": "2026-12-24T00:36:37.741Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Preparan subasta de ganado para iniciar en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUtodGpuUE5jLUdnV0tTSFByY21yczhPSEEzbGdkVEp3cVNYSS1ad3JtMjJpRElZOTNrclU1c1VKMVBRY3lNcFl2SUFrdnBNQkhfM3daVzl6bEZuRnhfcFNtT3lPdDd0UXFUUDZtZGhranhQS3lfeTNvb2s5cVdRSFZOdk8tNXdtVk16cXJDOWllQdIBhgFBVV95cUxQWUFaNDRUYkNVODJVYUt3cVBSQ2dZNHlnWDJuSF8wYjNGTzJtdHZuYTY3TC12ZlhzUV80V2ZGSF9lc0pGbzNLbWFkWjFHOExxRDlVRnpIc0lwLTAzcWVGY2xuLUxmRm1KRVRRZjBKdEU1WDlsRU9nUllqTTI3MGc0UnFSZVc1UQ?oc=5",
+      "medio": "eltiempomx.com",
+      "fecha": "2026-12-23T22:10:06.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Convocatoria para director ejecutivo en Asosimmental Simbrah",
       "resumen": "",
@@ -107,9 +117,27 @@
       "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
       "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
       "medio": "El Universal",
-      "fecha": "2026-12-23T12:22:00.000Z",
+      "fecha": "2026-12-23T14:09:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.VmAtNCP061TYZA0gYaxtcQ&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y recomienda tomar precauciones",
+      "resumen": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y recomienda tomar precauciones ...",
+      "link": "https://www.diariodelsur.com.co/noticias/ideam-advierte-lluvias-en-varias-regiones-de-colombia-durante-la-temporada-de-navidad-y-re",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-23T14:01:00.000Z",
+      "imagen": "https://gec.hsbnoticias.com/uploads/articles/584a48cc-b116-4de6-a9b2-74d0f9f75636.webp",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "Siete potreros pueden ser suficientes para mejorar la rotación y recuperación de su pasto",
+      "resumen": "Lee nuestro artículo sobre El número de divisiones depende de los días que los animales permanecen en cada terreno y del tiempo que necesita la vegetación ...",
+      "link": "https://www.agronegocios.co/finca/siete-potreros-pueden-ser-suficientes-para-mejorar-la-rotacion-y-recuperacion-de-su-pasto-4553436",
+      "medio": "Agronegocios.co",
+      "fecha": "2026-12-23T13:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qSxoqoNSa2tZLeStT9WRIA&pid=News",
+      "tema": "Pastos"
     },
     {
       "titulo": "Ganaderos deberán identificar de manera individual a sus bovinos y búfalos",
@@ -384,8 +412,7 @@
       "medio": "El Imparcial",
       "fecha": "2026-12-21T22:39:44.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Insecto de tres milímetros amenaza la producción de forraje en 4 estados",
@@ -404,8 +431,7 @@
       "medio": "Agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
-      "tema": "Clima",
-      "sinFoto": true
+      "tema": "Clima"
     },
     {
       "titulo": "Compras y precios del ganado en Colorado: semana finalizada el 20 de diciembre - Noticias y Estadísticas",
@@ -462,8 +488,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-21T18:07:55.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Finagro mantiene créditos subsidiados para enfrentar El Niño",
@@ -820,34 +845,6 @@
       "fecha": "2026-12-19T14:12:28.000Z",
       "imagen": "",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Indalecio Dangond aseguró que el Gobierno buscará cumplir los compromisos internacionales sin desproteger a los productores, mediante créditos y acciones destinadas a mejorar la competitividad de los sectores arrocero, avícola, lechero y de etanol de caña",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNExkX1JINlRuM1NPS1JNNllkTE5GYWlsU3k0c0tXTjVsWW9Ybm04a1VqVnc4UXdXZm9SVy1QMGVqUW5EOXlrY0NCTW83OWN2OHRRSjNLSnVidmR3T3B4VF82anlSM3NtVzQyVE1EaVlmeEluaEEwRVRsdmlkckJsbFIwOGppRmgzQXJOd2hWeFBzTFcwQTJvV05DUDVHaDYtSTFYZkZ6Qlg0UzNxTDJpYUxGcWE0NnY5MTgyVXE4RGl0Tm14eFd2OE11TkM5cVc2SWJxQ0Zyd3Z6LWs4QWJibDNVOXJITzY5LWJr?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-12-19T13:53:45.000Z",
-      "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
-    },
-    {
-      "titulo": "La carne de res pierde impulso en Colombia por la suba de precios",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk5CeXBZaDhFRC01LWxtMWxpbW5Zb2pBMFhncFNoTm0zeXVRd1ZjMGRrWEc5MUZWNEFlX3MzN3g4bVhNbkxHTXM4Z0J3UFFRR0duclJrNzhIbFFJaUhtRC1STmV6T01JbEhwZmduME5IRUF4RjhxSldpYXFXbnVzNjZlNmNsNm96X3FJbVY5d1pacEdrV1dGaTV3S0hXcllzb3BCU1pHazBzWmNrNjV3YlB0YjNidE5yaVZKVWRiQQ?oc=5",
-      "medio": "Identidad Correntina",
-      "fecha": "2026-12-19T09:04:38.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Detalles del acuerdo comercial entre Colombia y Estados Unidos",
-      "resumen": "El acuerdo elimina aranceles a productos nacionales estratégicos. Aunque hasta el momento no se conoce el texto final, algunos sectores expresan preocupación.",
-      "link": "https://www.semana.com/economia/macroeconomia/articulo/detalles-del-acuerdo-comercial-entre-colombia-y-estados-unidos/202640/",
-      "medio": "Semana",
-      "fecha": "2026-12-19T07:16:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.tD687hdegglrgfvwIl38Cw&pid=News",
-      "tema": "Fedegán"
     }
   ]
 }
