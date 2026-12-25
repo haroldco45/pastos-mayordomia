@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:28:00.638Z",
+  "actualizado": "2026-12-25T20:00:24.022Z",
   "total": 90,
   "noticias": [
     {
@@ -21,6 +21,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "La próxima frontera de la ganadería colombiana",
+      "resumen": "¿Qué tendría que hacer Colombia para que un comprador estadounidense pudiera abastecerse regularmente de carne producida en nuestras fincas? La pregunta ...",
+      "link": "https://360radio.com.co/la-proxima-frontera-de-la-ganaderia-colombiana/238235/",
+      "medio": "360 Radio",
+      "fecha": "2026-12-25T09:18:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8myGSHMSOWlpOQy73z3RQg&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ideam prevé lluvias en el occidente de Colombia durante el fin de semana",
@@ -261,6 +270,16 @@
       "tema": "Clima"
     },
     {
+      "titulo": "De 10 a 15 potreros y 100 litros diarios: así funciona El Progreso",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnVJd0RjRTIzSEFFem16YUx0Y3VSX2oxcENHdlhBWXduSFVsb3Zab25hMnRZNVg0OFJMdUx5NUNRUlotUDQ0Q1J5NEdfZmhqNUNidzJnS1VfeFhIeThmZUdOLXJuT1BXbGFYa3lHVG9JLVktdVNyYzFNTWFuLVRQM0I1bnVDUFhJZXU4ekktRTFFcURUSG1KOEEzQVdsQl9CTkVoa1FxdC1yUnc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-23T18:48:30.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "Convocatoria para director ejecutivo en Asosimmental Simbrah",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWQ2b3hVd2dKZjJuaU5oWGZQMXViYmIxMFBoLXZuTTVGb2V4V09CTFFrQVp1Y3lFU1BJaFl6VVgyNnJSNWFXQWFZeGpMTlBDNGlQclZhZ3ZWOUtRVXlsenRlSlhVaFdyUDJBRlpDdUlCazdFaXBWUmVhRUJFSmFFS050T2dKWURDa3lfbkhST0tZWXVVLWtaT0d4QnQyQ3RYNUl5ZDhwUnVNSUwwdjJ3UG04TEpNSFhmbFdqYU96VjNmc3llZ0RKSHFRcGZjZXc?oc=5",
@@ -381,6 +400,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Exaltan mundialmente el programa MENA, Guardianes de Agua y Vida",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDBNODRsUWNvZXZLRFZ3TU1Nem9TbmFiTGdLUk14RmF6RkJfLTNaMEhBUXdEQ1pKR0hUNjlRbWg2NUk0ZjVWRTJnajFqSWRTelhCWlR0T3ZGTk5tLWZ0VXZ6WHhhXzdWNndKN0hXbi1aSkhDRXBNQWRKNWVJZXh5dEhNOGVweDdpQVMwQ0tORnp6NU0tZ2pGcDJqT1hScFpJblVhU3FEdXc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-23T15:13:48.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "Lo que se viene en 2027 para el mercado lácteo chino el principal importador del mundo",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjZabzhERzNHc0h4aHc0alhZVXlHYUVGeTg0c3EtV1JwZG5KQXJMNnBEUU5nWjZKYUdYNWtGbHEzNXd4MmZVcHRRZU80VHRWM0x4bHZDRGFqUEMxZmVFdVJ2WHJOS3FSTnFiR3BMTnBzTnFTUTZFYnEzOFk0UnVSdzZvNE9YXzZELXp2ODRZZ1VXdDY1YUxjSmMxQkUycDUwWjVzWHZDeU9sY0lUN2hzLU9Ob1dkY0xyYWh1MWpfYTZ4ZHViXzlNM3Z5SDdmQkNMZEtCT09qTmJvem9yUndqcnB1VHRKdw?oc=5",
@@ -471,6 +500,15 @@
       "fecha": "2026-12-23T09:40:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.DeYP-Buq_OwkyFyP8CWUEg&pid=News",
       "tema": "Clima"
+    },
+    {
+      "titulo": "Precios del cerdo en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-23T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
@@ -636,15 +674,6 @@
       "tema": "Precios"
     },
     {
-      "titulo": "Precios del cerdo en pie en México",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-22T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
       "titulo": "José Félix Lafaurie advierte sobre las desventajas del nuevo acuerdo comercial entre Colombia y Estados Unidos",
       "resumen": "José Félix Lafaurie, expresidente de Fedegán, advirtió que el nuevo Acuerdo de Comercio Recíproco con Estados Unidos favorece desproporcionadamente a ...",
       "link": "https://ifmnoticias.com/economicas/jose-felix-lafaurie-advierte-sobre-las-desventajas-del-nuevo-acuerdo-comercial-entre-colombia-y-estados-unidos/",
@@ -656,7 +685,7 @@
     {
       "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
       "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
+      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
       "medio": "El Colombiano on MSN",
       "fecha": "2026-12-22T05:57:52.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
@@ -738,7 +767,7 @@
       "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima"
@@ -816,33 +845,6 @@
       "fecha": "2026-12-21T18:01:16.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Colombia rompe récords de calor en 18 departamentos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFjWERWR2U2Umd2MkVDNlV6bVEzZlFJUjdIQlFZRkFBd2NEZ0VkRGFQU0VnMFF2aDBiQkZOZGh4U19hdDNWeDNza3FUNTJfNFdnTW91bi1CdzZ6WW1JSW5rOWxnMDdtZGkwR2VWM0xWVTM4eWVyTGN6SkViUmlOSVJsVjlRYW5QT09nd0hBdVlkbXZqcW9ObQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-21T16:54:47.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Amigo empresario, sindicalízate",
-      "resumen": "En campaña, Fedegán respaldó por unanimidad a Abelardo de la Espriella, Fenalco anunció su apoyo desde una panadería y la SAC predijo el fin de los ataques ...",
-      "link": "https://www.larepublica.co/analisis/edwin-palma-egea-3515824/amigo-empresario-sindicalizate-4551748",
-      "medio": "La República",
-      "fecha": "2026-12-21T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.tHrXYrjx9z505PpWQn2UWg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "FotosIdeam anticipa una Navidad de sol y calor en el Caribe y lluvias en Antioquia: hasta 40 °C",
-      "resumen": "En Bogotá el pronóstico es más fresco. El Ideam espera temperaturas mínimas entre 7 °C y 11 °C y máximas entre 19 °C y 24 °C durante la semana, con nubosidad y lluvias intermitentes en las tardes, un ...",
-      "link": "https://www.minuto30.com/ideam-pronostico-navidad-2026-calor-caribe-lluvias-antioquia/2465793/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-21T15:30:00.000Z",
-      "imagen": "https://www.minuto30.com/og/465793.jpg?v=43179f4cb7",
-      "tema": "Clima"
     }
   ]
 }
