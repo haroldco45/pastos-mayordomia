@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:35:07.386Z",
+  "actualizado": "2026-12-26T22:34:31.221Z",
   "total": 90,
   "noticias": [
     {
@@ -41,6 +41,15 @@
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ganadería regenerativa: 5 claves para transformar el campo",
+      "resumen": "La ganadería regenerativa llegará a todo el país, pero su implementación plantea grandes desafíos. La formación de técnicos, el acompañamiento a los productores, la medición de resultados y una financ ...",
+      "link": "https://www.vanguardia.com/economia/agro/2026/12/26/ganaderia-regenerativa-cinco-claves-para-transformar-el-campo/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-25T16:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.C5iqUlHEo38Rvilqnc79Ug&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Frigopotrero, el negocio de la ilegalidad",
@@ -287,7 +296,7 @@
       "medio": "El Espectador",
       "fecha": "2026-12-24T05:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.UESPkkkpUcWqLOFf-wM3_A&pid=News",
-      "tema": "Fedegán"
+      "tema": "Ganadería"
     },
     {
       "titulo": "IDEAM pronostica lluvias en Colombia durante Navidad y temperaturas de hasta 40 grados",
@@ -452,7 +461,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:33:55.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "¿Sabe cuál es el departamento que lidera el inventario bovino?",
@@ -461,7 +471,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:32:50.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Más de 1.500 bovinos se tomarán Expomaloca 2027",
@@ -470,7 +481,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:17:30.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Exaltan mundialmente el programa MENA, Guardianes de Agua y Vida",
@@ -755,7 +767,7 @@
     {
       "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
       "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
+      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
       "medio": "El Colombiano on MSN",
       "fecha": "2026-12-22T05:57:52.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
@@ -787,15 +799,6 @@
       "fecha": "2026-12-22T03:51:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.lKa498dzko5zWgX60oHXuA&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje - El Sol de Parral",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-22T02:35:29.000Z",
-      "imagen": "",
-      "tema": "Pastos"
     },
     {
       "titulo": "Vuelven a subir los precios en el mercado del gordo, con la mirada puesta en las medidas sindicales",
@@ -834,14 +837,13 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Compras y precios del ganado en Colorado: semana finalizada el 20 de diciembre - Noticias y Estadísticas",
+      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmZfdGNfSFpYWVRYUDg5YWFGZ1gwTzdvb1ZXTGFhcnJLdW5VSDhlOWM4X1FHMFlWdTI1d2xqN09TQnZGb2cySXZGR2RZdUIzcERkZmJQQmNLUTJpZWpOb2ZYRlNRSnZudFNxZmVhaHFZU2t5TW5KVE5fay1EZDE3U25IcC1aZDFnMnJHQkYxZ2Q4UUl3NnNUVHdqTjNQSlE?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-21T18:33:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-21T19:32:39.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Pastos"
     }
   ]
 }
