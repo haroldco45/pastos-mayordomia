@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-26T06:23:44.477Z",
+  "actualizado": "2026-12-26T13:34:00.961Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ganadería regenerativa en Colombia: cinco claves para transformar el campo y enfrentar sus desafíos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3I0WXRNcUo1dFM5ajRsVGFpSHNrQy1jU1N3dGQ2VHZLWkE5T3BfcEFVZW5KMERKeEdyemlOSmxmank2TGMycjhLclRDZHE2WGlvSG1HaEdqWFlhMkF2QmpNem1mMW5XT3o1bE10MFVDelBDanBxMHNDSDRIZFk1TmpiMms2RFJhOUVVWlFKQXRpcE1WVUViVGIya0RKRW9hLTRZMjZzZnRfcDFfaHZFSjA4MmQ?oc=5",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-26T06:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "México intenta recuperarse del gusano barrenador tras perder 2.615 millones en exportaciones - Libre Mercado",
       "resumen": "",
@@ -11,6 +21,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "Frigopotrero, el negocio de la ilegalidad",
+      "resumen": "En mis épocas de asesor del Fondo de Estabilización de Precios para el Fomento de la Exportación de Carne, Leche y sus Derivados, FEP, escuchaba con frecue ...",
+      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363913-frigopotrero-el-negocio-de-la-ilegalidad",
+      "medio": "EL INFORMADOR",
+      "fecha": "2026-12-25T16:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.uw7bUxqCaUHUGa901poVVg&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
@@ -433,8 +452,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:17:30.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Exaltan mundialmente el programa MENA, Guardianes de Agua y Vida",
@@ -534,15 +552,6 @@
       "fecha": "2026-12-23T09:40:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.DeYP-Buq_OwkyFyP8CWUEg&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Precios del cerdo en pie en México",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
-      "medio": "Porcicultura.com",
-      "fecha": "2026-12-23T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
     },
     {
       "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
@@ -708,6 +717,15 @@
       "tema": "Precios"
     },
     {
+      "titulo": "Precios del cerdo en pie en México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyVE9VUG4zYU9iOUFaaFYzVjJPMVFncTJJSTFTck1ILUhyRGlwTURfeU1iY3F6VFg1WE1zODFBOG1IQzQ2XzNtZnE3b3lfb01yeFhBUGltVk5tdXVpUk1iN2ZNNmJrN0oyUWRjUGZYbS04N1otZUl4dlJaNmw?oc=5",
+      "medio": "Porcicultura.com",
+      "fecha": "2026-12-22T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "José Félix Lafaurie advierte sobre las desventajas del nuevo acuerdo comercial entre Colombia y Estados Unidos",
       "resumen": "José Félix Lafaurie, expresidente de Fedegán, advirtió que el nuevo Acuerdo de Comercio Recíproco con Estados Unidos favorece desproporcionadamente a ...",
       "link": "https://ifmnoticias.com/economicas/jose-felix-lafaurie-advierte-sobre-las-desventajas-del-nuevo-acuerdo-comercial-entre-colombia-y-estados-unidos/",
@@ -719,7 +737,7 @@
     {
       "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
       "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
-      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
+      "link": "https://www.msn.com/es-co/noticias/otras/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
       "medio": "El Colombiano on MSN",
       "fecha": "2026-12-22T05:57:52.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
@@ -741,15 +759,6 @@
       "medio": "Portafolio on MSN",
       "fecha": "2026-12-22T04:09:27.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.1C0AMmJOyw31VWgRfkU0lw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Frigopotrero, el negocio de la ilegalidad",
-      "resumen": "El abigeato y el carneo clandestino golpean al sector ganadero y dejan cuantiosas pérdidas parafiscales y tributarias en Colombia.",
-      "link": "https://www.contextoganadero.com/columna/frigopotrero-el-negocio-de-la-ilegalidad",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-22T04:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.uIAxe_IsfoeF9bQuC-gRXg&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -832,15 +841,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemdTRWZQMEwtZmJ0VV9tT2I1S28ydV9LUzNHcmdMSHh0cEYxT0FBQ2Y4NTl2bDNCZ0dfTms0d091eWxKTHI1dEdEZjFNYUNleFBLMXFPbzdtYXBTem51Wl9KTFUzTjFoMXlHVDA4NDVEM3ZCQmE2OEVuZTQtVUQ5V1Jvczd4dlFHRDMyc3RBVEZjTzZqQUE?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-21T18:16:13.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ganadería Las Coloradas produce carne Brangus a 18 meses",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2tCZi1OMFNQMjVHOHRIRlk3T090cEFrZTNOd2RxNXNFQWt4TGRGZHFZdXBWVWxIWU9YYXVNbm9ITG9lbzA2eDJrc1Q4UTAxTlJQNndXYjB0Z1pZOWw3Z3ZEM1VUNGdWV29OeTBUT3l3UEZQZFYtM3NpMlBZOUlQWGtRLUZzR28xbEFCeVRwVjYtbGlvYW9YMTlONDdMQ3VlSWJpZVVnREp5T1RYaVpYVTN5enZHc1k?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-21T18:15:06.000Z",
       "imagen": "",
       "tema": "Ganadería"
     }
