@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-25T20:00:24.022Z",
+  "actualizado": "2026-12-26T00:21:57.015Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
+      "resumen": "El Instituto de Hidrología, Meteorología y Estudios Ambientales (Ideam) informó este viernes 25 de diciembre sobre un incremento de la nubosidad en distintos sectores de la región Caribe, principalmen ...",
+      "link": "https://diariodelnorte.net/caribe/ideam-reporta-aumento-de-nubosidad-y-lluvias-en-varios-departamentos-de-la-region-caribe/",
+      "medio": "Diario del Norte",
+      "fecha": "2026-12-25T13:38:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.9dh0kOnbfHv-MAQoFw90Rw&pid=News",
+      "tema": "Clima"
+    },
     {
       "titulo": "El Niño: Agro Rural entrega 281 toneladas de alimento para ganado a productores de Puno",
       "resumen": "",
@@ -113,7 +122,7 @@
       "titulo": "Cundinamarca registró 962 incendios forestales en 2026 y declararía calamidad por El Niño",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTZ6SVEyUU9aTy1YWDc0bkVOX194cGNIYmZneXpvdTh3Uk9RU19STURlZGhFWFE5c2loR3VwQzlSRVIwenBDQUd4dWdwNC1Sc19CeHlyZDBQaW1vTXg2YnVOQktvMlZfV1czZC13RUJqSEZtbEszbm16Y2ppQ0xnSUp2aG1OUEtXYnZGVEcyU1BaQ295c0F6cjJFQWVVTEhVTUI0TDJSaWlhVlRHaVR5VkZ0SzNxblFDTXF4R2lxRzc0QnAwUmE3WHRXcWZkTThmZDZPMDhB0gHWAUFVX3lxTE51V0xPRkJvTjdsdnBqeEstOWZTRE81N1hMb1ZYemZKVzZPeS1XT2F0LVJDYzlZRUtlQVdXeU5qdUdSUHRqWjIybXpXcTlXRjYwZW5XNzZMWmhQdEtnbWhGbUJWbTk3MzJZN2UteXI1aDlYaTBib2tBdl9CdWZPd01NQldCRTlub1BLeXozMFZEUnhSUVdQRlM2dXVSQ3lLekhJRjVhSGF4MXZSdG43OUhmcVlvMUlPUzlIajNRMUdMQi1xWnoteWhlX1FLZ0UwNG5LMXdBVFE?oc=5",
-      "medio": "Agronegocios",
+      "medio": "agronegocios",
       "fecha": "2026-12-24T13:56:48.000Z",
       "imagen": "",
       "tema": "Clima",
@@ -270,6 +279,15 @@
       "tema": "Clima"
     },
     {
+      "titulo": "El campo de Menorca ante su peor sequía en 75 años: pérdidas por doquier en agricultura y costes de producción disparados en la ganadería",
+      "resumen": "El campo de Menorca ante su peor sequía en 75 años: pérdidas por doquier en agricultura y costes de producción disparados en la ganadería, lo que ha motivado que el Consell haya reconocido oficialment ...",
+      "link": "https://www.msn.com/es-es/noticias/otras/el-campo-de-menorca-ante-su-peor-sequ%C3%ADa-en-75-a%C3%B1os-p%C3%A9rdidas-por-doquier-en-agricultura-y-costes-de-producci%C3%B3n-disparados-en-la-ganader%C3%ADa/ar-AA2kf1iw",
+      "medio": "Okdiario on MSN",
+      "fecha": "2026-12-23T20:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bUZTjMJlQyz4Ws8oQWSggA&pid=News",
+      "tema": "Pastos"
+    },
+    {
       "titulo": "De 10 a 15 potreros y 100 litros diarios: así funciona El Progreso",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnVJd0RjRTIzSEFFem16YUx0Y3VSX2oxcENHdlhBWXduSFVsb3Zab25hMnRZNVg0OFJMdUx5NUNRUlotUDQ0Q1J5NEdfZmhqNUNidzJnS1VfeFhIeThmZUdOLXJuT1BXbGFYa3lHVG9JLVktdVNyYzFNTWFuLVRQM0I1bnVDUFhJZXU4ekktRTFFcURUSG1KOEEzQVdsQl9CTkVoa1FxdC1yUnc?oc=5",
@@ -416,8 +434,7 @@
       "medio": "Diario Lechero",
       "fecha": "2026-12-23T15:09:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "La Navidad empieza en el ordeño",
@@ -426,8 +443,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T14:35:22.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
@@ -767,7 +783,7 @@
       "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "agronegocios",
+      "medio": "Agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima"
@@ -825,24 +841,6 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVRfc0ZzdmpqTnU2MTVSUkVsU3U4U2wyRnF2VTBtSmF5MW8xQzdzRmFhR1U1SGpGUXFELTUzanQwLXlkUnlHUkpKQnRYRlVObm5xYkVBTHdFU0xUU1A3bE56ZEgxbGxKWDktR29VY2JET2tIVk9aVEFYazNUSjFvWHBQWG9uZ240Smtvcm0xRVRsbFRzajEtcQ?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-21T18:07:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Finagro mantiene créditos subsidiados para enfrentar El Niño",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGhYcm9BTEdCZEY1UHJGWEFwQnlLdk14UTBDOUktQlJ0VnlFTEhyOU9fVi1RX0g1aXJhcUJBYUlObzRRdTd4NEk2ZE9kYUVmcE1hSkl2b05rNk1aRWdvTlJzTTZzbDIxdTR3eEtsa215VHlhV3d0UnUtV1JSaTlYMHBubUkzZGdSZ2xSOGJKVngzSzRoUnNCdGFSbGVSYTBZZ1pXbQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-21T18:05:12.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "En seis años triplicaron la producción de leche: así lo lograron",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE4tVXgwWnloeE5kYVh4MVNoYU5faFg0UlhxRXh6TGN2QjVkRUx4OEsxck1uYURianIwX2piYzNqWER0am5zbjEtdkx4dmhEOGFFOTJmV2M2V0xnMkF1V3VCWFItSXFWNklpX1BGNHdzaElPT3hpZGJEYUFWa3RtVV9hcUJXSC1temRlZVZYT2Z5NmVsSnBoai05OE04MXU3QktFQkxrMG8?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-21T18:01:16.000Z",
       "imagen": "",
       "tema": "Ganadería"
     }
