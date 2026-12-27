@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-27T16:26:41.783Z",
+  "actualizado": "2026-12-27T20:51:46.967Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Eliminación de contingentes de leche: Gobierno cuestiona preparación del sector ganadero ante el TLC con EE. UU.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObHVxQmdtVE90aGZuRDRBazVkckZjRkVMc2FnTUZJdmRiYjV5WldaUng1T1lyWkNDVkphOXFIUXJ5ZHdBNENLVl9xWTJzbWhrTlIzRFVUZk9MUmhXTDZIZGpiUEwxb1pNZ2x2WnBBelM1MU9tNXMwaEtKakYwaHh6SE9tbnZHNUV2YkVvZVFpNmExdHRua19rSm1meTlDSFRJa25MRlRZZ28zcm44cS10dnVka18tRGJ6RW9wdE43N0U0ajhjd3d4Z21DUEJPNnNBN1FEYjdrRjhlZnFyb2dNUWhOMzM2RjdGQ05vVNIB8gFBVV95cUxPYUVqNFkyWDJrSmlxSlZwVzlsLWp6ckdISWlwcm5rTnFsMHRtVTVqal9MaWxKWWxzM1JKTkJQQUlwcVV0aWdrOGc3dU9OMDRMZlRDa0NVWHhpRU1EdWFXdnNGeHJFazRkUXplOV9fdWdNQjcydVdBcEY2Tm5zQmNSbkFOQlhzQ2tJSUJGRFhUVDZNSlhvUUV5X0txcFcyaE5CNVNyRHd6OFB0Zlo4MFVndjBXUnpjZ2xtVmtRWWZTQTJFdGNlS1AwYjk5UjByNGFidUF3dFF5WEhSdU5nRXRFZDJvMnNtdnBvMm1tdmtPSnN4dw?oc=5",
+      "medio": "Portafolio.co",
+      "fecha": "2026-12-27T16:25:01.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Alimentos que más subirían de precio en Colombia en 2027: algunos aumentarían hasta 16 %",
       "resumen": "",
@@ -212,6 +222,16 @@
       "fecha": "2026-12-24T21:11:34.000Z",
       "imagen": "",
       "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Bogotá registra una de las temperaturas más altas en su historia, según el Ideam",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZy1WSWxWV1NoTVhzRzJCTXNPalpRZ3BaNm5kMGNDV2t2ekZOLTJreGRaMEhDemU3c3E3bi1Ja2dQTXg1YnNoVkROdG84YmVoeDgxUFRDSUdIMmtUMzNvNG9vTUF6UnBpV0hYMVNZTnpWNUZqYVFXaC1WUWZtTW8yYXpCb2N6VkJUdTRkMUQ2WlhvRU1pMFJxaTVadllERFlJSVJfeVJLUC1FbEFPT2tYUlJ3S1h0X2hJcHF5TmNvT0lSMGfSAcMBQVVfeXFMT1VjNlJRYW9xb2p1Q1VySUNEZ1I2UW9kMmMxNFpkVG1xQTBLdk5ROC11Z3VqZ2Q1TkpNUXhuUGVSa0JhMjRpM0xsY2M5eUdpMU9yMGI0cXFFZ0RuOVRvRUExV2JzRmJYOHd6aEM1TW9CUGU2NF81WE9VdEs1UEhIOWZGS05aWlFKSkUyRldQSHBZWEJ3cE9pOWhObU5ZdFlVUVdVdlBnbHZ0cm1xcXVVbFpFY0NMdVdPd0VCM0d6TVdyNEl3?oc=5",
+      "medio": "Agronegocios",
+      "fecha": "2026-12-24T19:02:18.000Z",
+      "imagen": "",
+      "tema": "Clima",
       "sinFoto": true
     },
     {
@@ -500,8 +520,7 @@
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-23T17:40:26.000Z",
       "imagen": "",
-      "tema": "Clima",
-      "sinFoto": true
+      "tema": "Clima"
     },
     {
       "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
@@ -510,8 +529,7 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-23T17:05:50.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Uruguay registró un récord de consumo de carne en 2026, con 104 kilos por persona",
@@ -830,24 +848,6 @@
       "fecha": "2026-12-22T12:46:24.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Ganaderos cumplieron con la vacunación contra la fiebre aftosa",
-      "resumen": "Con este segundo ciclo, Fedegan- Fondo Nacional del Ganado logran otra cobertura para que el país siga certificado como libre de la enfermedad ...",
-      "link": "https://www.contextoganadero.com/articulo/ganaderos-cumplieron-con-la-vacunacion-contra-la-fiebre-aftosa",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-22T12:40:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ApjNfe5-OUyxNQMiSqWbpw&pid=News",
-      "tema": "Vacunación"
-    },
-    {
-      "titulo": "Estos fenómenos climáticos pusieron a prueba a la ganadería en 2026",
-      "resumen": "En 2026, la ganadería colombiana afrontó inundaciones por frentes fríos y la sequía de El Niño, mostrando resiliencia en el manejo del hato.",
-      "link": "https://www.contextoganadero.com/articulo/estos-fenomenos-climaticos-pusieron-a-prueba-a-la-ganaderia-en-2026",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-22T12:31:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ZZbR61vZIQEBwNzOMdT3ag&pid=News",
-      "tema": "Fedegán"
     }
   ]
 }
