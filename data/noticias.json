@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-26T22:34:31.221Z",
+  "actualizado": "2026-12-27T02:10:07.839Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Cae precio de vaca y toro; diciembre no pintó a favor de la ganadería en Sinaloa",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFBrN08ybWoxSnVXRjROWHhTbTdhSkZ5ZGZhWjdXTFFRU0FlY0w3Y3dfbi05ZTV3R01LME9UX2U5a0hTbHQ0V3NIS3BKSF9XcnpBWGpJZWdMbTlDcXBMVGphVC1PSkRhSFFzMTZWUUVGRUNMd0d2NmFleUk3d1pWSnFfZkRERFdzV29ueEZ5al91RFdad0hOeDVQYlA4N1dDbXNTZjZSR0VBcHg1MTRkT0pJQUZmMURfRFgxZQ?oc=5",
+      "medio": "Los Noticieristas",
+      "fecha": "2026-12-27T02:01:25.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "El ganado sonorense de exportación se vendió en 2026 a 4 dólares por libra, un precio récord según la Unión Ganadera",
       "resumen": "",
@@ -43,15 +53,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Ganadería regenerativa: 5 claves para transformar el campo",
-      "resumen": "La ganadería regenerativa llegará a todo el país, pero su implementación plantea grandes desafíos. La formación de técnicos, el acompañamiento a los productores, la medición de resultados y una financ ...",
-      "link": "https://www.vanguardia.com/economia/agro/2026/12/26/ganaderia-regenerativa-cinco-claves-para-transformar-el-campo/",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-25T16:01:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.C5iqUlHEo38Rvilqnc79Ug&pid=News",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "Frigopotrero, el negocio de la ilegalidad",
       "resumen": "En mis épocas de asesor del Fondo de Estabilización de Precios para el Fomento de la Exportación de Carne, Leche y sus Derivados, FEP, escuchaba con frecue ...",
       "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363913-frigopotrero-el-negocio-de-la-ilegalidad",
@@ -59,6 +60,15 @@
       "fecha": "2026-12-25T16:01:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.uw7bUxqCaUHUGa901poVVg&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Ganadería regenerativa: 5 claves para transformar el campo",
+      "resumen": "La ganadería regenerativa llegará a todo el país, pero su implementación plantea grandes desafíos. La formación de técnicos, el acompañamiento a los productores, la medición de resultados y una financ ...",
+      "link": "https://www.vanguardia.com/economia/agro/2026/12/26/ganaderia-regenerativa-cinco-claves-para-transformar-el-campo/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-25T16:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.C5iqUlHEo38Rvilqnc79Ug&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
@@ -296,7 +306,7 @@
       "medio": "El Espectador",
       "fecha": "2026-12-24T05:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.UESPkkkpUcWqLOFf-wM3_A&pid=News",
-      "tema": "Ganadería"
+      "tema": "Fedegán"
     },
     {
       "titulo": "IDEAM pronostica lluvias en Colombia durante Navidad y temperaturas de hasta 40 grados",
@@ -481,8 +491,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:17:30.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Exaltan mundialmente el programa MENA, Guardianes de Agua y Vida",
@@ -539,6 +548,15 @@
       "tema": "Pastos"
     },
     {
+      "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
+      "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/ganaderos-deber%C3%A1n-identificar-individualmente-a-sus-bovinos-y-b%C3%BAfalos-para-movilizarlos/ar-AA2kcQmF",
+      "medio": "Agronegocios.co on MSN",
+      "fecha": "2026-12-23T12:10:02.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
+      "tema": "Sanidad"
+    },
+    {
       "titulo": "Ganaderos deberán identificar de manera individual a sus bovinos y búfalos",
       "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
       "link": "https://www.msn.com/es-co/dinero/general/ganaderos-deber%C3%A1n-identificar-de-manera-individual-a-sus-bovinos-y-b%C3%BAfalos/ar-AA2kcQmF",
@@ -591,15 +609,6 @@
       "fecha": "2026-12-23T08:00:00.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
-      "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/ganaderos-deber%C3%A1n-identificar-individualmente-a-sus-bovinos-y-b%C3%BAfalos-para-movilizarlos/ar-AA2kcQmF",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-23T06:10:32.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
-      "tema": "Sanidad"
     },
     {
       "titulo": "Navidad se acerca y el clima tendrá sorpresas: Ideam advierte lluvias en varias regiones de Colombia",
@@ -831,19 +840,10 @@
       "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "agronegocios",
+      "medio": "Agronegocios",
       "fecha": "2026-12-21T21:58:36.000Z",
       "imagen": "",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Ganaderos de Satevó podrían requerir alimento complementario en 2027 ante falta de forraje",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaUF0RU5td1h4cW9ZUHl2TFpnOU11VzZiX0daZ0pNSTQ5bGM1WGd5Vi1fMnJRN3VtTUJwQUJkWDJOZXpZbmlPRWRJVnpNUHYxT1lwUGkxZWgwTjZHd2d5N29pd25OQ1NQdzNUYmtSRXlKUG56VzNvRWh4SVh0b3FnOHgtbjBNQVZoQnpnbXphYWw5MzlfQXRSR0RjMURqUjhQWkEtUHVJZU5HZlo5T1E0VFJWNXZBZ0J4ckdjT3JlV2dCdE4tU0FoSHJEOUdSUENaU1ZSWg?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-21T19:32:39.000Z",
-      "imagen": "",
-      "tema": "Pastos"
     }
   ]
 }
