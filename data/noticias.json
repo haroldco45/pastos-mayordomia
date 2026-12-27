@@ -1,7 +1,36 @@
 {
-  "actualizado": "2026-12-27T09:07:59.480Z",
+  "actualizado": "2026-12-27T16:26:41.783Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Alimentos que más subirían de precio en Colombia en 2027: algunos aumentarían hasta 16 %",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXZTOV9Wb19JV3NNaklOSDJUZEpMS0lCOWU0Tmp3OWE1VURJSmxLalg3S1pwNF9OUXpuaHJPUE9KOHZVbXBQXzczQkd5Uk5EaDQzcm1JR0J3Mm8xMV9PeGxsb2U2d2kySnlxLW11a2RGbXloaDlpVzdvc3ZMU2pjaHFvdUVnejRZMmtxaGk2Q1BCdHk2LVBhcUlmeHJUWDN4WUgtakhGRUM5OURiZEZN0gG0AUFVX3lxTFBneHdyQm5SQTJzeE5oUTkyNFk0VjFUNW5LQzNPaG04aUlkSmpzNWtvWEdJemFNeEZpMW1UNXlPMmF4Q1pGTW9vZmMwczhpbWtQMDJTMGdwUmpPU0JBUWhVaEoyZFRVQXhNMmxtSUJmZkJiWEVTMUZoNkFnOTBMYkFxamVUdFhEaUs5VXJfZUI1TDBnSTJ5T2xzbEl3VHFXZE14U21XSXduXzdZUEt5c0JHVlhJNQ?oc=5",
+      "medio": "Pulzo",
+      "fecha": "2026-12-27T13:02:40.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "La Federación Agraria advierte por la creciente desaparición de pequeños y medianos tambos en Entre Ríos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2VyMGdPaUpJT2xSeElYNTZpOUUydHRvblFFRFpuMUJNSlRRdUM5QVh6OWRLdVQwT0lFLUE1bHhJZ3pUalVxSi16LU9PMUtRdUMxblJCa1BmZm5UeE1NN1BXcEg1VzJmaHpuQWVUYzN3aUs1RlE0eHMxcTZldDhJSjNPNm9TQXU1VDdkaFBDMGJOUjFfSGpQTFdjYmszendxRFUwLWlyTzN5Y29ISjBiMHpKYjZQNUZqaFB1VUVXakxkSVRDV2V5MWk2MHNiZkdNcC1jeA?oc=5",
+      "medio": "Despertar Entrerriano",
+      "fecha": "2026-12-27T11:42:35.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Estos son los alimentos en Colombia que más subirían de precio el año entrante",
+      "resumen": "El precio de los alimentos en Colombia para el 2027 estará condicionado por la fuerte ola de calor ...",
+      "link": "https://www.msn.com/es-co/dinero/general/estos-son-los-alimentos-en-colombia-que-m%C3%A1s-subir%C3%ADan-de-precio-el-a%C3%B1o-entrante/ar-AA2kpp9y",
+      "medio": "Valora Analitik on MSN",
+      "fecha": "2026-12-27T03:30:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.YM5FQDTfBJS17tBr6abUzQ&pid=News",
+      "tema": "Leche"
+    },
     {
       "titulo": "Cae precio de vaca y toro; diciembre no pintó a favor de la ganadería en Sinaloa",
       "resumen": "",
@@ -256,15 +285,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "¿Lloverá en Navidad? Ideam revela las zonas de Colombia con fuertes lluvias y calor de hasta 40 °C",
-      "resumen": "Así lo informó el Instituto de Hidrología, Meteorología y Estudios Ambientales.",
-      "link": "https://www.msn.com/es-co/noticias/otras/llover%C3%A1-en-navidad-ideam-revela-las-zonas-de-colombia-con-fuertes-lluvias-y-calor-de-hasta-40-c/ar-AA2kgLmD",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-24T13:03:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.to8yYQnbKDNIYxYuDXFRXg&pid=News",
-      "tema": "Clima"
-    },
-    {
       "titulo": "Ganadería en la Navidad: leche y carne en la cena",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG40QWQ0Sm41UldDb2psYklXTXhuWXdLb0h0OVFSdU9xdWtJcWZQQTJYUjZ1aDhfQjZVOU1YRXlsWDU2YXRaYjVDMGY0c1NkTUdDSEU1dGdPQWpWMGdRWUZZc0VPTmpoSk1YMy1SSElkSTg2Q1RZNGRhZlUySklOMzBOd1ZpWW53WHU5VUdBUWIxZHBRRjFyaFhwQmtBZl91TDVPUkY1NXo?oc=5",
@@ -358,6 +378,15 @@
       "imagen": "",
       "tema": "Leche",
       "sinFoto": true
+    },
+    {
+      "titulo": "¿Lloverá en Navidad? Ideam revela las zonas de Colombia con fuertes lluvias y calor de hasta 40 °C",
+      "resumen": "Así lo informó el Instituto de Hidrología, Meteorología y Estudios Ambientales.",
+      "link": "https://www.msn.com/es-co/noticias/otras/llover%C3%A1-en-navidad-ideam-revela-las-zonas-de-colombia-con-fuertes-lluvias-y-calor-de-hasta-40-c/ar-AA2kgLmD",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-24T05:34:10.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.to8yYQnbKDNIYxYuDXFRXg&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Nuevo presidente de Fedegán advierte de los retos y alertas que enfrenta la ganadería",
@@ -471,7 +500,8 @@
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-23T17:40:26.000Z",
       "imagen": "",
-      "tema": "Clima"
+      "tema": "Clima",
+      "sinFoto": true
     },
     {
       "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
@@ -480,7 +510,8 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-23T17:05:50.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "Uruguay registró un récord de consumo de carne en 2026, con 104 kilos por persona",
@@ -582,15 +613,6 @@
       "fecha": "2026-12-23T14:35:10.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
-      "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
-      "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
-      "medio": "El Universal",
-      "fecha": "2026-12-23T14:09:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VmAtNCP061TYZA0gYaxtcQ&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y recomienda tomar precauciones",
@@ -711,6 +733,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Estas son las metas del nuevo presidente ejecutivo de Fedegán, Augusto Beltrán Segrera",
+      "resumen": "El recién nombrado presidente ejecutivo de Fedegán, el cartagenero Augusto Beltrán Segrera, quien sucederá en el cargo a José Félix Lafaurie, reveló las metas del gremio ganadero en materia de producc ...",
+      "link": "https://www.eluniversal.com.co/economica/2026/12/22/estas-son-las-metas-del-nuevo-presidente-ejecutivo-de-fedegan-augusto-beltran-segrera/",
+      "medio": "El Universal",
+      "fecha": "2026-12-22T19:09:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VmAtNCP061TYZA0gYaxtcQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Gustavo Petro anticipó un paro nacional en 2027 tras críticas al acuerdo comercial con Estados Unidos: “Estúpido el país que entrega su producción de proteínas”",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPYXRrQnE4a0hOSWtrbGl6MXlVaGtzYlh4N19CeEtlOHA3QkJPN2ZSQmNMbVBlTnFWTWEyZ2NnOXF3d1pYazY5TzRLRnUxY0lvUDI0LWdUWTNGUVdTRW40cGl0NEVQdGk0UWxCZlJSbkI3QnBsYU9RN1JwOURHbXJwQ0VReFQ2aG9qVnRvaXppX2VmdVBrcW9DTGdpeUIxUFZ4RVdEMkRuSnRLWmExRDBSbkRmWk5TRHlYLThwbTdkSDQydmZjMGhYX2I3X1dqQjh6Y2cyZzdaY1Bwd3U3MlhPQmVaanRfTm1rTzRzM1E0a3BVRWdEdTlmaGJQU2hPdnJQQUJtY0RjUElSeF91R3BwOU91bWxwdF9NSy1qNllOWW1DVDZ6Y1hlaHdn0gHEAkFVX3lxTFA3QVRGRVVSOE5reTJLMTNZWUl2a0JVMThNRXBoOE9UYTJoU3dGRl84bDFmZG90U2VmQU5LN3llWkFVVktkN1lORmVUU1VJUDB2XzFpd3BZa3pUWEZJaHdBc3hRQ056WVc5LVRkazB1d3k4aEh3OXhieUVaVWN6MXN6dF9WcXI3VU9iUlBKbjdvbHpXNktHYTd0V2pocWtFVm8xNmw1UkE4MmwwNHpTNFBKWldWLXJLR251SmVaOWozdXBuVU91OEE2STJFMnpScWNRWC1CMEtqZ2REc1Y4VG1ROHc1cExtaWJ4aV92QUQ4czI0UjZnbmt0TFUwOHFuMTdCZWNTa2Q5MFl4OTVsOElrSGNIU1k1enAwdDRIUUNZSnFzZzVWNXpvRk9tRXNld3lfVV9hWmdKWXhUblZZLUE4RDQzbQ?oc=5",
@@ -816,33 +847,6 @@
       "medio": "CONtexto Ganadero",
       "fecha": "2026-12-22T12:31:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ZZbR61vZIQEBwNzOMdT3ag&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Productores agrícolas de México, EU y Chile preparan movilización internacional para marzo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEt5T1NwSEdYNERhdUJPVG1DRE9UdU90SlJSeXdUUHlxLWg0VzBTR21qZlk1Q2xvUkFCaFlaNVVzUDF3czc3dXhCSDhnY2hHbFp2Q21SbmFXU0xHSmJ1ZHFlOFRGYURRM3ZjcTlrcUM0RWY5SHd4ODdDLVJabjBVOW04emVmXzJ3am5qU29qMDJFYVF5Q1R0eVJKRm9VTkNxMkJLSzlxX1RZMWVoaWxOdWlVNm5kRkZhcENmRDlyUS1rVzczTlExczk3dmhIN0ltM1JsUXUtcldSMUxJYUdBckQ1VU1EcWx2bjVKYg?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-22T11:12:26.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Ganado gordo: mercado firme, con mayor dinamismo en las cargas y una leve mejora de los precios.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUlMeVBiNWZzVk81aDM3UXFQVXh2Mi1BSGdqMUM2VlZVZkZxVExCcEJKV3lRa3RSc0kyZnhZZ3dkcEo2NTkxc293b0JqR1Z4b0IxQTIzQ2dtNXlJdDVFWmNRM2V2cGpyQ2lmakdVNTE4dW5zU2N4U1BVcTJEYlphVnVNeHotaFB2c0hkaWs1QUtDQXBPQzd3UGRPdFJhMW9xZzluVWV5QzhRUmgydFZqajFyaF9LMEJPdVY4SkRn?oc=5",
-      "medio": "Todo El Campo",
-      "fecha": "2026-12-22T11:06:12.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "José Félix Lafaurie advierte sobre las desventajas del nuevo acuerdo comercial entre Colombia y Estados Unidos",
-      "resumen": "José Félix Lafaurie, expresidente de Fedegán, advirtió que el nuevo Acuerdo de Comercio Recíproco con Estados Unidos favorece desproporcionadamente a ...",
-      "link": "https://ifmnoticias.com/economicas/jose-felix-lafaurie-advierte-sobre-las-desventajas-del-nuevo-acuerdo-comercial-entre-colombia-y-estados-unidos/",
-      "medio": "ifmnoticias",
-      "fecha": "2026-12-22T07:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.r63ZhXfFGvmhi9ybyFmvzA&pid=News",
       "tema": "Fedegán"
     }
   ]
