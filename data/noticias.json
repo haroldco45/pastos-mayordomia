@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:10:07.839Z",
+  "actualizado": "2026-12-27T09:07:59.480Z",
   "total": 90,
   "noticias": [
     {
@@ -13,6 +13,26 @@
       "sinFoto": true
     },
     {
+      "titulo": "El trabajo de llano: así es un día del llanero entre ganado, café y cantos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCN1FjaEl0dGlOZ1Z4UUFlamdXWTY5dXhVQm9Wa0JlZkpEMUhRcUNOVkptLTU3MFBZeVVIRTVYNThPcmJvUnJvRVdKT1NjaFJJTzh3Y2hQWnN2YTZfSllQRU9Pc2ZfX1N6cE53eFFWNGk1UQ?oc=5",
+      "medio": "Canal Trece",
+      "fecha": "2026-12-27T01:43:35.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "México reduce 29.9% su déficit comercial de carne, pero mantiene alta dependencia de importaciones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXVLVmstN2xOVDVocEpNbWEzYzMyV0xUNjBCUkliWTJzd2wzWDZ2MnVfa0I0X0tSZDNpMW1vMjByRmoyNDRON0ZEY3NXNWhsMG1IRi1ZQlEzLVdjOG53ZU03VFdpMFlhZERzLWJiMnRRVERvT0lxMGs4VXhlemoydFBRM0FCcXhGVi1UWFdNTTZGY3lHaGFsLUZUN0diNmhHTXFQZ0JleEdPeVAtMmJ2UFgwZ1BBQW95WHY2U1ZMNmlZUnM1bER1STU5TUNJM1plV1cyUlRYUHM3VHlIRHlZ?oc=5",
+      "medio": "Debate",
+      "fecha": "2026-12-26T21:05:40.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "El ganado sonorense de exportación se vendió en 2026 a 4 dólares por libra, un precio récord según la Unión Ganadera",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeTBaT3FFaXkwMGkzTGJwaEp5RHp5alZaQXdpNnd5U2wxU0J3bGZsSkMtN1NzdDZhM3VIUDhQcEpLZUJLV0NxX19Ka3A5QUNrRHFPOGRSZDcwLXJTLV9vdGdsTjI1OXJqOS1kaGpSVTl5RnhMUnpva0ZCU2hmdGdmcWt5VVVKVGJiTVZjZC1fYjhndUltakVCdFFIVFBHaFhrUVlOemE2OFNnM0tMdjlpeG5PaEdqcnJEdGIzcnNLUHFVYy0zTHAwZE9faVBqcnRYQ3ZMeEtMR3VhdFV5cEJHYkVJb1RvOC1CUkVuWElGQTAzZHo3RjNuWXZrUS1IMEnSAZoCQVVfeXFMUFpfZ296N1k3WEd3NUJyQmV4a0NrUXJlTU5oYktXRy03RThsaVhmTkV1b28tc250VkFaanVOTU1MUnhpYzhpYld0T1BGalJEbEJiaGNZeUNKSjRzdURnVTIyT3pOTUJqRS1kMEt6YUtpVElrNngyYnBfWmw3VDB5TjhCQ0Npak1fcjZ6SUdMSXlyc0hfNmJtT0hnakU4LUlfVHEwODRRRmM3bzhhZUhENU54ckpRblVXcEM2VkdZWDdiNjVhbHphNTBEbXAyaTd6QzdoM0xFLVJpRWJzcmtPZDdLMFhYMmFURUlsV2gyTGZjcFZ3c195UHg0cHBWZU9hM2gtSU10b3BxWmtRYlVKdlo1MFY3X05aaDln?oc=5",
@@ -21,6 +41,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "La gratitud de lo construido",
+      "resumen": "La semana pasada recibí uno de los más hermosos regalos de Navidad. Por iniciativa de mis compañeros de Fedegán y del Fondo Nacional del Ganado y el FEP, e ...",
+      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363939-la-gratitud-de-lo-construido",
+      "medio": "EL INFORMADOR",
+      "fecha": "2026-12-26T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Ganadería regenerativa en Colombia: cinco claves para transformar el campo y enfrentar sus desafíos",
@@ -117,6 +146,26 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Aguazul, Casanare: tierra de arroz, petróleo, naturaleza y t",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2EtRG9VYTM3dzZrcUFFOW9pUUJFaHRqMjdhdGw4bXQwZldsdm5Pc1phb2M4LUhUYUhkenYtTDlFbW9EUUtLTHpTWWI0Wml6STdmVE1kUG9Nc2NSU2ZkckdpS250QUhOdEw1aklyUWxTUXhKcTI4UG0xM0s1RnVuUkNKSHpTM2ZaOGhmUFl4WTRuaG5iYlZaX1dJZEctTm1iWWlMejVSeG1hRUVn?oc=5",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-25T00:35:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El municipio del Meta que se destaca por su actividad ganadera y su diversidad de festividades",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQVFkLTZOR1hObDl2Vkd0Ympkc0l1dHRqeWoydkFjWUgybVcwSzVqX0c5b0d4RklaNVpuTTNMaDhBTEoxUm9BSnpXWFA0NTMxRDVQXzJVdnFlTHBzTkF6bXRTeTdwSEtLbTJPaThReG02MzBLMG1obEZYcXh0ZUhsVS1pSThOYkd6OGY5c2RXd2NFUlhjWDBLbUVkWnNrUW5pdkdvTnVuT3NMMEp3czdnVFpMaHNlMXhCMHB1VlpYWFRuTlF2amFtQkljZmw2X19DajFNMVVlMTdsZw?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-24T23:50:28.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
       "titulo": "El Niño: Agro Rural entrega 281 toneladas de alimento para ganado a productores de Puno",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSU5hYXBMZnJZUGRRNFphcHhfenppUDFiaHVUcTVreTdCNlB0Mmp4NGtqUERSVENGVE9YWHdteDdmNU5MTFA2Q29odkF3enVfa2FPcmFKaGFBNEgxMWZKd3pJcWJJYjNSRzQtdU45YnpyX3lxWm9sUVl0VzlPYzcwZExBMHZvRENPYjZia2JMckFoT1U1OW9nNXZuM3o2SGQ0N1BUTkJNc19jaUU3TElZZ1NxbEZJZEpRNXJXaS05V1NaN2gyY3c?oc=5",
@@ -177,20 +226,21 @@
       "sinFoto": true
     },
     {
-      "titulo": "La gratitud de lo construido",
-      "resumen": "Balance de gratitud tras 22 años de trabajo en Fedegán, destacando el valor del equipo humano y los retos superados por la ganadería colombiana.",
-      "link": "https://www.contextoganadero.com/columna/la-gratitud-de-lo-construido",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-24T15:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.pJCHPsjY65-6s1fFCYOlhg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
       "titulo": "Potencial del modelo OMEC de Tauramena ilusiona a la ganadería",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkJUQUFfTTBCQUF3dW9yYnp2b3VFbFhtd0RtcHNBblVpTVQ2di1MV1gybzZTZDBYRHp4cnZYNF9vcE9KTVhnRTBsdmEwbEg5NF9aVnF6MmQ0bVM2ZE4zb2E1aks2RndBbUVISmx0ak5idlJXUGw5QmRWd0d1TnBSbDMxbVJMTVZkWC1lOEcwbUZWSFg4WGhPV19QRE1YMnhHS1hwTnRVZw?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-24T14:13:19.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Bolivia exporta 375 embriones bovinos a Guatemala y apunta a nuevos mercados en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSV9VZlhyMWFSdG1uTnlVbWNMOVN2cVFnM2hTRk82aWNDUUNubHg0V0FMZEJtaEltLW1VYkM0VmtZLTl3SDBTQnNneThiN0VvNTAwUEt3ejJXM0hLUEdReXlhSENhTlpVbk9DSDNGZEptZHY2dm5YVHFwbmFqcklVQ2VPT24xVEZBSzB2aHBBajRjOUd2YnQtTkp0MnZDRXFudDZTT29lM3REaXdN?oc=5",
+      "medio": "eju.tv",
+      "fecha": "2026-12-24T14:05:02.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -281,6 +331,16 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Huila enfrenta temperaturas extremas y crece la preocupación por el agua",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUN6QWNMX3pCdEJqWG1RN3FxTmJsU2RtOHk4YUFNM2hqTWQ2Zms2QmFrUW5GTFEtVEN6N3NZenRoWWk4dExGbGRQMDMwYlh0UWo3eXIwcXdHQkJKaFFtSGs3Si1RSk5NbmpYcUJ6Y2hTY2VLUzhBWHdMSS15c29JZWNJUTA0T1JaeFBENmRTLUI5TUVkMVp2QklEXzhjTEpQamc?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-24T08:24:01.000Z",
+      "imagen": "",
+      "tema": "Clima",
+      "sinFoto": true
+    },
+    {
       "titulo": "¿Cuál será el clima en Navidad 2026?: IDEAM revela el pronóstico del clima en Colombia del 24 al 27 de diciembre",
       "resumen": "¿Lloverá en Navidad? El Ideam publicó el pronóstico del clima en Colombia del 24 al 27 de diciembre del 2026. Conoce las regiones afectadas. Ver más.",
       "link": "https://newsroom.rcnradio.com/colombia/cual-sera-el-clima-en-navidad-2026-ideam-revela-el-pronostico-del-clima-en-colombia-del-24-al-27-de-diciembre",
@@ -331,7 +391,7 @@
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUtodGpuUE5jLUdnV0tTSFByY21yczhPSEEzbGdkVEp3cVNYSS1ad3JtMjJpRElZOTNrclU1c1VKMVBRY3lNcFl2SUFrdnBNQkhfM3daVzl6bEZuRnhfcFNtT3lPdDd0UXFUUDZtZGhranhQS3lfeTNvb2s5cVdRSFZOdk8tNXdtVk16cXJDOWllQdIBhgFBVV95cUxQWUFaNDRUYkNVODJVYUt3cVBSQ2dZNHlnWDJuSF8wYjNGTzJtdHZuYTY3TC12ZlhzUV80V2ZGSF9lc0pGbzNLbWFkWjFHOExxRDlVRnpIc0lwLTAzcWVGY2xuLUxmRm1KRVRRZjBKdEU1WDlsRU9nUllqTTI3MGc0UnFSZVc1UQ?oc=5",
       "medio": "eltiempomx.com",
-      "fecha": "2026-12-23T22:10:06.000Z",
+      "fecha": "2026-12-23T22:04:32.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -411,8 +471,7 @@
       "medio": "CAMBIO Colombia",
       "fecha": "2026-12-23T17:40:26.000Z",
       "imagen": "",
-      "tema": "Clima",
-      "sinFoto": true
+      "tema": "Clima"
     },
     {
       "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
@@ -421,8 +480,7 @@
       "medio": "El Sol de México",
       "fecha": "2026-12-23T17:05:50.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Uruguay registró un récord de consumo de carne en 2026, con 104 kilos por persona",
@@ -431,8 +489,7 @@
       "medio": "Uruguay Informe",
       "fecha": "2026-12-23T16:38:15.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Relación flaco-gordo saltó a 1,45 y es la más alta desde 2023",
@@ -451,8 +508,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:41:18.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Por qué no preñan sus vacas? Videoseminario da soluciones",
@@ -471,8 +527,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:33:55.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Sabe cuál es el departamento que lidera el inventario bovino?",
@@ -481,8 +536,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T15:32:50.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Más de 1.500 bovinos se tomarán Expomaloca 2027",
@@ -517,6 +571,15 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMVpSVDdZdUJjZlVyUDY1YkpsNzdNeWNBUGNESERlNkxGQ0U2YXhXRUcxVEVPQVcyNzFSUkpHSW9LMmk5YzdtcEF2cWdkOHhyM0dqWEVheXNGVkg3MzJvNkNOV25OQTViSkEwa213Z2U0NjRtam13M3RVS1c?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T14:35:22.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Dos asociaciones ganaderas del Huila reciben tractores para mejorar la producción de alimento",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTThDbnZVd21jZ1R1VEJVbjhjR0p3dzZ4b2had1pYUS1aQ3RoSmkxdTBNZE85WmlrUjROTGczdmZaX01sb3RXcS1YOUV3QW9PcXNJZWRrY3pGUmhHdkpDVlhUNERFNFNFUEJQZ2pESTdLNGc2eTdkS2c4NXpaa1FvR3BKT29MTTU4UkRUbTc5bG9QRUd4N0VaWmtTbzNldkhFVTZBTVoxcTNtYVdUamVQRkUyWXQ0R0JrOUZWMGMxamdQOVJUM0Vn0gHbAUFVX3lxTFAyWUxVTXVVTjM4Tjg5dlNSZHZmZ096LXNueWpQdENlNWRKbHVqVzE1QUlqd1pabklmaWhUYTdZTDRuLUZjeTdHYmQ5dWVUUi1MRzA3NHhWdVp3Qjg4UmlTVW5fTTljdXBReVBNdnJPc3ZhOUp1c3RXZ25vTVVjSDRtaXZFYzNCTURSY01zYllXZ3FITWRfRFo3ZWNDQ0h2cEcxazlCN0FTQ2phWFY3eG1FWWJ6WV9xNjZjSl9CSGphWTlycThmN2JnRzVuMTI4dk1ENm55cjdKd2VHMA?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-23T14:35:10.000Z",
       "imagen": "",
       "tema": "Ganadería"
     },
@@ -648,6 +711,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "Gustavo Petro anticipó un paro nacional en 2027 tras críticas al acuerdo comercial con Estados Unidos: “Estúpido el país que entrega su producción de proteínas”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPYXRrQnE4a0hOSWtrbGl6MXlVaGtzYlh4N19CeEtlOHA3QkJPN2ZSQmNMbVBlTnFWTWEyZ2NnOXF3d1pYazY5TzRLRnUxY0lvUDI0LWdUWTNGUVdTRW40cGl0NEVQdGk0UWxCZlJSbkI3QnBsYU9RN1JwOURHbXJwQ0VReFQ2aG9qVnRvaXppX2VmdVBrcW9DTGdpeUIxUFZ4RVdEMkRuSnRLWmExRDBSbkRmWk5TRHlYLThwbTdkSDQydmZjMGhYX2I3X1dqQjh6Y2cyZzdaY1Bwd3U3MlhPQmVaanRfTm1rTzRzM1E0a3BVRWdEdTlmaGJQU2hPdnJQQUJtY0RjUElSeF91R3BwOU91bWxwdF9NSy1qNllOWW1DVDZ6Y1hlaHdn0gHEAkFVX3lxTFA3QVRGRVVSOE5reTJLMTNZWUl2a0JVMThNRXBoOE9UYTJoU3dGRl84bDFmZG90U2VmQU5LN3llWkFVVktkN1lORmVUU1VJUDB2XzFpd3BZa3pUWEZJaHdBc3hRQ056WVc5LVRkazB1d3k4aEh3OXhieUVaVWN6MXN6dF9WcXI3VU9iUlBKbjdvbHpXNktHYTd0V2pocWtFVm8xNmw1UkE4MmwwNHpTNFBKWldWLXJLR251SmVaOWozdXBuVU91OEE2STJFMnpScWNRWC1CMEtqZ2REc1Y4VG1ROHc1cExtaWJ4aV92QUQ4czI0UjZnbmt0TFUwOHFuMTdCZWNTa2Q5MFl4OTVsOElrSGNIU1k1enAwdDRIUUNZSnFzZzVWNXpvRk9tRXNld3lfVV9hWmdKWXhUblZZLUE4RDQzbQ?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-22T18:41:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Se encienden alarmas en el sur del Atlántico por descenso del río Magdalena y del embalse del Guájaro: pescadores y ganaderos reportan afectaciones",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWHZwcEFYc0xrVGxReUtWclRPcl8ydGl2dDNVMDUzd2RHYk5KckpDTGFjQTM2ZWxMUjJHbThYOE0yX182Y3hWcDhveU82TUxvUXlaNlZqVE1EZWg4bFBPc0ZySU9oVXd5R19DTWxjejhreXYzUzFmeXItbmZTQkF5ZkZ2R0xuVjEyYWRWbTJvbWplbmpmbFpPUDhYYjJfY09BTmk1MmZ2RzBEVFBJOHI2TkNTRE0yM0Z6YjlKblgzTGpTSEIwQVpFaGRlTWpyQUdKalhFTzd3dmJLdF9EbEV3Wm01U240aE1VNm44MU5abklhTllIX2FvR1N0dHVpd1ZsNGpGZ2RQRVd1bmxSVWc1bWlDeWswSlN5QnE0cm1adXk3cGJveS1HeNIBrgJBVV95cUxOOUs1ekV3Nkh0NFNRREEtSkJ3TFljaVJsemZWcWhGNW9aRUwtSTdFYWpQZkp6V3hBcFBzeklCSUdFSTRzbk1hQjY3MU9fdUxaWWtMMmZxMXNfd3JMbHU3bEVITF83eHFEYmptNUQ0RDloNkFOQTdDbEhBeE5IVjAxNi1WX0FDTTI0ckl4VDZZbzltRHVaYTVIZFRoUXBxSF9BSWdKSlZiS2dSbVloSjJkbzBoeE5ld0lBcWR1cEVnQ3lQMWVnTjZwSmFkV0pVYnR0UzlWT1ZkRkZsa2dhYVp4T3RVcHY2dWRBMzNHS0ZlZzJSejZmbm9qTk9qVllKNG9TTVZfVUZKOUk5VDJtdUl3QnJJaXBIYnpUZzdNNW5JMjN5OHpoQmRneE5kU0w0dw?oc=5",
@@ -772,78 +844,6 @@
       "fecha": "2026-12-22T07:46:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.r63ZhXfFGvmhi9ybyFmvzA&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Río Magdalena ha bajado 67 centímetros en 8 días: estas son las zonas más afectadas",
-      "resumen": "El río Magdalena registra un descenso sostenido en sus niveles debido a la falta de lluvias asociada a las condiciones del fenómeno de El Niño.En apenas ocho días, el caudal perdió 67 centímetros en l ...",
-      "link": "https://www.msn.com/es-co/noticias/other/r%C3%ADo-magdalena-ha-bajado-67-cent%C3%ADmetros-en-8-d%C3%ADas-estas-son-las-zonas-m%C3%A1s-afectadas/ar-AA2k8FTP",
-      "medio": "El Colombiano on MSN",
-      "fecha": "2026-12-22T05:57:52.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.frtVkHut7R5CW2NUfrmvJQ&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "En ochos días, niveles del río Magdalena han bajado casi un metro",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMExvZGR3YXB5UzJCcDlSbkYtaDJVNExZMkFXT09Zd3lZQW93VXFQTExYUVRZNWxBZFdza1ZCcnBJM01mOUhKT1h2ODYxc0VVSDhaalNINlFLb1hQcmdrR0xJcDlBd1A5blhMVm5SRWZUcXpCWUNRemVOVW5MV0x4ZkpnYllCQWtUdnZSbDl4Uk5LYzhwYko2dmxxVUpoNFRfcEotU1pjZmFERUVEZWdvN9IBywFBVV95cUxPUWxBeUJHdzVneC04SXRWWGJnUjJsNEVEMXBPalBFczhMa05iSm9wa01iekFGaHRvQWdzaUJDS3lhT1lOTnNlWlBSNmQ0TWZHcmVoTjdWM1IyVkp5VlpwVjl0T1JQXzFDMTRrT2UxblRGWDFKZXd6X3VBX0pZcldyNUJGNTVHbVJXYWt0VWhxb0tDNjR0d21QbEYzY3lCMVFxM2FZUWNqdmtuX3ZaX25ET2JoNjhLcHR5ZEJ0VlVMcjJTYzFZbzFFXzZZMA?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-22T05:00:00.000Z",
-      "imagen": "",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Lafaurie cuestiona el acuerdo comercial entre Colombia y Estados Unidos: 'Beneficia más a ellos que a nosotros'",
-      "resumen": "El exdirigente gremial se refirió a los beneficios que recibirían los exportadores estadounidenses.",
-      "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/lafaurie-cuestiona-el-acuerdo-comercial-entre-colombia-y-estados-unidos-beneficia-m%C3%A1s-a-ellos-que-a-nosotros/ar-AA2k7kt1",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-22T04:09:27.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.1C0AMmJOyw31VWgRfkU0lw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Le espera un día de sol o de lluvia? Así es el pronóstico del tiempo en Colombia según el Ideam",
-      "resumen": "Aunque buena parte del norte y centro del país tendrá tiempo seco, el panorama será diferente en el Pacífico y la Amazonía, donde se esperan precipitaciones de consideración.",
-      "link": "https://www.semana.com/nacion/articulo/le-espera-un-dia-de-sol-o-de-lluvia-asi-sera-el-pronostico-del-tiempo-en-colombia-segun-el-ideam/202615/",
-      "medio": "Semana",
-      "fecha": "2026-12-22T03:51:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.lKa498dzko5zWgX60oHXuA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Vuelven a subir los precios en el mercado del gordo, con la mirada puesta en las medidas sindicales",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0tSb3lfTUZHQmlkRmZzUzdfV05MU09ZNkpHcjVFeXlDNWF1WGlTMHdjYUJ5V1Y1aHQ5ZXhpMW1HVWRfOFRid0g0bUx4WjlsRTdaUm4wcExTSnlNYUQzQm0zZTM0Tzd3OVRSLW5jaU9Kcmw0U2xsUVhwOEpSOExOYWNtbl9tMnlPVjUwUk1lTkFFOHBmaTRLMHEwV0lXZVo1eVJ1N1lRVS1EZExtdjR2RmhIUXZrdUpEemgtU21hZ0JCNDRIN1FVeA?oc=5",
-      "medio": "Blasina y Asociados",
-      "fecha": "2026-12-21T23:51:09.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Ganaderos de Sonora buscarán recuperar el hato en 2027 luego de una caída de entre 30% y 40%",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLWVyTHA2a0hMTE1ySDNPaXlMck5VZ1JLZ2lubEh4VjhMR2loejM3b3pPSnRWVjV4dlJmZmQ2dDdzUnVONUFOVXJFTkVObUhjSlJwZDIyQ0lKMEJSY2h5ZzE5SFVLajdEc1hKbHJwbUFlNWNWT0FNbnhKTk1LTXZReHpjaEdKWVI5T0x6NnZtNHAwaXBpcFg4WUxuTTNQSTZ5VktyTFJUTWZPY050cGhOSVNkbVp1ZV9IS0t6eG9Ualh2Nzluck51bW1sUldUMWJqTEtvUmRWUzTSAfMBQVVfeXFMT3JCVDR5cTZjNmdyRVY5ckVtb3A4WXJrdm5sY1VKWnFGOTB6ckZvRi1YRXBQNktsRENmLUlHZDd4dHZCTGJuYzB1WXJyQ3FuT0xiaWt6dllsTE0xVG8tclpNd2RpWXY0MzZEU19qRGctS0pickF5U1NQTXR2c1BfOVdZbXIwMW90WFVxclRGNVlyalhEMHJJejZ5VTdQZHV6SUliTm1SQ09qZmR3dUZDck56bmJ6YmgzeGhjdTdrSHdWdm41QkxTUFF4RzRobGhxeXh5U0FzWXVmcFBYbFMyVWJRLWZPLUFha2FPcHYwcmVxVmUw?oc=5",
-      "medio": "El Imparcial",
-      "fecha": "2026-12-21T22:39:44.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Insecto de tres milímetros amenaza la producción de forraje en 4 estados",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUi1RSjVFVGVxeHZjNG5ERmVvcWJ5Y1l0VUJ6RU9RYldZU05tWFpyUnh1Yi0zXzBmemhWTy01NFhsQ2lsdjJTLVgxLVJGSU9tY2pfY0pjakZ1ZUhnNXFMWWMxODhmOVpKRG1iNGNJZ21UQ3hrLXJsX2c3N1hLMTlvYU5neGVCZkJvSUY2eVdvb00wcFQ5Y2FiWUEzdXp3WWd1ME9xdGNfSFRQZFV4V2hJ?oc=5",
-      "medio": "Qué Pasa",
-      "fecha": "2026-12-21T22:13:45.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Valledupar y Neiva tendrán las temperaturas más altas durante la semana de Navidad",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXhQTW5hYTl4WGJrT0Jfd1VENG1wQ2ZpWVYtV1RMVWVlS0RLRWQydkQwQ2tIVThvQ3VZMHRaMlFqb3M2N041WHk5M2g2c0diWXJac21UNF9LOEkzSEdJTnFzMzlkNWI1UndsaU1PQUxBTGZOZzNkTXZJYW1yNEtMOTIwQUt2NUc3R1MyTjR5SVl1VTdiaG9MZm5URGZBcy1wS3ZTZ25RUWZ3ZTRsNkY0bWNIYklzbWFJNXR5alpqZTI5Z9IBwgFBVV95cUxPY3NPNklxY242UFZLNWs1QURPMEs5SnpESUdVWEtMOUlDUmlIXy1INmxNMmdPREtFWktXTWpURnl4c1dEM2dkaFNtaEFobHp3VmpxellUREFtNm1QWUFOM3UwUDRoUFhJcHRMSXNjN21pU05SaVNiRU81MFd0RFQ2RTVNNXhqNGs4WkQ5anRva2dyS2htcVVkUjdKXzVHcm9iU0VxZzNFbW5Scmh6V2NZN01ya0N2QXdmS08xbXVlOGVmZw?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-21T21:58:36.000Z",
-      "imagen": "",
-      "tema": "Clima"
     }
   ]
 }
