@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T18:00:23.297Z",
+  "actualizado": "2026-12-28T18:01:17.274Z",
   "total": 90,
   "noticias": [
     {
@@ -455,7 +455,8 @@
       "medio": "La Razón",
       "fecha": "2026-12-24T16:09:13.000Z",
       "imagen": "",
-      "tema": "Pastos"
+      "tema": "Pastos",
+      "sinFoto": true
     },
     {
       "titulo": "Potencial del modelo OMEC de Tauramena ilusiona a la ganadería",
@@ -464,7 +465,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-24T14:13:19.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Bolivia exporta 375 embriones bovinos a Guatemala y apunta a nuevos mercados en 2027",
@@ -610,6 +612,15 @@
       "fecha": "2026-12-24T03:55:07.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.jZn9ArgTZ2WgYSHJsl71IA&pid=News",
       "tema": "Clima"
+    },
+    {
+      "titulo": "Transición ganadera",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEZyakgzdG9NMGhEdjg3QmpxRVdId2Mzbm8wM3hxUWtwellZeVgyN000YWxrUVdMRFhKZk9OZFE1WXNhal9ZSnpkd1RmQ3ZBdjY4RjQzelRpWTRiWHZ6ejJGVnM4d2JwNWxaVUpNSEliYkNwNWNmcmFPR0FfRXNhV2JJbmEzalFFMDl3TDB5M2JWR01u0gGoAUFVX3lxTE9RT0JBZC1zaWpkSjlkOXBneVNfTXJmYU5yM1F5MzgxVjltTFEtdzdDQ2d5NkRyai1pbmtXMzlXVV9JMTRMOWhYLXlSdmloZ1ByOUp0X0dVR1ZhZS1rRDVLMVRRNDhjeFNHQnljNEp6dU5tZk9RQmFRTlBlVjJDcDZudGtMbmlDOXBRSkxZXy1oamJJaHZ3R2VXQkxrUnlTYnFKT2dZNFU5dQ?oc=5",
+      "medio": "El Espectador",
+      "fecha": "2026-12-24T02:05:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Preparan subasta de ganado para iniciar en 2027",
@@ -838,15 +849,6 @@
       "fecha": "2026-12-23T12:07:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mxX2wZLuYn4cYCa1BdlByQ&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kdjFrWG5oaERHc2N1RkF6bV95N3JMd0VoWnk5TDVTS3dmQ241SzZja1FCTVJ0REhZOTFSazR3U1VLN3c4eVBBVHNsaWxaX2N3dEMwV3F1dXNsb24wV3BSMFZjTVMycHcyck9JV1pEVmpxNG9OZ21N?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T12:00:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
