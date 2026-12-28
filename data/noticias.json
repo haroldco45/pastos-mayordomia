@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T00:28:37.597Z",
+  "actualizado": "2026-12-28T07:14:42.041Z",
   "total": 90,
   "noticias": [
     {
@@ -31,6 +31,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "\"El deterioro de Colechera ocurrió durante la intervención estatal del gobierno anterior y merece una investigación seria\"",
+      "resumen": "El Ministerio de Agricultura puntualizó que \"la ganadería colombiana no se defiende con discursos ni manipulaciones políticas. Se defiende haciéndola competitiva con crédito, tecnología, riego, produc ...",
+      "link": "https://www.infobae.com/video/economia/el-deterioro-de-colechera-ocurrio-durante-la-intervencion-estatal-del-gobierno-anterior-y-merece-una-investigacion-seria/udWSXqjt/",
+      "medio": "Infobae",
+      "fecha": "2026-12-27T12:47:00.000Z",
+      "imagen": "https://cdn.jwplayer.com/v2/media/udWSXqjt/poster.jpg?width=1280",
+      "tema": "Ganadería"
     },
     {
       "titulo": "IDEAM pronostica lluvias en Boyacá y otras regiones de Colombia",
@@ -120,7 +129,7 @@
       "sinFoto": true
     },
     {
-      "titulo": "México intenta recuperarse del gusano barrenador tras perder 2.615 millones en exportaciones - Libre Mercado",
+      "titulo": "México intenta recuperarse del gusano barrenador tras perder 2.615 millones en exportaciones",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSkh3R1FzRGF4RUZNN1pWX3pORHpOU0VsVGx2M1hCeElYdnQ1UXRybnBXNFdLR3dkTWRrRkJnSmJ4R25QdGpUbGNtRzRud2NSdVg4VHRSU2VxcnVNZ2dxb2U4OFZrY1dETV9KMjV0MjVkMTZTODlFM3pKMEl4N1lFVVFoTTFVWjVqX3dhQ3BUY1NsY3NtNVlMVkhqZnJBdV9EdVRCUXJPbk9hQ29VNUd3OXh4UlgtaTJiMTBiY3k2MUV3b1A3cGJ0U0JoOWJ4c3dKbWhxenAzTUhCLV93aU5oZlN6bmRFZEN2N1JKWnhB?oc=5",
       "medio": "Libertad Digital",
@@ -499,8 +508,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T18:48:30.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Convocatoria para director ejecutivo en Asosimmental Simbrah",
@@ -509,8 +517,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T18:02:42.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
@@ -519,8 +526,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T17:52:40.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Mascotas en Navidad: cómo evitar urgencias veterinarias",
@@ -539,15 +545,6 @@
       "fecha": "2026-12-23T17:40:26.000Z",
       "imagen": "",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZm9oS01lUkRYc0RkQWhvYjNmR05aa1NoWmxlcFN0cGUtVWQ2b09MZUNJakVDbHM3WFdEV1RDVkJFQUpZb0Nuc0xuMzB4VUdFbS1YUmpVTVlEZ1BYNzdyZjR2VE9ETDY3U19JTjN1LTQ1VzVadG9HalFtaWRVZklGOEJUc3YyUTIycFgzVC1yalVlSlNTSmlnN3BsaThjNFVWeDROelVRZEFCUldCV0Z4QWFpZi1TNjBZd1UzV0RhOUU1WUNCZGNoSFoyWktDY1BaU0d5MHp4MFBDdzQ?oc=5",
-      "medio": "El Sol de México",
-      "fecha": "2026-12-23T17:05:50.000Z",
-      "imagen": "",
-      "tema": "Precios"
     },
     {
       "titulo": "Uruguay registró un récord de consumo de carne en 2026, con 104 kilos por persona",
@@ -732,6 +729,15 @@
       "tema": "Precios"
     },
     {
+      "titulo": "Triada de problemas ocasiona graves pérdidas económicas en el sector ganadero de Tamaulipas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZm9oS01lUkRYc0RkQWhvYjNmR05aa1NoWmxlcFN0cGUtVWQ2b09MZUNJakVDbHM3WFdEV1RDVkJFQUpZb0Nuc0xuMzB4VUdFbS1YUmpVTVlEZ1BYNzdyZjR2VE9ETDY3U19JTjN1LTQ1VzVadG9HalFtaWRVZklGOEJUc3YyUTIycFgzVC1yalVlSlNTSmlnN3BsaThjNFVWeDROelVRZEFCUldCV0Z4QWFpZi1TNjBZd1UzV0RhOUU1WUNCZGNoSFoyWktDY1BaU0d5MHp4MFBDdzQ?oc=5",
+      "medio": "El Sol de México",
+      "fecha": "2026-12-23T06:17:13.000Z",
+      "imagen": "",
+      "tema": "Precios"
+    },
+    {
       "titulo": "Navidad se acerca y el clima tendrá sorpresas: Ideam advierte lluvias en varias regiones de Colombia",
       "resumen": "Aunque predominará el tiempo seco en buena parte del país, hay departamentos donde se esperan precipitaciones, especialmente durante la tarde y la noche.",
       "link": "https://www.semana.com/nacion/articulo/navidad-se-acerca-y-el-clima-tendra-sorpresas-ideam-advierte-lluvias-en-varias-regiones-de-colombia/202639/",
@@ -839,15 +845,6 @@
       "fecha": "2026-12-22T16:01:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.tme25godQQwiqllm3bxKng&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Llegará más leche de EE. UU. a Colombia? Las cifras que preocupan a los ganaderos",
-      "resumen": "Productores de leche de ese país festejan que sus productos seguirán entrando al mercado colombiano sin arancel y ahora con menos trabas.",
-      "link": "https://www.msn.com/es-co/dinero/econom%C3%ADa/llegar%C3%A1-m%C3%A1s-leche-de-ee-uu-a-colombia-las-cifras-que-preocupan-a-los-ganaderos/ar-AA2k9nIZ",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-22T15:34:25.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.gac59mxMOSb-cDVCMU9JCQ&pid=News",
-      "tema": "Leche"
     }
   ]
 }
