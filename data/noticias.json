@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-27T20:51:46.967Z",
+  "actualizado": "2026-12-28T00:28:37.597Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Crisis de Coolechera sería por culpa de la intervención de Gustavo Petro, según el Gobierno De la Espriella: “Que no les metan los dedos en la boca”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORVJXaWhiS2FieGZLbnBwcDB3TjV3NDQyWmU1ZXlWXzVyS3VsRlhNcV9DTnUwWDVaSFllbWdQQXc4aU5WR2tJUmk4NkdReHBVY0x4R3ZkLUdIUlE3ZC0ycXFlMzBRWmU0Z25QaXNwTk9LTjM2SkJkMTlFR0lUSjluOVAyb2ZpOWhlbFVHNS11ZERXeGpnLVhGcmFibm5qUC11RFp6Y0duZ0FxNnZ3VXIxZzU3OGJTQlVTLUNvN25jcUNLXzhPbXJyVFNJZ0dGemM3Yl9DZGhVNkVtLWgtYTZDV1I5ZDlKaE5qdjRVWk9aS2xSU3F2b25US00wQ1NGa0R4RWZGWU0zOUhpQ3JLQ2RTWGJzeTFrQnZl0gGzAkFVX3lxTE14RTdBMTg4UHRXeFh1c2R6SVk2T1RVNC14WXJoNkc0eTl1TC1UdE84TWhLcVM5cGh1bzg2ZWh2Nk5FQnlwNnRuVGR5bFRBT09VVHhCb2ZjYVE5NlFhUHU4cXJRNDE3cDJramdxZUJZWmdRNk5XeEFHTHQ5UTRmZGFzTGV2eC1ndF9sdTRCem1HWV8tcGNyZ0NvRDdXVjFleXJjLVUtVFlydS1ZNHV0bTlOcFQzNnRneFY2TGVNaXdIckJFZE0weHp1Rzd4NS1MMEtpelM4dTdta0M4R0xtTXhzd0RlVE1rOC1FdVNCd2s4SkFVNnY2aHU0eUpSTXBqaVlCUURmUGNlOTNnSHhQVFYwVzVDNXlpX2VjdFVUcVMwSVNwdDFTWWllS04xNndEUUpfMlE?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-27T21:20:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
     {
       "titulo": "Eliminación de contingentes de leche: Gobierno cuestiona preparación del sector ganadero ante el TLC con EE. UU.",
       "resumen": "",
@@ -21,6 +31,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "IDEAM pronostica lluvias en Boyacá y otras regiones de Colombia",
+      "resumen": "El pronóstico para el cierre de diciembre advierte sobre precipitaciones ligeras y moderadas en Boyacá, Santander, Cundinamarca y otras zonas del país.",
+      "link": "https://www.diariodelsur.com.co/noticias/ideam-pronostica-lluvias-en-boyaca-y-otras-regiones-de-colombia",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-27T12:44:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Zv46KU7STCnDRLglJMSbww&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "La Federación Agraria advierte por la creciente desaparición de pequeños y medianos tambos en Entre Ríos",
@@ -510,8 +529,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-23T17:40:46.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
@@ -732,6 +750,15 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Estos fenómenos climáticos pusieron a prueba a la ganadería en 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGI0dGRpWHRYMEhFU3BWLU1yT2VWdjAxYkxwckJ5bFdIRzhSVDRRMmdiZ1B2Rzd4TzJ5YVN6S0ttOWxidk9nVkI5Q2Eta0dzTVh0Yk54aExfWHR5OGkxRk44U2ZWd1cyR2Zxb1d1eTVDeFNadE9iNEpRYUFKLW5sMHp2Nk1aTHp6UmZYS2pyanJLVHF4RjZLNkR2ZUdQS01xQ3RLLWhxYW1JdUJEMmc?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-22T20:30:10.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Del frente frío a El Niño: la prueba ganadera en 2026",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGI0dGRpWHRYMEhFU3BWLU1yT2VWdjAxYkxwckJ5bFdIRzhSVDRRMmdiZ1B2Rzd4TzJ5YVN6S0ttOWxidk9nVkI5Q2Eta0dzTVh0Yk54aExfWHR5OGkxRk44U2ZWd1cyR2Zxb1d1eTVDeFNadE9iNEpRYUFKLW5sMHp2Nk1aTHp6UmZYS2pyanJLVHF4RjZLNkR2ZUdQS01xQ3RLLWhxYW1JdUJEMmc?oc=5",
@@ -821,33 +848,6 @@
       "fecha": "2026-12-22T15:34:25.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.gac59mxMOSb-cDVCMU9JCQ&pid=News",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Del campo a la góndola: el productor de trigo recibe apenas el 8,5 % del precio del pan",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMkpCZnhaWlNUTWl6NDlrSnpuSEFtMG9pX0F0bGhxaUVuS0lZQWlycHhMOENrdkN0RGxCR1FaV2RZcHM0aEtzdFZ1NGh6a2lfUmFFb1c0TTAyMGRNWGFYZ2p6UFJUbWs2TXFrbjF2NDlONmhzcnM0aUl1WjhoTzNZVFdvRm1xYWlUUG9qeG9kYkVSSjZJMHBSWEhVVnFvaVJWWWpKc3RuQmxET003c0I0WlRQNFBmc1kzbGZ5M3U2cTdEc0l6Z0hKNThWbFc?oc=5",
-      "medio": "AgroLatam",
-      "fecha": "2026-12-22T15:31:57.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "COLOMBIA: Gobierno promete proteger al agro tras nuevo acuerdo comercial con EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjhUTXl6WHo2eHBpenRPS2VpV0lZTDBSYmJNdzNWSTdDaHNTYU5OUzZkSzdKVEhhcFRGNVBhRXYwRGRuV0s0R21MSzF5bFhITTN5ZXVKeUNVVXV3SUhEbkE2S0x2STRuZE5MckdzamxtellkUGQ3TXhwZG9CS1Uzczl5cmtWSi0xUWJiTWhXNER1ZjVmQVFVVG5fWGRHVmRfSVJJeGtULXNQdnJTQTExZkFUSWpfVnZEcnc?oc=5",
-      "medio": "El Productor (Ecuador)",
-      "fecha": "2026-12-22T13:05:28.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "La Unión reclama revisar el saneamiento ganadero para evitar sacrificios y pérdidas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMk11ZmtXNXFyY2NIMmt6SEpNWUktZzlmSS1tN2hKaHZMRmIxUkJkeTRBTEhIUGI3RXR2U25MLTMyWDhTTC1DakRyQ0xXeVdGQjlySS1PTlM2WWNVMXNsZXE3d1lrRTlLRFVZYk1DX2VJVkE3R2JKbDFmQ0hxLURzZ2V5VTBEODlmdW9JT3daSkREcGZzY3dWOUYxZmExaTBfV2NsVGZuRUlCMEh0VEF1cDIxX2VGUnhFQVVrbzYzdzZvOURsUWdUT3NWZlZwZGPSAdQBQVVfeXFMT2w1bWpaWVRFNVZpZE5zOHQwNmNFM3BzajZjTnV1MG9VTnRRNUdITmIxMUpEVUlpNUNvNElORlRIeHVfeGFvTmJESWhCUEZVMzFrT3F4ckd3VV8za1hFWHpNV1FqU2t1R25SYy1TZk90anV2TmNaZnhaVjBSbXBnRndleVRWUVNwblowVnliR0YyZUNUYzZRT2VxMlVTblhRaTEzUE5PRGp0WHV2WnFkcXI3U2ZBSlpyYndSNHVzMjJBaFdMczdrb1hWbUxfMTZiSG1hNVU?oc=5",
-      "medio": "Demócrata",
-      "fecha": "2026-12-22T12:46:24.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
