@@ -1,7 +1,153 @@
 {
-  "actualizado": "2026-12-29T08:59:21.156Z",
+  "actualizado": "2026-12-29T17:00:35.492Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Precios de carne de res se disparan en Colombia: crecen 14 %",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFp2N1hMMmdOLUZKc2YxVEx0YU12WjVvNnFUZ1RkZG1hZm95bS1UYWNwczlnQjEySFVSakRXbnVyNzJ4OVJ6VnFzQ3RuVEI2U05lQkRMX1dURzNUWHF3YXgxaWlOR2lrUExOeVBaanZHRU1yOWZ5ZWQxMENkYTBON1d0eFhNX09MY3kyRkl1cUpfMlY1ZEV2YXF4Qm40SnZlQWtzQmZjeXZpZERYOS1sdk8tTnBtams2SExKRUNLM0hHM0JJT2wtbDBKUQ?oc=5",
+      "medio": "elnorte.com.co",
+      "fecha": "2026-12-29T16:41:35.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán y Gobierno acuerdan plan de competitividad ganadera",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTHE0N3RnWF9TRDdPM0pyem5tb0dCeWRkSURfQ1VwS1p2U29CQkNmQnZXNXpoM0l4ZGhEUzBmVm94YjNZZ2NNUGFVRHdSa0plMHBDaUxsdHJ5eEFHMnpTbHdpUUhvZ2l2YmxCNXpQaFdfeEpTQkVFTGdNcTVsTkdYQlY4Sk01S25fdzF6dXF1SFhuZFd6N21iYUZyY3c1MDhIZzRSMXBpT0gxVy02TzlHT2J1cWdlZnYyNFNqOXZPQQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-29T16:12:04.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "FAO apuesta por una ganadería sostenible",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1FoU2tPMG1pRlI3ZWhQWkNPelRsVjNKZGRfdkVTMGE3QjBrNzZod2VRVkVZUExHM3ZfRllIQ3V2T1pabzFOYU1RWkp6ZW81RVFNSUQ0SkpvT0g1cDZlMFNSdmVuajVqLWNjX3RsbldZdGg5cEpfRWVjSFBsc0RMM2RGZC1HN0dqR3c?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-29T15:57:55.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Certifican competencias laborales de 80 trabajadores en Caquetá",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbExlZTZMQ3hVdWV2R3pTMzJYb3pKNUN1TUVvRkJSV3pMbnFiQVMxcEVVc1BFZk1ZU1dibkM3T1RrcUJQMXI0dWd6MTJ0S2pJeVpRQWM3ejI2NVNGNF8takJ0Y09BVXlpcElwRWZSZTdkN29vVUpJeTNDZTZMX0t6d2pjWlpoQXQxVHZoaVFhSnc0OVNEdk5fM29sdDl4TVVncURvanRFeW0?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-29T15:49:56.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¡La carne por las nubes! Fedegán señala a los intermediarios",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN01hQmFOM3U0Wm5COW9RMVpvNWFZZnpLdElqUEZGYmJPTlRSdy1rSl85TVBWMmdubWlxYmFOSTdPMk5xVFhDcU11VGNOM2lybzZRS0Vid0JxZzlOLWEybExPb1d3bkU2dFNBUUM2TlcxUkNPZ3FndEJoRFpGcENHcGd1R2d4cEk3YWtQQml1U0pIZ1E?oc=5",
+      "medio": "Opanoticias",
+      "fecha": "2026-12-29T15:02:14.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Lecheros de Nariño, Boyacá y Cundinamarca apuestan por sistemas silvopastoriles",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbE13ZmVqbUhkM2xOYmVOZDRYbExtNFNwSE9BbWJNa2RTRnp0bVVSbFFmVHRQZ3JfMk9qd3lrbzh2QzFrenAxbTg4Z1Zmc3RFZW91OTBvODhvbndMRVMzNGswM2Z3VGoxTUlkTk5UTFQ2Z3JqOUJ4LXZ4NXhiUTJsTUlUWmRGWWN2c2tHSGZ0OFZKWnFVYjVadUZncDdwc3IzZGFhZU1JMFI?oc=5",
+      "medio": "Food News Latam",
+      "fecha": "2026-12-29T14:58:43.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Leche en polvo impulsa alza de 53,8% en importaciones colombianas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFVDX1M2ZmVtY3A3OGtBZGQwNTFmLXBiM1JIMjhvbVFFdUtNUmZRZTZIdmxBaXp0ek1tZU42bXhsaDE5RGY5X1dmenQwSkRGRmVJSG9GVkp5Ums3S1dmXzFjVmhWLTNMQzFZTGJVU2kxVjRMck8tT1I4MzhTRWozaGQwbkV3YzBoUzF3WFM3YmhXYlE1?oc=5",
+      "medio": "FoodNewsLatam.com",
+      "fecha": "2026-12-29T14:53:40.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán exige abrir mercado de EE.UU. a la carne bovina",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDR6VVg0X3BYX05oOVJYaTBnVW9DdzlTSHVBNkhueHBRLWNUNnc5MzllWDZndHUtSEJ2cnVES21ZdWJHcW9jUk5hOE5yeG9hMU9aRW5CWi1xdF9MZ2ZOMGxJeHowMFQ0dXByN3FvNjA4WDhCRl9ieFFkUGowdTQ2N3VvdkFVX0Iy?oc=5",
+      "medio": "Food News Latam",
+      "fecha": "2026-12-29T14:52:04.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Uruguay enfrenta 2027 con cuotas amplias y ganado escaso",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkM2cnZRSlAwcW80NnRKZENGcmg1bkdHSTlJNTAtRFdaNHpHc1lJdHB5ZHotcnpQRk5NQ0RILVhxN2ZIUGNsbndBNjU1WkRYY2hzT0dZRXk5aXBQZG5zaGQtVnRNMldlWXJzRl95Vl9jb1pXdlZrU2h1dk9Cc3NHRGdfU2xwenFKQmU4?oc=5",
+      "medio": "Food News Latam",
+      "fecha": "2026-12-29T14:49:03.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán explica por qué está tan cara la carne de res en Colombia y señala a los intermediarios",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSQTRDem04cVRGOGRjOHpSN29EM2ZkejBNVHV0LU5HZmlaNHM3VGtQVy1xUGl6a1ZPSTF2ZVFCZTFLQ2d3OXlZcU5TVWxFVV8zQ3FTbUVZMUJRaGJSN3NnQXRaTlZtU1d2NkVvVng4RU42Y2swOXBHY0h3?oc=5",
+      "medio": "Chica Noticias",
+      "fecha": "2026-12-29T14:32:55.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán identifica la intermediación excesiva como causa del alto precio de la carne en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbEstMUVhLUJ6UHRjeDZwaUJicXB4RXFkMVRGMkVhemJTSVlNSmZ4RU5sejd1TEJyTlR5Rmk3cVdWNkNleWFxWGJxRi00M0E3OFVhN21CVHZyY2treEZBMVJKT3hnUmRoSW1iaEViVlJmZ1JfelFQQjBXNWsxS3lsRnl1NVY3VjZLN1hOSU9haDBTemtub1VGcUVhbk1FVWF3emQ4ZzZzTzdLT0NVSXNaLXZKczZPdEwzTnRmVk1uSkFmbXF4UWVHTXQ1NHQ?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-29T14:16:33.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Fedegán impulsa plan para modernizar la ganadería y fortalecer la competitividad del sector",
+      "resumen": "El presidente de Fedegán, Augusto Beltrán, destacó la puesta en marcha de una mesa de trabajo técnica permanente orientada al fortalecimiento de la ...",
+      "link": "https://emisoraatlantico.com.co/economia/fedegan-impulsa-plan-para-modernizar-la-ganaderia-y-fortalecer-la-competitividad-del-sector/",
+      "medio": "Emisora Atlántico",
+      "fecha": "2026-12-29T07:38:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.wUxJpDq5wZGhOeW2ggCo5Q&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Gobierno anunció nuevo acuerdo comercial con EE.UU y créditos para la ganadería",
+      "resumen": "La reunión fue liderada por los ministros de Comercio, Industria y Turismo, Mauricio Gómez Amín, y de Agricultura y Desarrollo Rural, Indalecio Dangond, ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1318250/gobierno-anuncio-nuevo-acuerdo-comercial-con-eeuu-y-creditos-para-la-ganaderia/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-29T06:35:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8Qu5gh_j8HOF9M4h64BvDQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "¿Por qué está tan cara la carne en Colombia? Habla Fedegán",
+      "resumen": "El alto costo de la carne de res en el país, con reportes de consumidores que pagan $22.000 o más por una libra de centro de cadera, responde en gran ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1318246/por-que-esta-tan-cara-la-carne-en-colombia-habla-fedegan/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-29T06:25:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.S9o_GzM5_IMGiIRVN40VSQ&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "La IA puede transformar la conservación de la biodiversidad en Colombia",
+      "resumen": "El 54 por ciento de la deforestación de bosques y selvas a nivel mundial sucede en Latinoamérica. En Colombia se aplican nuevas tecnologías de monitoreo satelital y de “Bioacústica” para combatir la g ...",
+      "link": "https://caracol.com.co/2026/12/29/la-ia-puede-transformar-la-conservacion-de-la-biodiversidad-en-colombia/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-29T05:52:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.d75ow7zVSoxz3Q9QLRk9BA&pid=News",
+      "tema": "Ganadería"
+    },
     {
       "titulo": "Créditos y tecnología, la apuesta para mejorar la renta del campo",
       "resumen": "",
@@ -23,14 +169,13 @@
       "sinFoto": true
     },
     {
-      "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1B0RkdXVEZFVk9LMDhKVy1LUWdZSU5pb2F6SzA3bXZYckxyMV83Z3JYVlN4SzU3VlQ3S1hwVW5HWDMtWndBTUk0LXVGU3JOV2NmN0F1NG5BRlhDaTNHb1AxZ1B0WUh5LWRRWHQtbEhLMTA0NmZaOGM5bW5ZSWN0OXBBc0hMN1ZEbEF1X2UwemRxNEFDd2lrTUs0R2s1c2MwRTZCV1AydDlpdVVBUWpiWg?oc=5",
-      "medio": "El Nuevo Dia (Colombia)",
-      "fecha": "2026-12-29T00:33:27.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "titulo": "¿Dónde se esperan lluvias este martes? Este es el pronóstico del Ideam",
+      "resumen": "El Ideam prevé tiempo seco en la región Caribe y parte de la Orinoquía, mientras que en el Pacífico, la Amazonia y gran parte de la región Andina se ...",
+      "link": "https://www.elespectador.com/ambiente/donde-se-esperan-lluvias-este-martes-este-es-el-pronostico-del-ideam/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-29T03:34:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HD6bwOlO6k86_UHXPN2F4Q&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Gobierno anuncia línea de crédito para mecanizar 550.000 fincas ganaderas",
@@ -48,6 +193,16 @@
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPYUp5YmVIdzd4aFVJNXBjQ0JUbTZzYnBNWFdCYXBYdU5HUWhVSkdFbjhJallGcVVaTHZwZTBjZXl2eUtSNnp2S1hOVHdiN0hReWlTRkhpb3VuTEhTVWZvRFlGQ29LS1BubWtsMTJYazFsZ1lvaUp4eE1TTHB2VjQ0NFZ3Y203cFBjTkl4andGWU1VdnVSREFiSlhiNmxhWC10RzZTTWFLSjB6NGE4S3VlNVdHMlRabVFiRkxpTjhXQ3dXc0ZXejhFLUtydGxLS19WQ0g2X2Q2cmNhRVBUS043QmhZaWVKaVBrcmNTajZTUlJ6WThjZllnWkF6MXBmU3VjNmhIVWJfVW53RE5hTlhySl9Va2xuTDNjMXVKczRPbnQzN1paYU9HWXZYUmVKNlpiQ19J?oc=5",
       "medio": "Notas de Actualidad",
       "fecha": "2026-12-29T00:25:07.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1B0RkdXVEZFVk9LMDhKVy1LUWdZSU5pb2F6SzA3bXZYckxyMV83Z3JYVlN4SzU3VlQ3S1hwVW5HWDMtWndBTUk0LXVGU3JOV2NmN0F1NG5BRlhDaTNHb1AxZ1B0WUh5LWRRWHQtbEhLMTA0NmZaOGM5bW5ZSWN0OXBBc0hMN1ZEbEF1X2UwemRxNEFDd2lrTUs0R2s1c2MwRTZCV1AydDlpdVVBUWpiWg?oc=5",
+      "medio": "El Nuevo Dia (Colombia)",
+      "fecha": "2026-12-28T23:16:53.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -143,6 +298,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Tras más de un año de crecimiento la recepción de leche cae en la Unión Europea",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdnFsLXRYMkFRaXEzUUN5bmpQc3FiS28yb1VHM0ZxbktjUTNOQnpvOVgxZUoyYXVJU04tUDRnR1Z2bENuM2tMLU01d3VBb19PZFB2M1FwX0RMY3VFNUVrU3l3WG40MTduNnhhMTdyMDI5SFVIVXJyLVFPX1dLVXU2TW1nMW5ucFpFZzJma1NxSU1mYWF1aEhPVXlLemJ4ajlMZEdVRVhuZXNDQ0JwRUZTcklyN292bnhoNVhtNm5EdGJ6ajFlV01rUFk2TDYyRnNUWEtWakN2eVhuUXln?oc=5",
+      "medio": "Diario Lechero",
+      "fecha": "2026-12-28T21:08:00.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
       "titulo": "EE. UU. se queda corto de carne y dispara sus importaciones",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjZVakxWbF9LakhHd1lodC1DMG85Y1VsUlQxNzYtUE1JaElMdkpjdkRjYzFBYVFQdE5mUTdoOGpOMlE5dWlHWHh3VEE0Y0FrbVVLWVpCMG5uV3RWV1hNbHJmNFhjRG5wVG0xRWV5YWFsUnBTWDZGbUMzRmtOMTBxLUpURWJvdTc4WnZwN2pKTGhOalRTOEFLb2JqTzFkNWlT?oc=5",
@@ -159,8 +324,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T20:27:18.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El año cierra con remisión de leche récord, mayores exportaciones, pero con menor precio",
@@ -169,8 +333,7 @@
       "medio": "Blasina y Asociados",
       "fecha": "2026-12-28T20:11:33.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Australia acelera envíos de carne a China: lo que cambia para Colombia",
@@ -179,8 +342,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T20:11:31.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Importaciones de lácteos superan 100.000 toneladas en 2026",
@@ -189,8 +351,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T20:05:02.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "¿Volverán las lluvias? Esperanzador panorama de cara al cierre del año en Colombia",
@@ -208,8 +369,7 @@
       "medio": "Uruguay Al Día",
       "fecha": "2026-12-28T20:02:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Avanza transformación de 1.000 fincas en Cundinamarca y Boyacá",
@@ -218,8 +378,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T19:56:45.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El mercado de ganado de Silleda hace historia: 63.629 reses y ventas por casi 68 millones de euros en un solo año",
@@ -228,8 +387,7 @@
       "medio": "El Correo Gallego",
       "fecha": "2026-12-28T19:35:59.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "MinAgricultura anunció línea de crédito para mecanizar fincas ganaderas",
@@ -238,8 +396,7 @@
       "medio": "hoy diario del magdalena",
       "fecha": "2026-12-28T19:25:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gran Feria Ganadera 2026 abre festividades en Cáqueza",
@@ -248,8 +405,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T19:24:21.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Cierra una instalación lechera emblemática en Catamarca: Milkaut del NOA despidió a casi todos sus empleados",
@@ -258,8 +414,7 @@
       "medio": "Infobae",
       "fecha": "2026-12-28T19:20:00.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Gobierno anuncia créditos para mecanizar 550.000 predios ganaderos y fortalecer la competitividad del sector",
@@ -293,7 +448,7 @@
       "resumen": "El IDEAM prevé lluvias en sectores de las regiones Andina, Pacífica, Amazonia y sur del Caribe, mientras otras zonas tendrán condiciones secas.",
       "link": "https://www.diariodelsur.com.co/noticias/ideam-advierte-aumento-de-lluvias-en-varias-regiones-de-colombia-durante-los-proximos-dias",
       "medio": "Diario del Sur",
-      "fecha": "2026-12-28T18:00:00.000Z",
+      "fecha": "2026-12-28T15:59:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.TwmEL-i8xaHMn_1Yf7r35w&pid=News",
       "tema": "Clima"
     },
@@ -472,15 +627,6 @@
       "tema": "Pastos"
     },
     {
-      "titulo": "Gobierno revela plan para convertir a Colombia en potencia agroindustrial: estos son los proyectos",
-      "resumen": "El eje central de la iniciativa es la creación de una Red Nacional de Agroindustrialización que promueva la instalación de 16 tipos de plantas.",
-      "link": "https://www.msn.com/es-co/noticias/other/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/ar-AA2kuEiF",
-      "medio": "Valora Analitik on MSN",
-      "fecha": "2026-12-28T11:20:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.I18IXcVqUrvNuytOefZ8QQ&pid=News",
-      "tema": "Ganadería"
-    },
-    {
       "titulo": "El Tigre sacó a Lafaurie de Fedegán y puso en alerta a arroceros, lecheros y avicultores",
       "resumen": "Tras 22 años en Fedegán, José Félix Lafaurie dejó el cargo en medio de tensiones con el gobierno de De la Espriella, que ahora choca con otros gremios del agro ...",
       "link": "https://www.las2orillas.co/el-tigre-saco-a-lafaurie-de-fedegan-y-puso-en-alerta-a-arroceros-lecheros-y-avicultores/",
@@ -488,6 +634,15 @@
       "fecha": "2026-12-28T11:20:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fHgpycG9xOLtd9buc4oO9Q&pid=News",
       "tema": "Fedegán"
+    },
+    {
+      "titulo": "Gobierno revela plan para convertir a Colombia en potencia agroindustrial: estos son los proyectos",
+      "resumen": "El eje central de la iniciativa es la creación de una Red Nacional de Agroindustrialización que promueva la instalación de 16 tipos de plantas.",
+      "link": "https://www.msn.com/es-co/noticias/other/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/ar-AA2kuEiF",
+      "medio": "Valora Analitik on MSN",
+      "fecha": "2026-12-28T11:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.I18IXcVqUrvNuytOefZ8QQ&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gobierno activará en febrero línea de crédito para mecanizar la ganadería colombiana",
@@ -515,6 +670,15 @@
       "fecha": "2026-12-28T09:23:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sYaChNE42jsGuQ4TTMPrzg&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Lluvias fuertes llegarán a varias regiones de Colombia en Año Nuevo: Ideam entrega pronóstico",
+      "resumen": "El Ideam ha mencionado que habrá lluvias en estas regiones de Colombia, mientras que se intensifica el calor extremo en otras.",
+      "link": "https://www.lafm.com.co/sociedad/ideam-pronostico-temperatura-colombia-finalizar-diciembre-2026-421530",
+      "medio": "La FM",
+      "fecha": "2026-12-28T07:35:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lng-1aJ3CERUDHma2Ef03A&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Lluvias fuertes y tormentas eléctricas llegarán a varias regiones de Colombia en Año Nuevo: Ideam entrega pronóstico",
@@ -568,8 +732,7 @@
       "medio": "Infobae",
       "fecha": "2026-12-27T21:20:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "De la Espriella busca que empresas contraten a funcionarios que salgan del Estado",
@@ -682,174 +845,6 @@
       "fecha": "2026-12-26T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.P_cfxDBJIksQ9uicKbxfEQ&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganadería regenerativa en Colombia: cinco claves para transformar el campo y enfrentar sus desafíos",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3I0WXRNcUo1dFM5ajRsVGFpSHNrQy1jU1N3dGQ2VHZLWkE5T3BfcEFVZW5KMERKeEdyemlOSmxmank2TGMycjhLclRDZHE2WGlvSG1HaEdqWFlhMkF2QmpNem1mMW5XT3o1bE10MFVDelBDanBxMHNDSDRIZFk1TmpiMms2RFJhOUVVWlFKQXRpcE1WVUViVGIya0RKRW9hLTRZMjZzZnRfcDFfaHZFSjA4MmQ?oc=5",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-26T06:00:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "México intenta recuperarse del gusano barrenador tras perder 2.615 millones en exportaciones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSkh3R1FzRGF4RUZNN1pWX3pORHpOU0VsVGx2M1hCeElYdnQ1UXRybnBXNFdLR3dkTWRrRkJnSmJ4R25QdGpUbGNtRzRud2NSdVg4VHRSU2VxcnVNZ2dxb2U4OFZrY1dETV9KMjV0MjVkMTZTODlFM3pKMEl4N1lFVVFoTTFVWjVqX3dhQ3BUY1NsY3NtNVlMVkhqZnJBdV9EdVRCUXJPbk9hQ29VNUd3OXh4UlgtaTJiMTBiY3k2MUV3b1A3cGJ0U0JoOWJ4c3dKbWhxenAzTUhCLV93aU5oZlN6bmRFZEN2N1JKWnhB?oc=5",
-      "medio": "Libertad Digital",
-      "fecha": "2026-12-26T04:15:05.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "La Agencia de Desarrollo Rural (ADR) benefició a 633 productores de 10 municipios del departamento con 1.346 toneladas de alimento para el ganado. La intervención busca reducir las pérdidas económicas asociadas a la variabilidad climática. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWlphZzFaZVhGaExLRGxBT08tTktKcEJ2R3VvZzRkWmd0QUpsZXVUMlJUSlpfRzRob19LV1FMWGRqcG8yRko5eUhsS2thSW5xc09ZTzBRRHZreFZSbmtlaHE5Yk5RSVM2X015VnhYcEp0YlFmbE9uTjIycVBuc3AydmV4UDdwbExBR01Bd2ZydXJpZWdUR0JwT0Y1TU1CRTJXaFRSY09Kb3hTb3hZRVhuYVJ6ZEFaU2dFek5NRlBTX2xvU3cwT1A2Tk9nTDNKa2hmY0tqRzEzUF9tTEoyeTI2WWdQYlRyekU?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-12-26T03:01:04.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Frigopotrero, el negocio de la ilegalidad",
-      "resumen": "En mis épocas de asesor del Fondo de Estabilización de Precios para el Fomento de la Exportación de Carne, Leche y sus Derivados, FEP, escuchaba con frecue ...",
-      "link": "https://www.elinformador.com.co/index.php/opinion/39-columnas-de-opinion/363913-frigopotrero-el-negocio-de-la-ilegalidad",
-      "medio": "EL INFORMADOR",
-      "fecha": "2026-12-25T16:01:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.uw7bUxqCaUHUGa901poVVg&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganadería regenerativa: 5 claves para transformar el campo",
-      "resumen": "La ganadería regenerativa llegará a todo el país, pero su implementación plantea grandes desafíos. La formación de técnicos, el acompañamiento a los productores, la medición de resultados y una financ ...",
-      "link": "https://www.vanguardia.com/economia/agro/2026/12/26/ganaderia-regenerativa-cinco-claves-para-transformar-el-campo/",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-25T16:01:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.C5iqUlHEo38Rvilqnc79Ug&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
-      "resumen": "El Instituto de Hidrología, Meteorología y Estudios Ambientales (Ideam) informó este viernes 25 de diciembre sobre un incremento de la nubosidad en distintos sectores de la región Caribe, principalmen ...",
-      "link": "https://diariodelnorte.net/caribe/ideam-reporta-aumento-de-nubosidad-y-lluvias-en-varios-departamentos-de-la-region-caribe/",
-      "medio": "Diario del Norte",
-      "fecha": "2026-12-25T13:38:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.9dh0kOnbfHv-MAQoFw90Rw&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Cuidar lo que construimos",
-      "resumen": "Al darle la bienvenida a Augusto Beltrán Segrera a la Presidencia Ejecutiva de FEDEGÁN, pienso en su padre. Tuve una gran amistad con Augusto Beltrán Pareja, un intelectual y político cartagenero que ...",
-      "link": "https://alponiente.com/cuidar-lo-que-construimos/",
-      "medio": "Al Poniente",
-      "fecha": "2026-12-25T10:02:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cJEnkIH0pAHtdAoBVMQFxQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "SpaceX y Anthropic en bolsa: quién ha ganado dinero de verdad",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VEFJWGRPTmMyZ0tjZFctcGxiLTVvclZiNDdvQ0xwUThvWEpIVWlqOW9GcktRRHZrU1E4bmU4dUhhVlN6WlpzNEdmWm1wb3VWTm45WkR1QzV6VHZVajBlUG9YeTVDOVdTalE?oc=5",
-      "medio": "Economipedia",
-      "fecha": "2026-12-25T09:31:07.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "La próxima frontera de la ganadería colombiana",
-      "resumen": "¿Qué tendría que hacer Colombia para que un comprador estadounidense pudiera abastecerse regularmente de carne producida en nuestras fincas? La pregunta ...",
-      "link": "https://360radio.com.co/la-proxima-frontera-de-la-ganaderia-colombiana/238235/",
-      "medio": "360 Radio",
-      "fecha": "2026-12-25T09:18:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.8myGSHMSOWlpOQy73z3RQg&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Ideam prevé lluvias en el occidente de Colombia durante el fin de semana",
-      "resumen": "El Ideam publicó su previsión para el 25, 26 y 27 de diciembre: lluvias en el Pacífico y los Andes, con tiempo seco en parte del Caribe.",
-      "link": "https://www.diariodelsur.com.co/noticias/ideam-preve-lluvias-en-el-occidente-de-colombia-durante-el-fin-de-semana",
-      "medio": "Diario del Sur",
-      "fecha": "2026-12-25T05:54:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.lKRW6eWtnMrS6juKF1KX9w&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Aguazul, Casanare: tierra de arroz, petróleo, naturaleza y t",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2EtRG9VYTM3dzZrcUFFOW9pUUJFaHRqMjdhdGw4bXQwZldsdm5Pc1phb2M4LUhUYUhkenYtTDlFbW9EUUtLTHpTWWI0Wml6STdmVE1kUG9Nc2NSU2ZkckdpS250QUhOdEw1aklyUWxTUXhKcTI4UG0xM0s1RnVuUkNKSHpTM2ZaOGhmUFl4WTRuaG5iYlZaX1dJZEctTm1iWWlMejVSeG1hRUVn?oc=5",
-      "medio": "Diario del Sur",
-      "fecha": "2026-12-25T00:35:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "El municipio del Meta que se destaca por su actividad ganadera y su diversidad de festividades",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQVFkLTZOR1hObDl2Vkd0Ympkc0l1dHRqeWoydkFjWUgybVcwSzVqX0c5b0d4RklaNVpuTTNMaDhBTEoxUm9BSnpXWFA0NTMxRDVQXzJVdnFlTHBzTkF6bXRTeTdwSEtLbTJPaThReG02MzBLMG1obEZYcXh0ZUhsVS1pSThOYkd6OGY5c2RXd2NFUlhjWDBLbUVkWnNrUW5pdkdvTnVuT3NMMEp3czdnVFpMaHNlMXhCMHB1VlpYWFRuTlF2amFtQkljZmw2X19DajFNMVVlMTdsZw?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-24T23:50:28.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "El Niño: Agro Rural entrega 281 toneladas de alimento para ganado a productores de Puno",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSU5hYXBMZnJZUGRRNFphcHhfenppUDFiaHVUcTVreTdCNlB0Mmp4NGtqUERSVENGVE9YWHdteDdmNU5MTFA2Q29odkF3enVfa2FPcmFKaGFBNEgxMWZKd3pJcWJJYjNSRzQtdU45YnpyX3lxWm9sUVl0VzlPYzcwZExBMHZvRENPYjZia2JMckFoT1U1OW9nNXZuM3o2SGQ0N1BUTkJNc19jaUU3TElZZ1NxbEZJZEpRNXJXaS05V1NaN2gyY3c?oc=5",
-      "medio": "Agencia Andina",
-      "fecha": "2026-12-24T22:51:00.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Compras de ganado del USDA suman 7,814 cabezas el 24 de dic. - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0JSbXUzVnBvQ3NHdzRSTUlxaTRXYmlReWpiaWkzUm9YTFJTZnBYVEMwMm5wMzdkQ3paZHZhWlZuMXhPaTI0Nl96ZG44S2pnbmxkSzFacndlLVg1RXFndXRzU1ZRcmd4OFBvX0FJa1pwN2RlSmY4LV9SbXRET25qRFhoWFBQNVl3SHRIb3dCOTZWSHdXcTRCOFVnZw?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-24T21:11:34.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Bogotá registra una de las temperaturas más altas en su historia, según el Ideam",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZy1WSWxWV1NoTVhzRzJCTXNPalpRZ3BaNm5kMGNDV2t2ekZOLTJreGRaMEhDemU3c3E3bi1Ja2dQTXg1YnNoVkROdG84YmVoeDgxUFRDSUdIMmtUMzNvNG9vTUF6UnBpV0hYMVNZTnpWNUZqYVFXaC1WUWZtTW8yYXpCb2N6VkJUdTRkMUQ2WlhvRU1pMFJxaTVadllERFlJSVJfeVJLUC1FbEFPT2tYUlJ3S1h0X2hJcHF5TmNvT0lSMGfSAcMBQVVfeXFMT1VjNlJRYW9xb2p1Q1VySUNEZ1I2UW9kMmMxNFpkVG1xQTBLdk5ROC11Z3VqZ2Q1TkpNUXhuUGVSa0JhMjRpM0xsY2M5eUdpMU9yMGI0cXFFZ0RuOVRvRUExV2JzRmJYOHd6aEM1TW9CUGU2NF81WE9VdEs1UEhIOWZGS05aWlFKSkUyRldQSHBZWEJ3cE9pOWhObU5ZdFlVUVdVdlBnbHZ0cm1xcXVVbFpFY0NMdVdPd0VCM0d6TVdyNEl3?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-24T19:02:18.000Z",
-      "imagen": "",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Suben los precios del ganado en Nebraska y el cinturón maicero occidental - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkhwenl4NmxrdHRBOHZkZWk1Sl9faFZLQWhWMHF6UktDTjBXT0d5R09PcGt4R3VBR3pXWWYzS2hwaUctUVRzNE83ckNWYlZqZ0E5bUUwS2EyOGVVM2M5ZUFpd1ptMEJMdV92OFhKbE1QX1ZsaUY0NWpqX3IyVll4cFdHQi1BZkhIUjZvZzY4cnBfRzd4WV9MV01VMzZzX0lL?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-24T18:11:57.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Aumentan las compras de ganado vacuno al contado en Nebraska con intensa actividad comercial",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUE0tOWJhT3IzaG45YWRjenVmRUxzdTk5ZHFjOFpPZThIQlpocDhUR2JpUGdJU1huTWlCNV85aWNIN0dJODhkaDI1TTRocktlcHlhdlJkbXlmTTlvbXliejFwMl8yZjlCeW1SNUhoYTRtYTFCOGNOcE1hRmlFRThGdHNFREpVZW15M1NQZQ?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-24T18:11:56.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Ventas de carne vacuna deshuesada en la región Central según el USDA — 24 de diciembre de 2026",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmhjTGpWTnBDRUVjMWRfM1BMQkV0eC00eFN1MGZrSzVEWXdOSG52eFZTRU5PVTBDekxrQlBGX1NBbFBPdDR2cV83TkkxUy1tdE9SNFYwdnk0YnZSVTdlZXFTcW9ZdVBJMmtDLXNZTWdpaWNRZlNtZlh3dzlLUEpGM0g4ZmxBUEpSXzZTNU5KS25VM1E?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-24T17:21:52.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
     }
   ]
 }
