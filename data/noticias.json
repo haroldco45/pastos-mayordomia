@@ -1,7 +1,266 @@
 {
-  "actualizado": "2026-12-28T18:01:17.274Z",
+  "actualizado": "2026-12-29T01:41:22.162Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1B0RkdXVEZFVk9LMDhKVy1LUWdZSU5pb2F6SzA3bXZYckxyMV83Z3JYVlN4SzU3VlQ3S1hwVW5HWDMtWndBTUk0LXVGU3JOV2NmN0F1NG5BRlhDaTNHb1AxZ1B0WUh5LWRRWHQtbEhLMTA0NmZaOGM5bW5ZSWN0OXBBc0hMN1ZEbEF1X2UwemRxNEFDd2lrTUs0R2s1c2MwRTZCV1AydDlpdVVBUWpiWg?oc=5",
+      "medio": "El Nuevo Dia (Colombia)",
+      "fecha": "2026-12-29T00:33:27.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno anuncia línea de crédito para mecanizar 550.000 fincas ganaderas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS2xVVHM1QjE5azdjdkRNTUs4RUVqYmw0V3pBbkZrd2l1UnFuUjZudmpaNm94emxTWmJ2anlwM2VMT3JaVEV3emQzdjBvWEY1dDdhNXVHaTdxRTNXcmhiNFptTktIdXNuay15U1l1MW1waWtqV19UNUxCc0hKeXo2X2xubWdoclRaWFdPRGlxM2d6SmlLZm0xdXo4ZlZ4YVNuYWY5b2ZHcm03RG1xMFNzMUNIRzUzd3JzbThZRXU4a29mZw?oc=5",
+      "medio": "Eluniversal.com.co",
+      "fecha": "2026-12-29T00:30:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Así como trabajamos para abrir mercados en el exterior, trabajamos para fortalecer a quienes producen en Colombia: Ministro Mauricio Gómez tras reunión con sector lácteo y ganadero",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPYUp5YmVIdzd4aFVJNXBjQ0JUbTZzYnBNWFdCYXBYdU5HUWhVSkdFbjhJallGcVVaTHZwZTBjZXl2eUtSNnp2S1hOVHdiN0hReWlTRkhpb3VuTEhTVWZvRFlGQ29LS1BubWtsMTJYazFsZ1lvaUp4eE1TTHB2VjQ0NFZ3Y203cFBjTkl4andGWU1VdnVSREFiSlhiNmxhWC10RzZTTWFLSjB6NGE4S3VlNVdHMlRabVFiRkxpTjhXQ3dXc0ZXejhFLUtydGxLS19WQ0g2X2Q2cmNhRVBUS043QmhZaWVKaVBrcmNTajZTUlJ6WThjZllnWkF6MXBmU3VjNmhIVWJfVW53RE5hTlhySl9Va2xuTDNjMXVKczRPbnQzN1paYU9HWXZYUmVKNlpiQ19J?oc=5",
+      "medio": "Notas de Actualidad",
+      "fecha": "2026-12-29T00:25:07.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El exdirigente afirmó que buscará acompañar las dos campañas sanitarias previstas contra fiebre aftosa, brucelosis y rabia de origen silvestre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHR2cTdOMVQ5SG5JYklLY3R1eXJmZGEtWFZwOWI5eEdUWjQxblNEVlM1dG1zVDU5bFZMal9QYUZWRE8tanNGbjhyRVJjUkxCbzZfMnRzU2xOd3NkMWppMmhnZHRxNnpLa25KbENYbEVUSDVBMFVwM2VGd2RqcmYzZEVyNTZEZ2NuZGNiOVE4NXVIVkhheFZtU1BReC1Bd1lONS1VX29tdFNkYVFyVEJXa253OUtZQ3Q5VWF4QkZ0LW9YaUVMTjA0U2prdnN6UVFNeXVaX1lpTzBMaUc5QktlVnhsdlVJSjRyX3N3N2E0ZWdaMFdMUDVqeQ?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-29T00:01:45.000Z",
+      "imagen": "",
+      "tema": "Sanidad",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno anunció línea de crédito para mecanizar la ganadería desde febrero",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFc0QVJPY3BnT01DSENVczdqMVV6Yzdvem9LOFY2MkhkZThCTjJjQnhscjRxS2cwbV90eDRYOHhNQUZoczIzYUNiUUN3UnpTcG1laW5jSjRZeWNHOFNjTjNtRk13TDNsSG5XMjR4TDM4MS1qRWM1Q0wtMDVtbGVVYkpMRjlWVGxFN25YLS1RdHJBa1piR1kwMVdoY2NnZi1wMVQwelRKVVdVdw?oc=5",
+      "medio": "Zona Cero",
+      "fecha": "2026-12-28T22:39:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "En Barranquilla Gobierno nacional anunció nuevo acuerdo comercial con Estados Unidos y créditos para la ganadería",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONjA1bUJ2RVJJQklBa0RiVDF4MWF6RkFPVFA4OWNiSF9qZUtIYU12S3lhck5SRU8yZkRrX0N6WXRyVy0wVXlqNXVuM3BzUTdUdXYxSzR5M1Y0ZU9DMmRoY2JRMWlBNVY1bUVHU0FEUTZGcmlnRmtnTGU0TWFaR2VMSkY3bGZDak9iTjVjU2dKWEZmekJyd0taa1ZhY1NOQ2h1cTJESEd4LXg0SHlwbUI4NWhadm5udWlkU19pX09qaXpaenE4T1HSAcYBQVVfeXFMTm5UYlB2ZHBZMDJGSkFvMFhteWRINWhhdWQzdXZMOUR3V3AwZHpRQ0x3dXc4b0k4UGlZcy1kVkwxdmdFOEtoUERLV29IdU9nNUE2eG8xZDJHUmdudTZLN3lneFFyY0dhMUZSYTVSSTFuV2dTSmp2Wk1qN0RlMnlIR2tiYVRjdmo5Wm5uelBuQTBHbUVwd3kzS1F4TG9Sek1rVlprVlNRLUNSTHhtc1pZRUMwVFFWTk1oMFVtUl9VY0Q1ZDFEWmtn?oc=5",
+      "medio": "La FM",
+      "fecha": "2026-12-28T22:33:58.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "De la Espriella propone 16 industrias agroalimentarias en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVmt4eXBwM1U2UTlsamFfaldsM1llTm05SFBPVl94QnYtTklGSGthb0pmOWdWRXl2QXdnNjBUWjFZU0VObmlZUlFjN19ZNHQzYkZJT3ZqdFp0R2tpQWNMMWFPRk12S25PWkZCM2t0N0lHaXQwa0x4WDZtdG51d2dRdGNSMmxZYWgtRE52MXA5MmdaRUFRMWwtSld3VkFZeFZQZGNydl9WcGJ0OVFTSkx3d3FsSlVFR2IzZEJaMkFieVdMTURabi1aQQ?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-28T22:02:43.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno y ganaderos acuerdan hoja de ruta de cinco frentes",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM05vODA4NTBXNWdYT0ZyczJ5Y2NPTEhDQnlzNjlsVlJZSWswWDRhVmpoNzlfZlFsX1N1bEstaWtKQnQtTHJnSHl4bjJ1NGZzVmY1N21mekRTczlPZjlfblF5dzhLaDRDUmFmM09Ec2xkb09SY3l5blF5ZW1zZmR6WlFQaElLOGd2UzFBalZuSzlPQ2FxTUdselU0OHJxbzVUbVktcUpfYnU5UTlLUmxUUWdKWUp4U0hWVVdsNmYtU0ZwWDdYeVg1a19HVWxWb3M?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T21:51:39.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Campo colombiano tendrá impulso agroindustrial: Gobierno De la Espriella anunció créditos y nuevas apuestas para el sector ganadero",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZTR2bWRhMGhkYjZzUmNERUhXelVYZjBJWlR3US1sMHRNb2pGdEJXalI4NTlfLTVtdjV0aHRDV3BJQU1iblFfZHpQZklYSTZpWnlVOGxvYUZZelV3VDJRbzl4MjVrbGs3d0xxZWM1ZU5PQ1phTXQ5SktPVGNLMXYwRjc5Z2RRTkVxNUZiakIzaXhGYy1MZkYwTG5TT3ViRVlSZmM5NU9Ra0pQdXZwLWZoaUJqRUwyUzB1N2ozWTkzcjlENWhud2FyRDNickE0Tng5QkFJQjNsdWx1LWZuR1h0aFJYVWdiRk03S0Q2QVB5TlY3b2wyQ3Q5bDBrV3pUZUlVdkViV0x30gGgAkFVX3lxTE1Lc292Um9MQkxmTi1xTkxwZW5jc3BzWkVOLVJRNldGSjNweEVueHdHR181UjVDTlFqU0lrZVoyTUJjZk9QOUJkNzA3MXFIenhqSmtHSFNrR2MzbkJhTm00Q1dReGdybnJaM2hDUmF5RUp3WTdXR21Pd0twLWlLS1RNLU9DakE1bFhnMWFMdDRFV0JFTk9jV3RCT0JteHV6UEctMGlYdm5TekpNdlNNQnVMNUVtQWcyUjFBUWtndjZFdFJvU0U5Z0RSNFhCOWp2MkNDaTh3clE5M1A2T0V0UFYyb2pSaVc4eDctSFpPLUlMNGk2MkcyNjlFNTZ6S3RFb05rTDdFalpVNXB4cDFPSEFOM1dCbFBERkh1MThvVEtmZA?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-28T21:50:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Productividad agrícola se frena: la alerta que deja 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3B3OThrTkV5ZnNnWFh1WUdGb09TdWRXNzBhX2tNN19mV0o0dVFqQ0gtWkdKS1RCSmtFaGVHUS03R3YwWXFfdkFMQWJkY0YtcjJxVUpqUE42RC1VQUFUZFBqUkJuZjhiYnFRRlJXTmNPTUdGRDRqR2QxTkJLRnNJMlRZRGlEZW8xclhzdUU1emJvTkZ0SmNHenNBUkF1QQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T21:43:25.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Desde Barranquilla, Gobierno estructura plan de créditos para impulsar sector ganadero",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaWVCdEE0ZXdaMDB0V3M0VUJzSEowV254bVdUal8zVHhoY2hnYVM4NVg4R0NfTmZfV2JxaFFZUmxjTmd3T0NJb0ZfM0plVzBzWFgzdGVSamdGY2pILUoydjgyRDU4WDRHdjVHdlNNRGp3MzhsYy1YeGVVVHlwYm9RWTg3eGt3bG8wUWpFQnhhQjZwNWQ1aFpMUzh2bWVLTlpNbENiWmtsUnN6X25YNUtwNVpselpublFrRGotT2pUdElaSXFmM3Foei1Ca9IB2AFBVV95cUxNc2dneTEyd0ctOVllcUU1S0owOFJzb3ozajR4RzJ0Wk5BamlDUXVhaDlpZzlGTHc2Q3IyLVBKSjcxR2hRODdWMm5xRFAyMVk1a0FTNzd6M0haNVVzaHNmMXFER0ZMZHZYaktNbHAwX3BfcjBrWENhUzB0cjhwTTQ1OTRhTW40a29qZDBQLVY4b2dpdEtvV1g2TVUyenNVLWc0SV9JY09tNW1QSm8zblJvUHBMRVdvRVRNODZncFByd1RndDVnZFNEYlV0T2FlbVgyc0wzeG5KeFY?oc=5",
+      "medio": "Blu Radio",
+      "fecha": "2026-12-28T21:40:16.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Dos veces desplazados por la violencia y renacieron con el ganado",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenkxbUVER09ZZFZXNkFrUXpEeUJQcXAwSk5HNzdTV3AxTlVFUkRpb3kwbDBIMndYbnFGZ2lyWmJpVENVOWdlVjVmVE1abTB1TWZJTnJGeC1mX3k0Wkx1ZWFSd2pUZG1sYmJQR0VJbDNuWHAxdjQwWWlEelF3aUlUWUtoM19JcTdHMnZzNGhvLTRVTWNmSkdIS0w2bmx5ZC1KSjBtU3RiRUFMOUU?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T21:08:12.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "EE. UU. se queda corto de carne y dispara sus importaciones",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjZVakxWbF9LakhHd1lodC1DMG85Y1VsUlQxNzYtUE1JaElMdkpjdkRjYzFBYVFQdE5mUTdoOGpOMlE5dWlHWHh3VEE0Y0FrbVVLWVpCMG5uV3RWV1hNbHJmNFhjRG5wVG0xRWV5YWFsUnBTWDZGbUMzRmtOMTBxLUpURWJvdTc4WnZwN2pKTGhOalRTOEFLb2JqTzFkNWlT?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T20:28:33.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "China permitirá importar 2,74 millones de toneladas de carne en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREhXdTNFTUhOcUREa0pXQ2RldlZRcUpXaGpJUE9EZFJIRlA1OTFmUXdtXzA4YlR2bzM5UmJYMG0xTzFteWFBV0FJZU1kYzlsZ3lGd0RWYkNZT05CRDdGNDJlU2w2YjRuUU5td0FPMlpTb1JsMGlkeEVmbHd4ZHBELXhjSXFsaTlWS0YwNUlIeWxOcHhrNmh4Y2o2Sjl2YUVxSm1ENlcwVHY3QlhWUzJR?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T20:27:18.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El año cierra con remisión de leche récord, mayores exportaciones, pero con menor precio",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXF0bEVOUktqZ0x5UlVZb3hnN19sN1FGWS1CNjJZeHJ3Q250eU9ueFpJSG9xMTJCZmdmLWZzcHhxcjJuMi1FZ0gzdV9aeThXT19fd2FDNTRmLTF0U0JsQ3JSbXhJM0toYzluSmJCNGotLVlQNk41NjR0MWotdlFYcDR1UlRPd2g5dDFMV242WGFZdDFhZmFZVUFsNTJuV1dXbVdSVDhDMnlvZU02V3BaZl92ZGQwSjdE?oc=5",
+      "medio": "Blasina y Asociados",
+      "fecha": "2026-12-28T20:11:33.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Australia acelera envíos de carne a China: lo que cambia para Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTU96aEFmNGtDbVAzN2tNamp5UnRFOXJIeVA0bHJGRWY0cWp6UklVbWVYS0gzX2R1YTJaVDdiWmhCSTMzbnlKQktZT25aSmxNU0ZRM3dlWkwxZ0huaVlXYU1UUGRQMFFIMFVMQmZzTnlYdldBZGY2Z1VNZnpxSUFsX2ppdDRWTURNTkZHLTNaLUNpVDZXUlhiakJFbjRrRC1CaG5WMHZiRkpUSmhRMnJoSA?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T20:11:31.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Importaciones de lácteos superan 100.000 toneladas en 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVaMUhCNXZ6Zkd0WXlOS1BQOTd6VEwwenV1QlBzS1pDTTcwa3d0OVRXSV9jVnVWLXhsU19LZGx4RnVFTEs3bnFXYUJ6dWp1YjFIdE5zRWFmRHo5QTNmLTE2MDVoenBJdEwyTjQ4QnAxdHVIT1B5UkFKSkNPaEJ4TGFnYkRvRmNncTZnSDlRQldNVkc3Rm1RZ0xYMWZoVEJ5b0NQTTcwbWRMbUZBNTlzRTJ5RzQ0bE80?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T20:05:02.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Colombia impulsa la agroindustrialización para convertir la Orinoquía y La Mojana en regiones líderes en producción agrícola y ganadera",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWNtZmt6LVBvQ1gxUUl1X3p2dTBnQzJDTXR6ZTQzU2M4WUZwS3RWcVNBYUw4Rm8zVkhBeVZDY1p5YjN4cGI0dFpXM0Y2a3daSURMaWM4bWxlQ3NsUEt2ZDh1b1FtMXcxZ2w2R3BwQi1CSUZxLXdvblhZZzhZdkZROXIwSDhwc0FJZ1UtSTZZaWw1dVFnYVhUUzBtUTVwWVp5Nk02dEotbUg5WFpEZ2MxeEFaR2FSVUYxdWJuSDBKSElHNTA4ZU9zclpNTjlwSjBCMUI0b0hjZG9GaEtnN1NQYlNIVHhFanNiYkhBbkxvNEZnWEdSZ1E4?oc=5",
+      "medio": "Uruguay Al Día",
+      "fecha": "2026-12-28T20:02:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Avanza transformación de 1.000 fincas en Cundinamarca y Boyacá",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYl9OM2Z0YTZadjB4X0ZGSWpMbGthUWVfYVpOcngwSjlicDlSQVN4UXVZRnZpeUwtRW1FQjFnczVPOGFqWHk1WVJ4THBVNXhZUEc0eUNhdFdNY2RIUG91WW5SOTJDaW1WSlBkeVNtNDhnQ21DMmRtYkU3RXFwWWFxSXo0M2NkZkVPTlVEZThtNzBWQk56R3ZUQ2FmMFVhcGFwNlNPdDNoOWFIMnRHWXMtRnhHWnVrVHJma2QwTGR5Z2V5NEppaksteEFHcG1wN1RoOTduZQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T19:56:45.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El mercado de ganado de Silleda hace historia: 63.629 reses y ventas por casi 68 millones de euros en un solo año",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZ2QWVUS2dST3FhX2F6MFhUbHBFX094emtwVkFvbktwMl9IODBieW1DNGxfTVBLNXZQVzl5SEl3Sjd4U01aWFVpUlFVRVE3SlM3Q2hucVllSjBJaTBRMjZDQlN3Z1ZxdFRsem85ZDltZHdGbl9NOS1mMmU2ajZNRWtRTW43VWZ4T0p1WW4wMXRnY3RaY1Y5Rnp3SndOTHlrdnJLazVCREVkd1dwMFZWS1VTcVhISnhz0gG-AUFVX3lxTE1ZN2dYaUhUNkwta1NQUmxfRVNNNGJXSGIyajhhRkExbmdUZDl0aXRMeE5fSlpiRFdVdTA2Vi1ILVVqNUxNWjMtOEhBUzRVUUllUTJScUkwSDBkcjY5MFBBRGJ6QUZsYl9Qb2J6RVVhTjlqd0szQ1NLYVNXUjdfdmdVcUFQVzRDaENyOFplTTRhbE1yVzNmWThrMGQ3UklJa2NDYU9DU0JWVERVN0w4TTBPM2UwRUNJSS1MMU1jY1E?oc=5",
+      "medio": "El Correo Gallego",
+      "fecha": "2026-12-28T19:35:59.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "MinAgricultura anunció línea de crédito para mecanizar fincas ganaderas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGtBQVJxbEwySFRlNzZQRklwSWo4OFAwZ09fcG9TbmJYTWpVYTVoUEhLeVJBOUZ6YkYzV1BzcVBwb1ZKdlVWTmhIcmNnQTBUTmFFUHluRlIyUWFVQmdBVVZrb0t2eDB4VkVmVWVqdXEyTWx6cHpFOEpYZzFNMVh0THBRN0dOZWctRmtnZWhucTU2YUw2RXRnWGdabGRJakgyOXJuMVlIaHJDS0VEaXd5b216YWVVc3hCZEdueEUtTk9PQmI1?oc=5",
+      "medio": "hoy diario del magdalena",
+      "fecha": "2026-12-28T19:25:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gran Feria Ganadera 2026 abre festividades en Cáqueza",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWJyeFAxeXFKclg3VjhUb0dIYzBVQy1KTWJWVE43cGFDUFdYVkt0UVZGSU43OFBPTHlURzUzWjN4UUgwWTh0dDFkaXFtejR2RElVNERadTNLbjJfRjRjcWFOVGxUOTdIUWk5V2xMR3Y0QnZmS01JOU9GZlZ1eXg4bmNZczdweDdZbThvbFdtTFlDTTJWSklHRW9PWFJlaXlFMVBTSV94YmNRSm1NSWhHWHdR?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-28T19:24:21.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Cierra una instalación lechera emblemática en Catamarca: Milkaut del NOA despidió a casi todos sus empleados",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT3NQdmtJaDQ1aGpSclp5eDR3Z0ZVMHV6c040Z2lBZzJ0anduOGE4dTVlWHpxWnRZbGd5ZjJBQTA5V0lEWTVLWmJSZGk0RHpYdWgyTDkycGEyM1psQXU3aGNhRlB3eXVFdU9PbjZ6UXRkMFJFNUtiVXdLUXdCWk1DeXFadmoxME94emFHX0RDNU9naXpZLUVYN3Fxcm84QjdyS0wzdk16czNNV1lHQjJENnZNSXU4TUd4YTdUd1RqWHNaaC1qMXB1X2V3UGx5YzY0Ry13OE85T3pocTU2dFBJY0RZV1hWOHfSAYICQVVfeXFMT3JkSXVaOEZOd3F4NlV5dE51aVpYOGRnODduTFFWNlBaX2kxTTk1ZnlrQjNaRnVKUVhEZzROREV4M2YwbnJrNi03QU41MWZmSGktQVJZS3ZJS29FaW1nd0tRY1Jua3dPeFdGRWwxZXlKNldNV1JmLThBSUNCckRPV3V4Y2tMX3RyeUpsZ3Bmb2xocWVSM1pwNDJYUXZoWUhHZVFwald2MU8wOXlXWExkSGF5UWFoc0pqNUl5aDF3TnBZLVVKQzlkRXN1QnVlVjV6LW5PVFdYS3VjVjZxWVhlTkVBZ1VFUmRZNG9WWnVNS1ZwczZSNWctb2RDMkRCUWFrOFNR?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-28T19:20:00.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno anuncia créditos para mecanizar 550.000 predios ganaderos y fortalecer la competitividad del sector",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHNoeHF0ZDhUdXpWdkdfSjNNLUdfaGVxZF9HS1NFTnpmMmRIb1BWQ1d2RUhXUWI5Z3hKRTRGbkxEckJhUmtxUUh5T2Q0d25ockFHVnBwc0VsajlQcDdBZUpXZ3lPclpSbjJTUGIzWmNLa0pZMjFhXzR5eE9STVN5VW5tRW5VTDJxMXZsLVF3MHpvY012UXRTZ2dkNmZEeGVoekRLN0VzUy11VmhjX2I2b0kxV1dSeTZ5WEtwVFBObzMwYVBJVkZDMzQyNk55S2paMkdvOTk0U0pJX1N4QlNaTmxFVQ?oc=5",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-28T19:08:04.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno anuncia línea de crédito para mecanizar la ganadería en 2027",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZE5XU3RuNGVuT3VkbmZvUzZfa241UFRTeUZubGlwY0ZsVC0wRjBuWWNXZURmOG1nUzRPNDRwX3FHRUVQMWg4UzlicmNlQXdUR2JfVmJLQVhKTzBrYnBndk1GWThWQm1VbkVBRkJma2ZaVFhMNExaMzRJZTdQdGMtWWQ1dHBJZ1ZfaWluS3c1aVloWUdPUy1pYUZ5UGlKeEsteDlKaFBBMNIBuwFBVV95cUxPOExkd3pwMEJNQzRERDZCWFgzMXBjY3VRMmVnYjFVOVFEckJDQ2ctYlNhTFQwbmZTMU80NmV6M3JmUjh4S1Q5OXg4dG5WRU5JWlNHdkpNLTZ2SFIxbmUtVy1oM1REdmtvUmwtYU90M2YyYUl2RlFLYk1mRWczOUpsUVNLRE51dnhYejFTVm1ROHlLaDRHTjBKSldmN3V4eWt6LUJxdkZlMmp4TS1Xd0E0YURVeURQV29BbHBZ?oc=5",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-28T18:55:59.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El Gobierno de Canarias convoca las ayudas del POSEI a la producción de cultivos forrajeros",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1B2UFV2NHNDcEhJU21XbktmTnpTMzF1MFdETHp2eFNWbnVvREdlX0ZOUF9xWFZkNVJDaDNlcExlaFJxaXozR1JLRlNMNnAtenBLRmdXaDc0RHl3bUZsd1JDZFZnUXIxVzVoaUVqRFl2Z0FfTnZfbjNTSS1CemNDOHVmMmY1STJ1em5YdHJNMWdTbVpfSWpHcENray16alBSeTB6WWN3LXFJX09hSnVmNnpITVFoRFc2RkR5VEw4UGlLS2s?oc=5",
+      "medio": "Gomera Verde",
+      "fecha": "2026-12-28T18:35:43.000Z",
+      "imagen": "",
+      "tema": "Pastos"
+    },
     {
       "titulo": "Ganadería Valparaíso Menegua logra exportar en cuatro años",
       "resumen": "",
@@ -9,8 +268,16 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T15:42:54.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Gobierno anuncia línea de crédito para modernización de fincas ganaderas en Colombia desde febrero de 2027",
+      "resumen": "El Gobierno lanzará en 2027 una línea de crédito para modernizar fincas ganaderas y mejorar la productividad de pequeños productores.",
+      "link": "https://www.pulzo.com/economia/gobierno-de-colombia-anuncia-linea-de-credito-2027-para-modernizar-ganaderia-y-apoyar-pequenos-productores-PP5389889A",
+      "medio": "Pulzo",
+      "fecha": "2026-12-28T15:41:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1mTmr_WD8_hCuxx1rOmdMw&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "No caiga por inocente: mitos ganaderos que dañan su hato",
@@ -19,8 +286,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T15:40:32.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ganado gordo y premios en juego por el mejor lote en el Meta",
@@ -29,8 +295,16 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T15:29:11.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Lecheros y ganaderos le contaron al Gobierno sus dudas por el acuerdo comercial con EE. UU.",
+      "resumen": "Colombia aceptó quitar barreras a los lácteos de EE. UU. Esto les respondió el Gobierno a los lecheros y ganaderos del país.",
+      "link": "https://www.msn.com/es-co/noticias/nacional/lecheros-y-ganaderos-le-contaron-al-gobierno-sus-dudas-por-el-acuerdo-comercial-con-ee-uu/ar-AA2kvsNP",
+      "medio": "El Espectador on MSN",
+      "fecha": "2026-12-28T15:27:03.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.34iO8-oRyDgau7hpHM3rmA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Gadolando pide fijar precios de la leche durante tres a cuatro meses en Brasil",
@@ -43,14 +317,22 @@
       "sinFoto": true
     },
     {
+      "titulo": "Ganadería Tropical Busca Reducir Su Impacto Ambiental con Alternativas Contra el Metano",
+      "resumen": "México busca alternativas para reducir las emisiones de metano de la ganadería, actividad que aporta entre 40 y 41% de las emisiones antropogénicas ...",
+      "link": "https://diariocambio22.mx/ganaderia-tropical-busca-reducir-su-impacto-ambiental-con-alternativas-contra-el-metano/",
+      "medio": "Diario Cambio 22",
+      "fecha": "2026-12-28T14:54:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.32ZFrFp2Ye3PVoIWipSbNQ&pid=News",
+      "tema": "Pastos"
+    },
+    {
       "titulo": "Canarias destina 225.000 euros en ayudas a cultivos forrajeros para abaratar la alimentación del ganado",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTNqQ1c4SkJVVlFkMVJUdUwxRXlmX3lvX05wUVBPSy0xVURFQW82SjBYbVJpRS1BeEFUbFA4eDJWaFpkTUVCSzFHUWVqVUswUE9ZTmhEZjk1ek1wS1Jual9KOVRZZ1Ffanc0c2VZd1lRLTBDRTFSRTNkR0djYk1sa3Q1bzRid0JfdnhBMFBoQ0J3VHB3Z3ctUlJyQ3ZyQQ?oc=5",
       "medio": "El Digital Sur",
       "fecha": "2026-12-28T14:06:01.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "MinAgricultura cuestiona falta de preparación del sector ganadero frente al TLC con EE.UU. - GS NOTICIAS.COM",
@@ -69,8 +351,7 @@
       "medio": "El Time",
       "fecha": "2026-12-28T13:47:18.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "UNTRM e INIA avanzan en el desarrollo de una nueva variedad de raigrás adaptada a Amazonas",
@@ -79,8 +360,34 @@
       "medio": "AGROPERÚ Informa",
       "fecha": "2026-12-28T13:03:59.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
+    },
+    {
+      "titulo": "Ministro de Agricultura anuncia una línea de crédito para la mecanización de algunos sectores de la ganadería",
+      "resumen": "Busca beneficiar a 500.000 familias desde febrero de 2027. Además se pondrá en marcha un plan de cinco prioridades.",
+      "link": "https://www.msn.com/es-co/noticias/otras/ministro-de-agricultura-anuncia-una-l%C3%ADnea-de-cr%C3%A9dito-para-la-mecanizaci%C3%B3n-de-algunos-sectores-de-la-ganader%C3%ADa/ar-AA2kugJ9",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-28T12:29:21.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ebEa1hJaakiMQB-hoRSeKg&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Tamberos reciben el precio más bajo por litro de leche de los últimos 10 años",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNenpvbDBqWHRhMndpWkJjN2FjTEVBS1U4Y18yZlRINVNDeEdqaktuRDNCbkVGbEc3bGRXRkdmajZVOHlWSmpCX3ByYS1HQXoybkZ4Z01vc0NGLWgxdThrWEp6Rlc2MjRNMzZVMkw2Z3M1eVlCQlE3UHFiaFcza2RHVlE2ODluNFprdUlZ?oc=5",
+      "medio": "Yahoo",
+      "fecha": "2026-12-28T12:22:00.000Z",
+      "imagen": "",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "Gobierno anuncia en Barranquilla créditos para modernizar la ganadería y mesas de trabajo con gremios",
+      "resumen": "Barranquilla fue escenario este lunes 28 de diciembre de una reunión entre el Gobierno nacional y representantes de los principales gremios agropecuarios del ...",
+      "link": "https://diariolalibertad.com/2026/12/28/gobierno-anuncia-en-barranquilla-creditos-para-modernizar-la-ganaderia-y-mesas-de-trabajo-con-gremios/",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-28T12:18:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.u2nfyYz8mGjkNEhCFq_x8A&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Canarias abre una nueva convocatoria para incentivar la producción de cultivos forrajeros",
@@ -93,14 +400,31 @@
       "sinFoto": true
     },
     {
+      "titulo": "Así avanza proyecto que busca transformar mil fincas de Cundinamarca y Boyacá",
+      "resumen": "Productores de Cundinamarca y Boyacá adoptan sistemas sostenibles e insumos gracias al convenio entre Fedegán, FNG y la CAR en 1.000 predios.",
+      "link": "https://www.contextoganadero.com/articulo/ganaderos-cuentan-como-avanza-proyecto-que-busca-transformar-1-000-fincas-de-cundinamarca-boyaca",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-28T11:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qIpOjR-8i8c_VHW2c0MzvA&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Fedegán-FNG impulsa clúster de proteína animal inteligente",
+      "resumen": "Instituciones del Norte de Santander avanzan con la perspectiva de convertir la actividad en el principal renglón de la economía ...",
+      "link": "https://www.contextoganadero.com/articulo/fedegan-fng-impulsa-cluster-de-proteina-animal-inteligente",
+      "medio": "CONtexto Ganadero",
+      "fecha": "2026-12-28T11:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qgYKsJ9LBd8lUvSfeL-5qw&pid=News",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "El Gobierno de Canarias abre las ayudas del POSEI a los forrajes: hasta 600 euros por hectárea para ganaderos de La Palma",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91eVcwR0hrMjd0aGktZmk3VDczVHNveVpoTzRPWFFWbXRLV25Qc2R5R2pJMmNFRlZGMzBHa0FZSUhDaEhMMk1PcGdESENtR09xazdVYW9lVG1OWkdzWWZSZzdpQ0IwUjRmYll2YTVzSUEzZEhIWGxkR1ZnSGlWTUU?oc=5",
       "medio": "El Faro de La Palma",
       "fecha": "2026-12-28T11:37:48.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Canarias lanza 225.000 euros en ayudas POSEI para que los ganaderos cultiven su propio forraje",
@@ -109,8 +433,43 @@
       "medio": "Canarias en Pleno",
       "fecha": "2026-12-28T11:23:59.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
+    },
+    {
+      "titulo": "Gobierno revela plan para convertir a Colombia en potencia agroindustrial: estos son los proyectos",
+      "resumen": "El eje central de la iniciativa es la creación de una Red Nacional de Agroindustrialización que promueva la instalación de 16 tipos de plantas.",
+      "link": "https://www.msn.com/es-co/noticias/otras/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/ar-AA2kuEiF",
+      "medio": "Valora Analitik on MSN",
+      "fecha": "2026-12-28T11:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.I18IXcVqUrvNuytOefZ8QQ&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "El Tigre sacó a Lafaurie de Fedegán y puso en alerta a arroceros, lecheros y avicultores",
+      "resumen": "Tras 22 años en Fedegán, José Félix Lafaurie dejó el cargo en medio de tensiones con el gobierno de De la Espriella, que ahora choca con otros gremios del agro ...",
+      "link": "https://www.las2orillas.co/el-tigre-saco-a-lafaurie-de-fedegan-y-puso-en-alerta-a-arroceros-lecheros-y-avicultores/",
+      "medio": "Las2orillas",
+      "fecha": "2026-12-28T11:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.fHgpycG9xOLtd9buc4oO9Q&pid=News",
+      "tema": "Fedegán"
+    },
+    {
+      "titulo": "Gobierno activará en febrero línea de crédito para mecanizar la ganadería colombiana",
+      "resumen": "El Gobierno nacional anunció la puesta en marcha, a partir del primero de febrero, de una línea de crédito destinada a impulsar la mecanización y modernización de la ganadería en Colombia, con el ...",
+      "link": "https://www.elheraldo.co/colombia/2026/12/28/gobierno-activara-en-febrero-linea-de-credito-para-mecanizar-la-ganaderia-colombiana/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-28T10:49:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.8Sn7-NRJziqT0Bw9kJeyLQ&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "José Félix Lafaurie anunció que buscará volver a importante cargo en Fedegán en el 2027: “Me postularé”",
+      "resumen": "El exdirigente afirmó que buscará acompañar las dos campañas sanitarias previstas contra fiebre aftosa, brucelosis y rabia de origen silvestre ...",
+      "link": "https://www.infobae.com/colombia/2026/12/28/jose-felix-lafaurie-anuncio-que-buscara-volver-a-importante-cargo-en-fedegan-en-el-2027-me-postulare/",
+      "medio": "Infobae",
+      "fecha": "2026-12-28T10:23:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.QTQyx-Xlu_OrXJP2_CXdHA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Este es el plan de Abelardo de la Espriella para convertir a Colombia en una “potencia agroindustrial”: “Una estrategia integral de transformación del campo colombiano”",
@@ -120,6 +479,24 @@
       "fecha": "2026-12-28T09:23:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.sYaChNE42jsGuQ4TTMPrzg&pid=News",
       "tema": "Ganadería"
+    },
+    {
+      "titulo": "Lluvias fuertes y tormentas eléctricas llegarán a varias regiones de Colombia en Año Nuevo: Ideam entrega pronóstico",
+      "resumen": "El Ideam ha mencionado que habrá lluvias en estas regiones de Colombia, mientras que se intensifica el calor extremo en otras.",
+      "link": "https://www.lafm.com.co/sociedad/ideam-pronostico-temperatura-colombia-finalizar-diciembre-2026-421530",
+      "medio": "La FM",
+      "fecha": "2026-12-28T07:35:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lng-1aJ3CERUDHma2Ef03A&pid=News",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "“Estamos más unidos que nunca”: ministro de Comercio sobre el acuerdo con Estados Unidos",
+      "resumen": "Desde Barranquilla, el ministro de Comercio, Mauricio Gómez Amín, aseguró que existe un trabajo conjunto para fortalecer la productividad.",
+      "link": "https://caracol.com.co/2026/12/28/estamos-mas-unidos-que-nunca-ministro-de-comercio-sobre-el-acuerdo-con-estados-unidos/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-28T06:17:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.zulVWExiLrHm7ObVBgej_g&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Colombia: la amenaza del Gobierno de sacar a Caquetá y Putumayo de la Amazonía alerta sobre los intereses extractivos en esos departamentos",
@@ -213,8 +590,7 @@
       "medio": "Despertar Entrerriano",
       "fecha": "2026-12-27T11:42:35.000Z",
       "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
+      "tema": "Leche"
     },
     {
       "titulo": "Estos son los alimentos en Colombia que más subirían de precio el año entrante",
@@ -232,8 +608,7 @@
       "medio": "Los Noticieristas",
       "fecha": "2026-12-27T02:01:25.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "El trabajo de llano: así es un día del llanero entre ganado, café y cantos",
@@ -252,8 +627,7 @@
       "medio": "Debate",
       "fecha": "2026-12-26T21:05:40.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "El ganado sonorense de exportación se vendió en 2026 a 4 dólares por libra, un precio récord según la Unión Ganadera",
@@ -262,8 +636,7 @@
       "medio": "El Imparcial",
       "fecha": "2026-12-26T16:34:38.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "La gratitud de lo construido",
@@ -281,8 +654,7 @@
       "medio": "Vanguardia",
       "fecha": "2026-12-26T06:00:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "México intenta recuperarse del gusano barrenador tras perder 2.615 millones en exportaciones",
@@ -291,8 +663,7 @@
       "medio": "Libertad Digital",
       "fecha": "2026-12-26T04:15:05.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "La Agencia de Desarrollo Rural (ADR) benefició a 633 productores de 10 municipios del departamento con 1.346 toneladas de alimento para el ganado. La intervención busca reducir las pérdidas económicas asociadas a la variabilidad climática. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
@@ -301,8 +672,7 @@
       "medio": "Facebook",
       "fecha": "2026-12-26T03:01:04.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Frigopotrero, el negocio de la ilegalidad",
@@ -347,8 +717,7 @@
       "medio": "Economipedia",
       "fecha": "2026-12-25T09:31:07.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "La próxima frontera de la ganadería colombiana",
@@ -395,8 +764,7 @@
       "medio": "Agencia Andina",
       "fecha": "2026-12-24T22:51:00.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Compras de ganado del USDA suman 7,814 cabezas el 24 de dic. - Noticias y Estadísticas",
@@ -415,8 +783,7 @@
       "medio": "Agronegocios",
       "fecha": "2026-12-24T19:02:18.000Z",
       "imagen": "",
-      "tema": "Clima",
-      "sinFoto": true
+      "tema": "Clima"
     },
     {
       "titulo": "Suben los precios del ganado en Nebraska y el cinturón maicero occidental - Noticias y Estadísticas",
@@ -455,8 +822,7 @@
       "medio": "La Razón",
       "fecha": "2026-12-24T16:09:13.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Potencial del modelo OMEC de Tauramena ilusiona a la ganadería",
@@ -465,8 +831,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-24T14:13:19.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Bolivia exporta 375 embriones bovinos a Guatemala y apunta a nuevos mercados en 2027",
@@ -484,370 +849,6 @@
       "medio": "Agronegocios",
       "fecha": "2026-12-24T13:56:48.000Z",
       "imagen": "",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Ganadería en la Navidad: leche y carne en la cena",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG40QWQ0Sm41UldDb2psYklXTXhuWXdLb0h0OVFSdU9xdWtJcWZQQTJYUjZ1aDhfQjZVOU1YRXlsWDU2YXRaYjVDMGY0c1NkTUdDSEU1dGdPQWpWMGdRWUZZc0VPTmpoSk1YMy1SSElkSTg2Q1RZNGRhZlUySklOMzBOd1ZpWW53WHU5VUdBUWIxZHBRRjFyaFhwQmtBZl91TDVPUkY1NXo?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-24T12:00:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Para qué ordeñar si es más barato importar?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb25MQ0t4ZlJqS0FvUU5Kd29IRWhVWmJZdmVvaEphNjZBbk5NNjFxcDJ3TGwwbmRQVGlnQ2RCR0hibHhUTV9VaURLNHR3Q0tQWm5UeUpQUjJrbDNpZzlaY3ZPcWxkcW1XdzhJWDVpaHFIb2xMQ2ZtLWVSTWVITXNNTzRBdF9tazlFdFZwWTNpQi1vRlZO0gGaAUFVX3lxTE9OWjZDUUdYOGJBQW5sNXVsY1pZN2wyS2w0elo4WENaWFRRYUEyZURGNXZZTEpSTE5oRzljYmhHVE5ZZ1VtRXM1d2hiMm9GbEtoalZNeTFZd2pVcHkwQUJhaW1ZSWd1ZE9ySGJ5S0NvLV9mYUx1WncwTXZRTldjMnFNNUgtdVdIVzdYOWRfdngwV19QN2lRYXlNRUE?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-24T11:11:29.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Sonora busca recuperar su hato bovino en 2027 tras caída de hasta 40%",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDA4UHFjQUpJUnFqMjBLakllMWs2dS10Vi1Rb3NMb21wYlM0eUtEU25oeFNCd1l6U21rUkFfbDM1X1ppVzd1Z2IyOUJlbkpYZ3JNelpVUFNOakpBMDcxV1FlbHJOVEdzMXhPcVM2amJmSGQ1c3hRT2QtdzV3WHBGRzdldVB3OFpwTVFXVjc1dUpYcGtsX3p0VE5CaENxTWJGQXJyQ3lB?oc=5",
-      "medio": "Ganaderia.com",
-      "fecha": "2026-12-24T11:00:00.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "El pronóstico del clima para esta Navidad: lluvias en el occidente y temperaturas de hasta 40 grados en varias ciudades de Colombia",
-      "resumen": "El Ideam anticipa altas temperaturas en varias ciudades durante las celebraciones de Navidad y el fin de semana.",
-      "link": "https://www.msn.com/es-co/el-tiempo/meteorolog%C3%ADa/el-pron%C3%B3stico-del-clima-para-esta-navidad-lluvias-en-el-occidente-y-temperaturas-de-hasta-40-grados-en-varias-ciudades-de-colombia/ar-AA2khI0f",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-24T09:55:26.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT._0Uw8T1gDqRmeCu8IihkIQ&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Exportaciones y regiones, la mira del nuevo líder de Fedegán para 2027",
-      "resumen": "Nuevo rumbo en la ganadería colombiana. Augusto Beltrán asume Fedegán con la mira puesta en las exportaciones y las regiones en 2027. Tras 22 años bajo el liderazgo de José Félix Lafaurie, el economis ...",
-      "link": "https://www.corrillos.com.co/exportaciones-y-regiones-la-mira-del-nuevo-lider-de-fedegan-para-2027/",
-      "medio": "Corrillos",
-      "fecha": "2026-12-24T09:30:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.3OeqlA3TtcihJXbXnsu_IQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "«En EE. UU. celebran y en Colombia se lamentan»: Lafaurie advierte incertidumbre en el agro por acuerdo comercial",
-      "resumen": "José Félix Lafaurie, expresidente ejecutivo de Fedegán, cuestionó el alcance del acuerdo comercial negociado entre Colombia y Estados Unidos, luego de que el ...",
-      "link": "https://diariolalibertad.com/2026/12/24/en-ee-uu-celebran-y-en-colombia-se-lamentan-lafaurie-advierte-incertidumbre-en-el-agro-por-acuerdo-comercial/",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-24T08:53:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.3vndviGRCjVUndqSYDBDng&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Pronóstico del Ideam para Colombia durante el fin de semana del 25 al 27 de diciembre",
-      "resumen": "El panorama climático para las festividades tendrá contrastes: lluvias intensas en algunas regiones y calor extremo en varias capitales.",
-      "link": "https://www.semana.com/nacion/articulo/pronostico-del-ideam-para-colombia-durante-el-fin-de-semana-del-25-al-27-de-diciembre/202656/",
-      "medio": "Semana",
-      "fecha": "2026-12-24T08:53:00.000Z",
-      "imagen": "https://www.semana.com/resizer/v2/FK2SW6KSZNBCXM3FWKS24LDVBA.png?auth=059929f2026727e39f426c44ae396c992e4c60db2227d2d0194b966224528395&smart=true&quality=75&width=1280&height=720",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Huila enfrenta temperaturas extremas y crece la preocupación por el agua",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUN6QWNMX3pCdEJqWG1RN3FxTmJsU2RtOHk4YUFNM2hqTWQ2Zms2QmFrUW5GTFEtVEN6N3NZenRoWWk4dExGbGRQMDMwYlh0UWo3eXIwcXdHQkJKaFFtSGs3Si1RSk5NbmpYcUJ6Y2hTY2VLUzhBWHdMSS15c29JZWNJUTA0T1JaeFBENmRTLUI5TUVkMVp2QklEXzhjTEpQamc?oc=5",
-      "medio": "Diario del Huila",
-      "fecha": "2026-12-24T08:24:01.000Z",
-      "imagen": "",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "¿Cuál será el clima en Navidad 2026?: IDEAM revela el pronóstico del clima en Colombia del 24 al 27 de diciembre",
-      "resumen": "¿Lloverá en Navidad? El Ideam publicó el pronóstico del clima en Colombia del 24 al 27 de diciembre del 2026. Conoce las regiones afectadas. Ver más.",
-      "link": "https://newsroom.rcnradio.com/colombia/cual-sera-el-clima-en-navidad-2026-ideam-revela-el-pronostico-del-clima-en-colombia-del-24-al-27-de-diciembre",
-      "medio": "newsroom.rcnradio",
-      "fecha": "2026-12-24T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7yaR4RHBNId_voClEwNPZA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "¿Cómo les fue a los productores de leche del Huila en 2026?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUZGUzdVc3Q2TGFZYkFvWmNhNnh2WjhLZ3VQbTJmOUJUcVNUUzk0Z2hmTXdPQ2FpVFhJOGxNYjk3ZXQtaUZOZ0NTM1hMY1VQb3hRU01uQmhBY05qUEpMcVZEYmhNczM5d0pKcWZZekhjN3pFSG1JOFFhZXlkSlVKSm1XSjZRaHBHSHRmZGlB?oc=5",
-      "medio": "Diario del Huila",
-      "fecha": "2026-12-24T06:52:57.000Z",
-      "imagen": "",
-      "tema": "Leche",
-      "sinFoto": true
-    },
-    {
-      "titulo": "¿Lloverá en Navidad? Ideam revela las zonas de Colombia con fuertes lluvias y calor de hasta 40 °C",
-      "resumen": "Así lo informó el Instituto de Hidrología, Meteorología y Estudios Ambientales.",
-      "link": "https://www.msn.com/es-co/noticias/otras/llover%C3%A1-en-navidad-ideam-revela-las-zonas-de-colombia-con-fuertes-lluvias-y-calor-de-hasta-40-c/ar-AA2kgLmD",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-24T05:34:10.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.to8yYQnbKDNIYxYuDXFRXg&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Nuevo presidente de Fedegán advierte de los retos y alertas que enfrenta la ganadería",
-      "resumen": "El líder gremial se refirió a la relación entre Fedegán y el Gobierno y el acuerdo comercial entre Colombia y Estados Unidos.",
-      "link": "https://www.elespectador.com/economia/nuevo-presidente-de-fedegan-advierte-de-los-retos-y-alertas-que-enfrenta-la-ganaderia/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-24T05:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.UESPkkkpUcWqLOFf-wM3_A&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "IDEAM pronostica lluvias en Colombia durante Navidad y temperaturas de hasta 40 grados",
-      "resumen": "El IDEAM pronostica lluvias en el occidente de Colombia durante Navidad y temperaturas de hasta 40 °C en varias ciudades del país. Conozca el pronóstico.",
-      "link": "https://www.publimetro.co/noticias/2026/12/24/navidad-con-lluvias-y-temperaturas-de-hasta-40-c-estas-son-las-alertas-del-ideam-para-todo-el-pais/",
-      "medio": "Publimetro",
-      "fecha": "2026-12-24T04:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-wNSj8jRIx762TI5zAoyUQ&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Este es el pronóstico del tiempo en el país para la víspera de Navidad, según el Ideam",
-      "resumen": "Para este jueves 24 de diciembre, en vísperas de Navidad, el Ideam prevé que predomine el tiempo seco en amplios sectores del norte, centro y oriente del país, aunque podrían presentarse algunas lluvi ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/este-es-el-pron%C3%B3stico-del-tiempo-en-el-pa%C3%ADs-para-la-v%C3%ADspera-de-navidad-seg%C3%BAn-el-ideam/ar-AA2kgMHP",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-24T03:55:07.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.jZn9ArgTZ2WgYSHJsl71IA&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Transición ganadera",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEZyakgzdG9NMGhEdjg3QmpxRVdId2Mzbm8wM3hxUWtwellZeVgyN000YWxrUVdMRFhKZk9OZFE1WXNhal9ZSnpkd1RmQ3ZBdjY4RjQzelRpWTRiWHZ6ejJGVnM4d2JwNWxaVUpNSEliYkNwNWNmcmFPR0FfRXNhV2JJbmEzalFFMDl3TDB5M2JWR01u0gGoAUFVX3lxTE9RT0JBZC1zaWpkSjlkOXBneVNfTXJmYU5yM1F5MzgxVjltTFEtdzdDQ2d5NkRyai1pbmtXMzlXVV9JMTRMOWhYLXlSdmloZ1ByOUp0X0dVR1ZhZS1rRDVLMVRRNDhjeFNHQnljNEp6dU5tZk9RQmFRTlBlVjJDcDZudGtMbmlDOXBRSkxZXy1oamJJaHZ3R2VXQkxrUnlTYnFKT2dZNFU5dQ?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-12-24T02:05:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Preparan subasta de ganado para iniciar en 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUtodGpuUE5jLUdnV0tTSFByY21yczhPSEEzbGdkVEp3cVNYSS1ad3JtMjJpRElZOTNrclU1c1VKMVBRY3lNcFl2SUFrdnBNQkhfM3daVzl6bEZuRnhfcFNtT3lPdDd0UXFUUDZtZGhranhQS3lfeTNvb2s5cVdRSFZOdk8tNXdtVk16cXJDOWllQdIBhgFBVV95cUxQWUFaNDRUYkNVODJVYUt3cVBSQ2dZNHlnWDJuSF8wYjNGTzJtdHZuYTY3TC12ZlhzUV80V2ZGSF9lc0pGbzNLbWFkWjFHOExxRDlVRnpIc0lwLTAzcWVGY2xuLUxmRm1KRVRRZjBKdEU1WDlsRU9nUllqTTI3MGc0UnFSZVc1UQ?oc=5",
-      "medio": "eltiempomx.com",
-      "fecha": "2026-12-23T22:04:32.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Industria cárnica en 2026: cierres de plantas, escasez de ganado y cambios en la demanda - Noticias y Estadísticas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNzUzNTQ2WHFHNnBIWGRjd294NE5wX2E5dUh4NEtpQU9WUGZoeWlpQW91Y3VqQ1dkdUZtOHJrYlNVSGd6LThsZ0Y5a2lOUS1oaWtwRmREMHRpNExHY3NTTUlwOUdGZzZGNDdOUkJsOUJpQVlSakh5cXVnMjZ6dnZvVVlvSWM5LXZWM1lZ?oc=5",
-      "medio": "IndexBox",
-      "fecha": "2026-12-23T21:53:38.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Cundinamarca declarará calamidad pública por el fenómeno de El Niño tras 962 incendios y problemas de agua en 46 municipios",
-      "resumen": "La medida busca facilitar la gestión de recursos para atender las emergencias forestales y las afectaciones agropecuarias. El Ideam advierte que las condiciones asociadas al fenómeno climático podrían ...",
-      "link": "https://www.infobae.com/colombia/2026/12/24/cundinamarca-declarara-calamidad-publica-por-el-fenomeno-de-el-nino-tras-962-incendios-y-problemas-de-agua-en-46-municipios/",
-      "medio": "Infobae",
-      "fecha": "2026-12-23T21:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Tc75NBIQgODEkm07A5t5Ng&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "El campo de Menorca ante su peor sequía en 75 años: pérdidas por doquier en agricultura y costes de producción disparados en la ganadería",
-      "resumen": "El campo de Menorca ante su peor sequía en 75 años: pérdidas por doquier en agricultura y costes de producción disparados en la ganadería, lo que ha motivado que el Consell haya reconocido oficialment ...",
-      "link": "https://www.msn.com/es-es/noticias/otras/el-campo-de-menorca-ante-su-peor-sequ%C3%ADa-en-75-a%C3%B1os-p%C3%A9rdidas-por-doquier-en-agricultura-y-costes-de-producci%C3%B3n-disparados-en-la-ganader%C3%ADa/ar-AA2kf1iw",
-      "medio": "Okdiario on MSN",
-      "fecha": "2026-12-23T20:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.bUZTjMJlQyz4Ws8oQWSggA&pid=News",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "De 10 a 15 potreros y 100 litros diarios: así funciona El Progreso",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnVJd0RjRTIzSEFFem16YUx0Y3VSX2oxcENHdlhBWXduSFVsb3Zab25hMnRZNVg0OFJMdUx5NUNRUlotUDQ0Q1J5NEdfZmhqNUNidzJnS1VfeFhIeThmZUdOLXJuT1BXbGFYa3lHVG9JLVktdVNyYzFNTWFuLVRQM0I1bnVDUFhJZXU4ekktRTFFcURUSG1KOEEzQVdsQl9CTkVoa1FxdC1yUnc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T18:48:30.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Convocatoria para director ejecutivo en Asosimmental Simbrah",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWQ2b3hVd2dKZjJuaU5oWGZQMXViYmIxMFBoLXZuTTVGb2V4V09CTFFrQVp1Y3lFU1BJaFl6VVgyNnJSNWFXQWFZeGpMTlBDNGlQclZhZ3ZWOUtRVXlsenRlSlhVaFdyUDJBRlpDdUlCazdFaXBWUmVhRUJFSmFFS050T2dKWURDa3lfbkhST0tZWXVVLWtaT0d4QnQyQ3RYNUl5ZDhwUnVNSUwwdjJ3UG04TEpNSFhmbFdqYU96VjNmc3llZ0RKSHFRcGZjZXc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T18:02:42.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObm0tdWMtZm1xX0F2dGN5SFFIMzdoMlo3RlFkU1JEZDFSN09sMlVZNG54VEozVTVMYVcxQmx4VmlQQk9QS0t5SEdjQW82Z0dYSXZCNzhwZXFtQlp0aGpRak9hdnR5OE81ekhIRTVadmQ0cndKNU9YOEVnVHRKWG1GMnpBR0szdWhIcll0S1dCQ1FQX1J5cjFwRWM0aHEyR1pVZXV6UldiUWltbDBDS00xZFRTVldHeW84WHl3bVdoZkJmUGhsbmtQYU1Gby02WlR6OHc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T17:52:40.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Mascotas en Navidad: cómo evitar urgencias veterinarias",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFdidWxTUU0zdXNGOTAtczB4LURDZnFEU21hT2R5MGpjZmVneklERkhjVVg5SnlVRFVuUzBZNVFWR0dXR1JTTy1pdy1IMDVITkdsaXVFQm9ab0Q0TThRY0JIdGNXb0hmUWlqZEN3OG5VeDY2M2k0LVk1ems2cWhHeHQ5MGM2Ymg4V0tFbi0xYTIwQUhwdFlnV0VMdW8yOG4zejBSX2RXdm5ubXZPVVllcnlMTEx2STZCN1VSMW8zbmVXS3BDWG1aVWN3?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T17:40:46.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWFNmOXlIT1pUMjF3NmpfT0lTOG9zZzl6WG52TnBKdkZvdG9uamlrNE1NUTRZZm9vY2FVczdJdmNVZDdmdWVuY2JyenVXSUxoTmJaTDNxTVRWV2pvc0NuOUZtSXlNMTZxYUEzRzZQYVh2ODlkOUE0aEhqN3JIRk43cW1YNXZtM0xWU2lVRFFReWJFZVR2LWdmRjFKLWVYYzZCZnNIcEFiRW5aOVBQcnNkRzU4SENWSXptSXE5NjZOTlpYWXYwRVRhRzl4SnZBZGYwLUFjU3BPV1FKR0hlb2ttYXN2UHBKVDRnN2dNSTZFcVc5a1hudEgxNjFnVVJVZnRJT2I3VnAwYlA3UzdCeWc?oc=5",
-      "medio": "CAMBIO Colombia",
-      "fecha": "2026-12-23T17:40:26.000Z",
-      "imagen": "",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Uruguay registró un récord de consumo de carne en 2026, con 104 kilos por persona",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1pPVW9RcEhSNXpMcWNMemFMalhUZkxRZ1BEb01TYmNVSjFTRHlGSkJsQXpMV0U0LWstZFpPZnRoT1Y0MHQ3Nl9PZWVpTUc5a2pXemMzblgwZXg0SGhpYURfQ1N6UlphNS1mdjloaU1vN2tDMDBOLVNsR2dtYXlVbE9vbVk1SjlhZzZoZUtfSkVramdUZmxOZWJqREtaN3o1bkNYQjluczQzYjdyRGZDaWhR?oc=5",
-      "medio": "Uruguay Informe",
-      "fecha": "2026-12-23T16:38:15.000Z",
-      "imagen": "",
-      "tema": "Precios"
-    },
-    {
-      "titulo": "Relación flaco-gordo saltó a 1,45 y es la más alta desde 2023",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1FUSGpOQzB4d245eHdxWlM4b05md1lQbjZKa1BDN0FJQVQ5TGtQQ3dDZFpEUzRELW1XeUptZGR6NUxsX3JrT3hPLXRFS3c4bWJ3VWJtT09URmtuTXBNb3dJaXZEUUR2eXhCbkFpeHh6Q240aG9hcmZFdGdzTDZBV2hMUVRKZFViNjZKY1lRbFJFTHNzRUE?oc=5",
-      "medio": "Blasina y Asociados",
-      "fecha": "2026-12-23T16:12:11.000Z",
-      "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
-    },
-    {
-      "titulo": "¿Por qué no preñan sus vacas? Este video explica cómo solucionarlo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMG00Tm9yeElXZUoyQUZUbXo2aHU4eHEyRmhnbXlzYzJ5bjR3U0Z5Nm1vZlF6S0VKM2lYbm43M1hxY0hQd3p6SWlRQWhuLUcyVUQtZmw1Wk1XdFF3cHJzN0dHaFY2Q3A0cWtLaG1zdGJDZUM5Q1BNa09aSEo2aU1SM0Jwdk9LN0tYTUJLZWJkaVZjQkVBLUhuLUZXN1hJZjVrUkdSUl9CdjFyUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:41:18.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Por qué no preñan sus vacas? Videoseminario da soluciones",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMG00Tm9yeElXZUoyQUZUbXo2aHU4eHEyRmhnbXlzYzJ5bjR3U0Z5Nm1vZlF6S0VKM2lYbm43M1hxY0hQd3p6SWlRQWhuLUcyVUQtZmw1Wk1XdFF3cHJzN0dHaFY2Q3A0cWtLaG1zdGJDZUM5Q1BNa09aSEo2aU1SM0Jwdk9LN0tYTUJLZWJkaVZjQkVBLUhuLUZXN1hJZjVrUkdSUl9CdjFyUQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:41:18.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Aquí se concentran los predios ganaderos de Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUtqZHVUY2N3WE4tT056dVU1Y18xRE9TMW54S3VpekpEVnpKcWJqengzOHJsOHN2VTJYbTJsSF92RmdUR182eEg0d2o5OHp6MmpVbFJ6eXBWUF9odDJBZ1dwV0hESy1HS3pxVENiR2l6ZWZXVkh6ZlBuWUE1SHl6N3oybmFmX3draFNCeG8wbEpTa2VCVlRIUWtB?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:33:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Sabe cuál es el departamento que lidera el inventario bovino?",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWcxemYzVXYxZlFYMWR2RmlnVTJwaWFMR25pWUtlSlpkOHhub2xPLXo1dkNScFBqU3RjVlBWTUw5cjV1TVBDOTR6SC15eW9vOWwxWlhValdzaGdmWHhabjh6bGNnTFJ4c1NfdWx3N0lyanYzWGhzaEg5Q2xYc2FNNDlrX0NBOGdsN3pQcW9YX0ZxeW5JRERqVXVSNWdqdW1kWW9mTw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:32:50.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Más de 1.500 bovinos se tomarán Expomaloca 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYm9SOFZjWDNrM0RtV2wzbkY0NG05YlBaNmczdC1qQzdZMWE5anZnSl96OV9xRGJvaDYwVHlDY2prZlZuZFJ2TnBLS09qanQzM3JuaFNOM2YzR3luaWFoU3RTLXdra2NhY0pzNlVlMzhTQnZ3ZDRHVVp5OGNBNUNKR3UyVjhHVzdOcFlMMlhrOVhPSTg?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:17:30.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Exaltan mundialmente el programa MENA, Guardianes de Agua y Vida",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDBNODRsUWNvZXZLRFZ3TU1Nem9TbmFiTGdLUk14RmF6RkJfLTNaMEhBUXdEQ1pKR0hUNjlRbWg2NUk0ZjVWRTJnajFqSWRTelhCWlR0T3ZGTk5tLWZ0VXZ6WHhhXzdWNndKN0hXbi1aSkhDRXBNQWRKNWVJZXh5dEhNOGVweDdpQVMwQ0tORnp6NU0tZ2pGcDJqT1hScFpJblVhU3FEdXc?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T15:13:48.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Lo que se viene en 2027 para el mercado lácteo chino el principal importador del mundo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjZabzhERzNHc0h4aHc0alhZVXlHYUVGeTg0c3EtV1JwZG5KQXJMNnBEUU5nWjZKYUdYNWtGbHEzNXd4MmZVcHRRZU80VHRWM0x4bHZDRGFqUEMxZmVFdVJ2WHJOS3FSTnFiR3BMTnBzTnFTUTZFYnEzOFk0UnVSdzZvNE9YXzZELXp2ODRZZ1VXdDY1YUxjSmMxQkUycDUwWjVzWHZDeU9sY0lUN2hzLU9Ob1dkY0xyYWh1MWpfYTZ4ZHViXzlNM3Z5SDdmQkNMZEtCT09qTmJvem9yUndqcnB1VHRKdw?oc=5",
-      "medio": "Diario Lechero",
-      "fecha": "2026-12-23T15:09:00.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "La Navidad empieza en el ordeño",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMVpSVDdZdUJjZlVyUDY1YkpsNzdNeWNBUGNESERlNkxGQ0U2YXhXRUcxVEVPQVcyNzFSUkpHSW9LMmk5YzdtcEF2cWdkOHhyM0dqWEVheXNGVkg3MzJvNkNOV25OQTViSkEwa213Z2U0NjRtam13M3RVS1c?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-23T14:35:22.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Dos asociaciones ganaderas del Huila reciben tractores para mejorar la producción de alimento",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTThDbnZVd21jZ1R1VEJVbjhjR0p3dzZ4b2had1pYUS1aQ3RoSmkxdTBNZE85WmlrUjROTGczdmZaX01sb3RXcS1YOUV3QW9PcXNJZWRrY3pGUmhHdkpDVlhUNERFNFNFUEJQZ2pESTdLNGc2eTdkS2c4NXpaa1FvR3BKT29MTTU4UkRUbTc5bG9QRUd4N0VaWmtTbzNldkhFVTZBTVoxcTNtYVdUamVQRkUyWXQ0R0JrOUZWMGMxamdQOVJUM0Vn0gHbAUFVX3lxTFAyWUxVTXVVTjM4Tjg5dlNSZHZmZ096LXNueWpQdENlNWRKbHVqVzE1QUlqd1pabklmaWhUYTdZTDRuLUZjeTdHYmQ5dWVUUi1MRzA3NHhWdVp3Qjg4UmlTVW5fTTljdXBReVBNdnJPc3ZhOUp1c3RXZ25vTVVjSDRtaXZFYzNCTURSY01zYllXZ3FITWRfRFo3ZWNDQ0h2cEcxazlCN0FTQ2phWFY3eG1FWWJ6WV9xNjZjSl9CSGphWTlycThmN2JnRzVuMTI4dk1ENm55cjdKd2VHMA?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-23T14:35:10.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y recomienda tomar precauciones",
-      "resumen": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y recomienda tomar precauciones ...",
-      "link": "https://www.diariodelsur.com.co/noticias/ideam-advierte-lluvias-en-varias-regiones-de-colombia-durante-la-temporada-de-navidad-y-re",
-      "medio": "Diario del Sur",
-      "fecha": "2026-12-23T14:01:00.000Z",
-      "imagen": "https://gec.hsbnoticias.com/uploads/articles/584a48cc-b116-4de6-a9b2-74d0f9f75636.webp",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Siete potreros pueden ser suficientes para mejorar la rotación y recuperación de su pasto",
-      "resumen": "Lee nuestro artículo sobre El número de divisiones depende de los días que los animales permanecen en cada terreno y del tiempo que necesita la vegetación ...",
-      "link": "https://www.agronegocios.co/finca/siete-potreros-pueden-ser-suficientes-para-mejorar-la-rotacion-y-recuperacion-de-su-pasto-4553436",
-      "medio": "Agronegocios.co",
-      "fecha": "2026-12-23T13:25:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qSxoqoNSa2tZLeStT9WRIA&pid=News",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Ganaderos deberán identificar individualmente a sus bovinos y búfalos para movilizarlos",
-      "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/ganaderos-deber%C3%A1n-identificar-individualmente-a-sus-bovinos-y-b%C3%BAfalos-para-movilizarlos/ar-AA2kcQmF",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-23T12:10:02.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
-      "tema": "Sanidad"
-    },
-    {
-      "titulo": "Ganaderos deberán identificar de manera individual a sus bovinos y búfalos",
-      "resumen": "La obligación aplica en todo el territorio nacional, sin importar el tamaño de la explotación ganadera. Sin embargo, su implementación está siendo gradual ...",
-      "link": "https://www.msn.com/es-co/dinero/general/ganaderos-deber%C3%A1n-identificar-de-manera-individual-a-sus-bovinos-y-b%C3%BAfalos/ar-AA2kcQmF",
-      "medio": "Agronegocios.co on MSN",
-      "fecha": "2026-12-23T12:10:02.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cpsBUHMI1_hK4h1U1akBcA&pid=News",
-      "tema": "Sanidad"
-    },
-    {
-      "titulo": "¿Variaciones de lluvia y calor en Nochebuena? Ideam informó cómo estará el clima en Colombia para este 24 de diciembre",
-      "resumen": "Algunas ciudades tendrán temperaturas cercanas a los 40 °C, mientras que en otras zonas se esperan precipitaciones de distinta intensidad.",
-      "link": "https://www.eltiempo.com/clima/variaciones-de-lluvia-y-calor-en-nochebuena-ideam-informo-como-estara-el-clima-en-colombia-para-este-24-de-diciembre-3611505",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-23T12:07:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.mxX2wZLuYn4cYCa1BdlByQ&pid=News",
       "tema": "Clima"
     }
   ]
