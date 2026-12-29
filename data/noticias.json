@@ -1,7 +1,27 @@
 {
-  "actualizado": "2026-12-29T01:41:22.162Z",
+  "actualizado": "2026-12-29T08:59:21.156Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Créditos y tecnología, la apuesta para mejorar la renta del campo",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDZRWGhNZFg4OC01NVNBWlI4YUN5T1FJYWZZUUJTU3poZ28yaC16MjMwSVdxdGJ6U3dpbmtieHppeU81eDFZVXl4M2t3bGtnbTFxYlcxR2tuZ1VxYWVwYjhNZ0x4d2h2RmduMHVmSnJiMlRaNHlYSk9pMXFNcy1ZaktsTzJGdHFUYTFwanVOSWk2cGdKVm1XWHhzUnhDXzRDMmFOZ2w2dGwtcTBMYzFJ0gHKAUFVX3lxTFB5N2JJci1XZTRmVk55RTdHeVlMMS1WRnpFd0tfblB6Ui1CaWRwanEwMklNTmxneU9uajhWbDJIQnFUWjFHWkF6eWtkdXh0U0wyb0s1UEVWRmRacFpYSXZ2Vy04enkyWVQ2LXFScHhSVGVsSVB2MHRfMGJIbC1scGhpOUkzVzhtUHB0QUZnaEVGdU1ZZE9oZTl6MTlqeERHblpsZ1pmbktzT2lGRjhJZk9tNnhXbnpyejl1NG9NUzczVU5hV2xSRkp4d1E?oc=5",
+      "medio": "ELHERALDO.CO",
+      "fecha": "2026-12-29T05:03:16.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Mercado ganadero: suben los precios de los vacunos mientras los ovinos registran leves ajustes a la baja.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0JiejJKcFNzek94Rnd3OThOM1ZGb201Rk1ZTG13YVVEcUhLQk13VkktWWh6QTVTTzBZenRFOFNNY3hDUE5PVEpCUFFKS0VVT1ZacDJvaFhZeERVZm50Q0E0LUNkMTlNWGg5RUp2ekVRaC1hMUg3Y2x0bGRoc3MzUFlSRXkySmg2LTQ2VU5PNjlWdHZIa1BhY2xRUmx1aE1YNmNQU19xVzFVem5zemVQNjAxMUNHUHlSdWMxOU5qZlM3TTViYmhZSW0waw?oc=5",
+      "medio": "Todo El Campo",
+      "fecha": "2026-12-29T05:02:52.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
       "resumen": "",
@@ -30,16 +50,6 @@
       "fecha": "2026-12-29T00:25:07.000Z",
       "imagen": "",
       "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "El exdirigente afirmó que buscará acompañar las dos campañas sanitarias previstas contra fiebre aftosa, brucelosis y rabia de origen silvestre",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHR2cTdOMVQ5SG5JYklLY3R1eXJmZGEtWFZwOWI5eEdUWjQxblNEVlM1dG1zVDU5bFZMal9QYUZWRE8tanNGbjhyRVJjUkxCbzZfMnRzU2xOd3NkMWppMmhnZHRxNnpLa25KbENYbEVUSDVBMFVwM2VGd2RqcmYzZEVyNTZEZ2NuZGNiOVE4NXVIVkhheFZtU1BReC1Bd1lONS1VX29tdFNkYVFyVEJXa253OUtZQ3Q5VWF4QkZ0LW9YaUVMTjA0U2prdnN6UVFNeXVaX1lpTzBMaUc5QktlVnhsdlVJSjRyX3N3N2E0ZWdaMFdMUDVqeQ?oc=5",
-      "medio": "Facebook",
-      "fecha": "2026-12-29T00:01:45.000Z",
-      "imagen": "",
-      "tema": "Sanidad",
       "sinFoto": true
     },
     {
@@ -113,6 +123,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "El exdirigente afirmó que buscará acompañar las dos campañas sanitarias previstas contra fiebre aftosa, brucelosis y rabia de origen silvestre",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHR2cTdOMVQ5SG5JYklLY3R1eXJmZGEtWFZwOWI5eEdUWjQxblNEVlM1dG1zVDU5bFZMal9QYUZWRE8tanNGbjhyRVJjUkxCbzZfMnRzU2xOd3NkMWppMmhnZHRxNnpLa25KbENYbEVUSDVBMFVwM2VGd2RqcmYzZEVyNTZEZ2NuZGNiOVE4NXVIVkhheFZtU1BReC1Bd1lONS1VX29tdFNkYVFyVEJXa253OUtZQ3Q5VWF4QkZ0LW9YaUVMTjA0U2prdnN6UVFNeXVaX1lpTzBMaUc5QktlVnhsdlVJSjRyX3N3N2E0ZWdaMFdMUDVqeQ?oc=5",
+      "medio": "Facebook",
+      "fecha": "2026-12-28T21:14:58.000Z",
+      "imagen": "",
+      "tema": "Sanidad",
+      "sinFoto": true
+    },
+    {
       "titulo": "Dos veces desplazados por la violencia y renacieron con el ganado",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenkxbUVER09ZZFZXNkFrUXpEeUJQcXAwSk5HNzdTV3AxTlVFUkRpb3kwbDBIMndYbnFGZ2lyWmJpVENVOWdlVjVmVE1abTB1TWZJTnJGeC1mX3k0Wkx1ZWFSd2pUZG1sYmJQR0VJbDNuWHAxdjQwWWlEelF3aUlUWUtoM19JcTdHMnZzNGhvLTRVTWNmSkdIS0w2bmx5ZC1KSjBtU3RiRUFMOUU?oc=5",
@@ -171,6 +191,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "¿Volverán las lluvias? Esperanzador panorama de cara al cierre del año en Colombia",
+      "resumen": "El IDEAM pronosticó lluvias en Antioquia, Cundinamarca, Valle del Cauca y otras regiones de Colombia para cerrar 2026 y comenzar 2027.",
+      "link": "https://www.pulzo.com/nacion/volveran-lluvias-varias-regiones-colombia-fin-ano-ideam-PP5389998",
+      "medio": "Pulzo",
+      "fecha": "2026-12-28T20:04:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.LBgKRpKv5oWB-4Q_DsQrOg&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Colombia impulsa la agroindustrialización para convertir la Orinoquía y La Mojana en regiones líderes en producción agrícola y ganadera",
@@ -239,8 +268,7 @@
       "medio": "Diario La Libertad",
       "fecha": "2026-12-28T19:08:04.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Gobierno anuncia línea de crédito para mecanizar la ganadería en 2027",
@@ -249,8 +277,7 @@
       "medio": "Caracol Radio",
       "fecha": "2026-12-28T18:55:59.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El Gobierno de Canarias convoca las ayudas del POSEI a la producción de cultivos forrajeros",
@@ -260,6 +287,15 @@
       "fecha": "2026-12-28T18:35:43.000Z",
       "imagen": "",
       "tema": "Pastos"
+    },
+    {
+      "titulo": "IDEAM advierte aumento de lluvias en varias regiones de Colombia durante los próximos días",
+      "resumen": "El IDEAM prevé lluvias en sectores de las regiones Andina, Pacífica, Amazonia y sur del Caribe, mientras otras zonas tendrán condiciones secas.",
+      "link": "https://www.diariodelsur.com.co/noticias/ideam-advierte-aumento-de-lluvias-en-varias-regiones-de-colombia-durante-los-proximos-dias",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-28T18:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.TwmEL-i8xaHMn_1Yf7r35w&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Ganadería Valparaíso Menegua logra exportar en cuatro años",
@@ -368,7 +404,7 @@
       "link": "https://www.msn.com/es-co/noticias/otras/ministro-de-agricultura-anuncia-una-l%C3%ADnea-de-cr%C3%A9dito-para-la-mecanizaci%C3%B3n-de-algunos-sectores-de-la-ganader%C3%ADa/ar-AA2kugJ9",
       "medio": "Portafolio on MSN",
       "fecha": "2026-12-28T12:29:21.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ebEa1hJaakiMQB-hoRSeKg&pid=News",
+      "imagen": "http://www.bing.com/th?id=ORMS.c403e991a8f8e8011317546c2aeef4df&pid=News",
       "tema": "Fedegán"
     },
     {
@@ -438,7 +474,7 @@
     {
       "titulo": "Gobierno revela plan para convertir a Colombia en potencia agroindustrial: estos son los proyectos",
       "resumen": "El eje central de la iniciativa es la creación de una Red Nacional de Agroindustrialización que promueva la instalación de 16 tipos de plantas.",
-      "link": "https://www.msn.com/es-co/noticias/otras/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/ar-AA2kuEiF",
+      "link": "https://www.msn.com/es-co/noticias/other/gobierno-revela-plan-para-convertir-a-colombia-en-potencia-agroindustrial-estos-son-los-proyectos/ar-AA2kuEiF",
       "medio": "Valora Analitik on MSN",
       "fecha": "2026-12-28T11:20:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.I18IXcVqUrvNuytOefZ8QQ&pid=News",
@@ -814,42 +850,6 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
-    },
-    {
-      "titulo": "Fincas con pérdidas de \"hasta el 100 %\" y ganaderos que gastan el pienso de invierno antes de tiempo: así deja el otoño más seco desde 1950 al campo de Menorca",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPeVhkaGY2aWkySUFsMGxPVjk4VU5ibG9VUV9nd0g1Z1BOdVRPeGxCNzBJdEFfdm13NlhHN2h6dzBWWW1ZcGVnb3hwQWJCS3RWcHZyUjNMQzc2WXBKUlYwbnZhRk1NS2oydVVrdGFKSWlMNlBvdXZxbS01UEZub2dXX1RPdnJaUlpBXzlzU3JYdmk1UlpRWlpVVHRsVE95cjNnbXlNd0kzT1dMM3RCeWdmZ25YN3NBMVRfOGFEeGFFREVWZ0VmanZKZ1BFejhfWXphQ1VjODNmN1hrdnNZT21oOUhqZnZnUG9XWElDZVFCTTI4ZHI5SEh1SjJhTU5XYW1DZWEyTVota1Zqd2pKUUFkZDdhVHFuQdIBqgJBVV95cUxPUzAtVzVnM21kaV9fSjY0d2ltUFBqNGZmbVphTXFRMmY1aHhpdWQ3S2xoUk5nZEl4d3pSSjNRTThvdlp3OUNiQ0h5YUtBakNCNm03ODVJVlZmUDdwWGFueFQ3RXlfX0l5Qk5nMzkxSGFLSGV1MFBieUExY2lJWDRRWmxtS0w1NUNXZnBrV29fMTJEYVpLZDJPZDhuUmpVa2RnLWhfaWRGeDhPLTlMSVFWZlY0akYyZ04tTmZjUlp2d0poa1JHb3oweHZhazRPYUNNWTRWeVRiLWlWaEhFN3lWTXhUdjduNHNyamJoLXduTTNyZlVRc1ZuX25TNXpWTVN0cjVMUGZJTnZBQmN5QXdkRllWUVdmemFYYV9tcDJEd2lMNlN6SXAxS0FR?oc=5",
-      "medio": "La Razón",
-      "fecha": "2026-12-24T16:09:13.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Potencial del modelo OMEC de Tauramena ilusiona a la ganadería",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkJUQUFfTTBCQUF3dW9yYnp2b3VFbFhtd0RtcHNBblVpTVQ2di1MV1gybzZTZDBYRHp4cnZYNF9vcE9KTVhnRTBsdmEwbEg5NF9aVnF6MmQ0bVM2ZE4zb2E1aks2RndBbUVISmx0ak5idlJXUGw5QmRWd0d1TnBSbDMxbVJMTVZkWC1lOEcwbUZWSFg4WGhPV19QRE1YMnhHS1hwTnRVZw?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-24T14:13:19.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Bolivia exporta 375 embriones bovinos a Guatemala y apunta a nuevos mercados en 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSV9VZlhyMWFSdG1uTnlVbWNMOVN2cVFnM2hTRk82aWNDUUNubHg0V0FMZEJtaEltLW1VYkM0VmtZLTl3SDBTQnNneThiN0VvNTAwUEt3ejJXM0hLUEdReXlhSENhTlpVbk9DSDNGZEptZHY2dm5YVHFwbmFqcklVQ2VPT24xVEZBSzB2aHBBajRjOUd2YnQtTkp0MnZDRXFudDZTT29lM3REaXdN?oc=5",
-      "medio": "eju.tv",
-      "fecha": "2026-12-24T14:05:02.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Cundinamarca registró 962 incendios forestales en 2026 y declararía calamidad por El Niño",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTZ6SVEyUU9aTy1YWDc0bkVOX194cGNIYmZneXpvdTh3Uk9RU19STURlZGhFWFE5c2loR3VwQzlSRVIwenBDQUd4dWdwNC1Sc19CeHlyZDBQaW1vTXg2YnVOQktvMlZfV1czZC13RUJqSEZtbEszbm16Y2ppQ0xnSUp2aG1OUEtXYnZGVEcyU1BaQ295c0F6cjJFQWVVTEhVTUI0TDJSaWlhVlRHaVR5VkZ0SzNxblFDTXF4R2lxRzc0QnAwUmE3WHRXcWZkTThmZDZPMDhB0gHWAUFVX3lxTE51V0xPRkJvTjdsdnBqeEstOWZTRE81N1hMb1ZYemZKVzZPeS1XT2F0LVJDYzlZRUtlQVdXeU5qdUdSUHRqWjIybXpXcTlXRjYwZW5XNzZMWmhQdEtnbWhGbUJWbTk3MzJZN2UteXI1aDlYaTBib2tBdl9CdWZPd01NQldCRTlub1BLeXozMFZEUnhSUVdQRlM2dXVSQ3lLekhJRjVhSGF4MXZSdG43OUhmcVlvMUlPUzlIajNRMUdMQi1xWnoteWhlX1FLZ0UwNG5LMXdBVFE?oc=5",
-      "medio": "Agronegocios",
-      "fecha": "2026-12-24T13:56:48.000Z",
-      "imagen": "",
-      "tema": "Clima"
     }
   ]
 }
