@@ -1,7 +1,17 @@
 {
-  "actualizado": "2026-12-30T03:11:56.986Z",
+  "actualizado": "2026-12-30T11:01:50.215Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Gobierno y ganaderos acuerdan agenda de competitividad ante acuerdo comercial con Estados Unidos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zTHpuSzZCUGxTMi1WWlhnUUY3ZHlKLXQzQ0xVeFdHQldUTklOckFXQ0VmVTFQaFR0ZkFDUGFfWkJFQU1oOHlfdDV0a1RMdjM2eEZEUGdZWVpzTzZMeXNoNDRhRVA2TkkyMGtBTWl4M0dqdUlETVZWSGZQOUdZdw?oc=5",
+      "medio": "CRprensa.com",
+      "fecha": "2026-12-30T05:08:16.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
     {
       "titulo": "Sonora exportó 100 mil 956 cabezas de ganado a Estados Unidos con valor de 3 mil 700 mdp",
       "resumen": "",
@@ -21,6 +31,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "Clima en el Valle del Cauca: qué pronostica el Ideam para Año Nuevo",
+      "resumen": "El boletín agrícola del Ideam prevé lloviznas el 30 y 31 de diciembre, lluvias el 1 y 2 de enero y cielo parcialmente nublado para el domingo 3.",
+      "link": "https://elnortehoy.com/noticias/clima-en-el-valle-del-cauca-que-pronostica-el-ideam-para-ano-nuevo",
+      "medio": "elnortehoy",
+      "fecha": "2026-12-29T21:29:00.000Z",
+      "imagen": "https://elnortehoy.com/storage/uploads/2026/12/clima-valle-del-cauca-cultivo-cana-1798608391.jpg",
+      "tema": "Clima"
     },
     {
       "titulo": "Gobierno y Fenavi impulsarán exportación de pollo y huevo",
@@ -406,7 +425,8 @@
       "medio": "Todo El Campo",
       "fecha": "2026-12-29T05:02:52.000Z",
       "imagen": "",
-      "tema": "Precios"
+      "tema": "Precios",
+      "sinFoto": true
     },
     {
       "titulo": "¿Dónde se esperan lluvias este martes? Este es el pronóstico del Ideam",
@@ -424,7 +444,8 @@
       "medio": "Eluniversal.com.co",
       "fecha": "2026-12-29T00:30:00.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Así como trabajamos para abrir mercados en el exterior, trabajamos para fortalecer a quienes producen en Colombia: Ministro Mauricio Gómez tras reunión con sector lácteo y ganadero",
@@ -433,7 +454,8 @@
       "medio": "Notas de Actualidad",
       "fecha": "2026-12-29T00:25:07.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
@@ -442,7 +464,8 @@
       "medio": "El Nuevo Dia (Colombia)",
       "fecha": "2026-12-28T23:16:53.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Gobierno anunció línea de crédito para mecanizar la ganadería desde febrero",
@@ -451,7 +474,8 @@
       "medio": "Zona Cero",
       "fecha": "2026-12-28T22:39:00.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "En Barranquilla Gobierno nacional anunció nuevo acuerdo comercial con Estados Unidos y créditos para la ganadería",
@@ -460,7 +484,8 @@
       "medio": "La FM",
       "fecha": "2026-12-28T22:33:58.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "De la Espriella propone 16 industrias agroalimentarias en Colombia",
@@ -479,7 +504,8 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-28T21:51:39.000Z",
       "imagen": "",
-      "tema": "Ganadería"
+      "tema": "Ganadería",
+      "sinFoto": true
     },
     {
       "titulo": "Gobierno y ganaderos acuerdan hoja de ruta de cinco frentes",
@@ -646,6 +672,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "El Tigre sacó a Lafaurie de Fedegán y puso en alerta a arroceros, lecheros y avicultores",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFRPMTZoTXMxMHFKa00tWE1RandORngyWWxVX3pxWFdkcmFraFA4QWRhZ0NQUG1ibWRmdnJ6Y01FNUhmUFJaNzJhU0RjY1Y0MW0ydHdteEROV2E5UFZlMW13RWZualREYl9VM3lNSUZBbk9VTEZaSndmVHBhbkVJb3Jzc2xlV1h4d0hjN3dSSzUya1BIRjVxdGpVZDBZSFRuWDMtWE5TR005RkRDNUVaTDBxMkhsUQ?oc=5",
+      "medio": "Las2orillas",
+      "fecha": "2026-12-28T19:23:28.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
+    },
+    {
       "titulo": "Cierra una instalación lechera emblemática en Catamarca: Milkaut del NOA despidió a casi todos sus empleados",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT3NQdmtJaDQ1aGpSclp5eDR3Z0ZVMHV6c040Z2lBZzJ0anduOGE4dTVlWHpxWnRZbGd5ZjJBQTA5V0lEWTVLWmJSZGk0RHpYdWgyTDkycGEyM1psQXU3aGNhRlB3eXVFdU9PbjZ6UXRkMFJFNUtiVXdLUXdCWk1DeXFadmoxME94emFHX0RDNU9naXpZLUVYN3Fxcm84QjdyS0wzdk16czNNV1lHQjJENnZNSXU4TUd4YTdUd1RqWHNaaC1qMXB1X2V3UGx5YzY0Ry13OE85T3pocTU2dFBJY0RZV1hWOHfSAYICQVVfeXFMT3JkSXVaOEZOd3F4NlV5dE51aVpYOGRnODduTFFWNlBaX2kxTTk1ZnlrQjNaRnVKUVhEZzROREV4M2YwbnJrNi03QU41MWZmSGktQVJZS3ZJS29FaW1nd0tRY1Jua3dPeFdGRWwxZXlKNldNV1JmLThBSUNCckRPV3V4Y2tMX3RyeUpsZ3Bmb2xocWVSM1pwNDJYUXZoWUhHZVFwald2MU8wOXlXWExkSGF5UWFoc0pqNUl5aDF3TnBZLVVKQzlkRXN1QnVlVjV6LW5PVFdYS3VjVjZxWVhlTkVBZ1VFUmRZNG9WWnVNS1ZwczZSNWctb2RDMkRCUWFrOFNR?oc=5",
@@ -680,6 +715,15 @@
       "fecha": "2026-12-28T18:35:43.000Z",
       "imagen": "",
       "tema": "Pastos"
+    },
+    {
+      "titulo": "José Félix Lafaurie anunció que buscará volver a importante cargo en Fedegán en el 2027: “Me postularé”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQei1vVGlhbjV5Rmt5RTlISGF6elctUW5xRHo1WHlRd0xzN1pHU1VuWUFfbXJpbXBuYmVBa0h3cEdPU2lGQk93VGlEMnpHOVVMM3JiTHZyMzBaVXRKaTVoeGxIZ1JoakdwYzJpRGRnOWJDaFBTRVFfWG9SaV80UXprQXBQMUhDR0tOZUE5V1VHRmw0c3BkbTE5cnRIRWFOSW5HRDNjdEFrb2l5VmpyVHpOLTFydWEwRnhTTmNPSjAzYUFxTU1NbjNlZUpsRVBod1l3Y0N6Q0Z3SXljZHdmMkHSAfgBQVVfeXFMT09Xa1lHSW9YVHRVeW9TSTF0VVlsckI2V2sySjZPT29NVlRuTDZKM2MyTXJfdnJDaGFBb2c1Zk5lSXUwTzJCN092QjBXYU93dl9GclU4bVBTZXVQOUJKZXQxZGI4aTZPU0lYZjhFdzVuSms1MTduN3VXMGg0Z0hiR2ZlSFVBS3o4Y0FQNThFMXkxMlVsaDJaN1NnM05YZ3hlTFJMcjcyUkdyN2dXaWo1MW8xUkFXTzZjUXZkOHpKZHk3cEk0alBkSjVQVFFlZDJjRlo3bmtyUWItSXkwRzh0SnFJZUtNR3Z0X25aeW9kUzJNUU9vSEpLYWw?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-28T18:23:00.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "IDEAM advierte aumento de lluvias en varias regiones de Colombia durante los próximos días",
@@ -807,43 +851,6 @@
       "fecha": "2026-12-28T12:22:00.000Z",
       "imagen": "",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Gobierno anuncia en Barranquilla créditos para modernizar la ganadería y mesas de trabajo con gremios",
-      "resumen": "Barranquilla fue escenario este lunes 28 de diciembre de una reunión entre el Gobierno nacional y representantes de los principales gremios agropecuarios del ...",
-      "link": "https://diariolalibertad.com/2026/12/28/gobierno-anuncia-en-barranquilla-creditos-para-modernizar-la-ganaderia-y-mesas-de-trabajo-con-gremios/",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-28T12:18:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.u2nfyYz8mGjkNEhCFq_x8A&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Canarias abre una nueva convocatoria para incentivar la producción de cultivos forrajeros",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZi1sZExzbGFNMkZkMXItc0d3bnE5R3BSbzZjWDlOV3hGaXJVcGxKbjZrSGRwQzJWcmh1NU5vOXVmZTJaSXZ2NWszbkpMOUs5eHZya2NLSWEtMXQwMDdRYl85bVR3eE9SeGRnVERkekNubVBXSDBkSXoyaVJLR0VLUE9Qa0REdnEyaHgxR1hhenNpSERtRmQxZmRKZWF4MUh4NzJ4NFczZWEtSUhEbk96SlctUkJ2aDRZRHo3Y2x3clFLbm54X1BzWXZVUFNyclBrdDJHLWtBMGFPeW1DaS05R3YxQ3hXTUc2bWRQStIB8gFBVV95cUxNSThNVWg1RjZUdkEwRldxYV82aUI2MWZJaE4zb08xZ090M1l3N0FmUFc0Vno5UjBmZkVrQnBYaXRkcm9KNlRDUDFzQjhRWWpQa1NlcHp4WkRRMGNUdENHdlB2WU9Nc0tQR0s2Z2ZTWUlDcHExdWZ1WE5OVTVWTFZzTHlyeUxDSm42c2VtQi14UlVKcXNGNkM2TmktYTVnR3R2ZWhzTC1hNnA5MTAxdmNrX1NwUHRKTWpmTnplcUJrT1ZxWm9OYWhwN1dpVTNVelpydDViWUZEZmVSeDZkUlBLU1VKOXFDSDNfWE1tYy1MM0dHdw?oc=5",
-      "medio": "La Voz de Lanzarote",
-      "fecha": "2026-12-28T12:17:56.000Z",
-      "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Así avanza proyecto que busca transformar mil fincas de Cundinamarca y Boyacá",
-      "resumen": "Productores de Cundinamarca y Boyacá adoptan sistemas sostenibles e insumos gracias al convenio entre Fedegán, FNG y la CAR en 1.000 predios.",
-      "link": "https://www.contextoganadero.com/articulo/ganaderos-cuentan-como-avanza-proyecto-que-busca-transformar-1-000-fincas-de-cundinamarca-boyaca",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-28T11:57:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qIpOjR-8i8c_VHW2c0MzvA&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán-FNG impulsa clúster de proteína animal inteligente",
-      "resumen": "Instituciones del Norte de Santander avanzan con la perspectiva de convertir la actividad en el principal renglón de la economía ...",
-      "link": "https://www.contextoganadero.com/articulo/fedegan-fng-impulsa-cluster-de-proteina-animal-inteligente",
-      "medio": "CONtexto Ganadero",
-      "fecha": "2026-12-28T11:46:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qgYKsJ9LBd8lUvSfeL-5qw&pid=News",
-      "tema": "Fedegán"
     }
   ]
 }
