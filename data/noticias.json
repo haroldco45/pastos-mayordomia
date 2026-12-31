@@ -1,22 +1,31 @@
 {
-  "actualizado": "2026-12-31T15:09:27.155Z",
+  "actualizado": "2026-12-31T21:28:19.614Z",
   "total": 90,
   "noticias": [
     {
       "titulo": "Asocebú busca acercar la genética a pequeños ganaderos",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV3BNbnlNdUV6c09HU1p3MDFmMUViZzBCUV83RksyQ3RLYVVxUlAwUDNidngza25fNkRjZUFQNUlTQXdIN1ZVZkIwSF9hX3RUMHN5MGpnOXRvcVJkUkwwSVdPdHkycENaSVZkcHg0YnBmRFJwU29DWUhLYjVieWJ2VTRCb1hWcU1DaDZrQ291V1RUU012U2JDb0JqNUY?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T15:00:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
     },
     {
-      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
+      "titulo": "Colombia vivió un déficit de lluvias en diciembre: en algunas regiones fue de hasta el 100 %",
+      "resumen": "Entre el 1 y el 31 de diciembre el déficit se mantuvo en gran parte del país, con lluvias que estuvieron por debajo de lo normal en el Caribe, la ...",
+      "link": "https://www.elespectador.com/ambiente/blog-el-rio/colombia-vivio-un-deficit-de-lluvias-en-diciembre-en-algunas-regiones-fue-de-hasta-el-100/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-31T13:12:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.o4l1yHPA5R3mnJk4gNru_Q&pid=News",
+      "tema": "Clima"
+    },
+    {
+      "titulo": "Colombia tiene oportunidad de USD 244 millones en exportaciones de pollo a EE. UU., pero sigue sin acceso sanitario",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -26,7 +35,7 @@
       "titulo": "Fosforo de rocas: la apuesta para dejar de importar fertilizantes",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWm4zemtsZUpGdEFZR19pbGZwZWJuVjdiR1JJRzFCSUNOVGdSQWo3TWh6dmtmbVhFbUtrekFYblgyeVpRekpmUEVmNnBWOFhiM0FkbVBYbDh1Vjg1SmdJbEVRUXVtdHRfX2VINWpQa1M2LTQ3MFZGSWp3dHRxWjFXYUxBbHFjNEdRV3FaVk5xc2JaZ3A4Z0F2bkw0LUVwdEZPeVotR2lIN3ZtZw?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -40,6 +49,16 @@
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
       "tema": "Leche",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
+      "medio": "www.contextoganadero.com",
+      "fecha": "2026-12-31T13:00:00.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
       "sinFoto": true
     },
     {
@@ -61,6 +80,43 @@
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
+    },
+    {
+      "titulo": "Ganaderos de Neuquén: planificación clave ante la sequía y el cambio climático",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWIzTG53dHJ4QkVCb1FVWmxkRk9SWHozU282X1hWY3FtWVJsdWg4Q01tR2RJZWh2Y0wxaXJvdHB6QVVuTWFLdFRkRXBTdnlEWW96WnZ4UGxDdG1YRkxNaGpoUm41dWxiR3lkTDRTUGVtTFE3YXh0WFF5WWlieU5ORmU2RHBCeDJNLXg1Ml8ydVlqU1dVM2VvanlIZV9zU2pXQlE5b2VXQi1DYU5BTkVXV1FRRlNidTR5OG91VmxkWDJfQdIBxwFBVV95cUxQOXFsdlBNeEdXbU9YTWNxSDNfZGItTy1JUzhTT01ZakRaNWRMakotQ0VIRjBMR1FYMjVJS2NYamlYTDQyUWF4c0EtU2hkRUhkMExNRDZvZnduWGstWHBpa0hZLXVWZjNfLXVGTThmdl9vUkduWWdzOTFENjBJTjhVeUJpV0ljcHpXSVZ4SldZT1FwZzNTVUhwV3JPNG5qdVJ0T3BTYkdzOUhhOG5yUmE0WThkalRuS3Q1SXVjQVdVMlJtYWhTVTVj?oc=5",
+      "medio": "Lmneuquen.com",
+      "fecha": "2026-12-31T10:46:00.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "El desempleo en Colombia aumenta a 8,2% en noviembre",
+      "resumen": "Las mujeres concentran más de la mitad del alza de una tasa de desocupación que un año atrás era del 7% ...",
+      "link": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html",
+      "medio": "EL PAÍS",
+      "fecha": "2026-12-31T09:40:00.000Z",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/4RTL2YITPRB2FCF256K77RIFBM.jpg?auth=a59b4764f72f464501d788ba81a6bffea9ca41d89364ecb07b426cad9d6f35a3&width=1200",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Aumentó el desempleo en Colombia en más de un punto desde noviembre del 2025 según el Dane: agricultura y ganadería fue el sector que perdió más trabajos y Quibdó es la ...",
+      "resumen": "El Departamento Administrativo Nacional de Estadística reportó que la tasa de desocupación nacional aumentó 1,1 puntos porcentuales frente a noviembre de 2025 ...",
+      "link": "https://www.infobae.com/colombia/2026/12/31/aumento-el-desempleo-en-colombia-en-mas-de-un-punto-desde-noviembre-del-2025-segun-el-dane-agricultura-y-ganderia-fue-el-sector-que-perdio-mas-trabajos-y-quibdo-es-la-ciudad-mas-afectada/",
+      "medio": "Infobae",
+      "fecha": "2026-12-31T07:37:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.PY4NFVbKiw7mui7vVnFZGA&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Desempleo en Colombia: en noviembre la tasa de desocupación aumentó a 8,2% frente al mismo mes del 2025",
+      "resumen": "La agricultura, ganadería, caza, silvicultura y pesca junto con el alojamiento jalonaron el indicador.",
+      "link": "https://www.msn.com/es-co/noticias/otras/desempleo-en-colombia-en-noviembre-la-tasa-de-desocupaci%C3%B3n-aument%C3%B3-a-82-frente-al-mismo-mes-del-2025/ar-AA2kHiny",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-31T07:19:05.000Z",
+      "imagen": "http://www.bing.com/th?id=ORMS.35fb02f444e3581909186d8171a47684&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "Ideam prevé lluvias en varias regiones y temperaturas de 40 °C para el inicio de 2027",
@@ -675,6 +731,15 @@
       "tema": "Fedegán"
     },
     {
+      "titulo": "Ganaderos podrán acceder a créditos para modernizar sus fincas desde febrero en Colombia",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmVUZ3E3enFNdXRQdWdmWTlhYWQtcUtDeTRvXzFVMThjeUFfbWRaYVNkTXJzcWppeW1ULUlkYlBzUEE2N0RWT2RHZThhcC1oSUpscE8xQ2k5c2RGZUtMNFUzeFRZbkdsODF6NEd0MTY3eThMck5LSV9KYS16R3V0cW5Oak5xUFBRQWdKUlNPdVpra2ptekJhYnA2bk1sVkxab1ZOdDY4aHJQaTI5eDRxb1NDN0xhZGc?oc=5",
+      "medio": "La Opinión Cúcuta",
+      "fecha": "2026-12-29T12:14:09.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Modernización del campo y expansión comercial: los ejes de la hoja de ruta entre Fedegán y el Gobierno",
       "resumen": "FEDEGÁN y el Gobierno Nacional establecieron una Mesa Técnica Permanente para modernizar la ganadería, enfocándose en la reciprocidad sanitaria y ...",
       "link": "https://ifmnoticias.com/gobierno/modernizacion-del-campo-y-expansion-comercial-los-ejes-de-la-hoja-de-ruta-entre-fedegan-y-el-gobierno/",
@@ -782,70 +847,6 @@
       "fecha": "2026-12-29T05:02:52.000Z",
       "imagen": "",
       "tema": "Precios"
-    },
-    {
-      "titulo": "Créditos y tecnología, la apuesta para mejorar la renta del campo",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDZRWGhNZFg4OC01NVNBWlI4YUN5T1FJYWZZUUJTU3poZ28yaC16MjMwSVdxdGJ6U3dpbmtieHppeU81eDFZVXl4M2t3bGtnbTFxYlcxR2tuZ1VxYWVwYjhNZ0x4d2h2RmduMHVmSnJiMlRaNHlYSk9pMXFNcy1ZaktsTzJGdHFUYTFwanVOSWk2cGdKVm1XWHhzUnhDXzRDMmFOZ2w2dGwtcTBMYzFJ0gHKAUFVX3lxTFB5N2JJci1XZTRmVk55RTdHeVlMMS1WRnpFd0tfblB6Ui1CaWRwanEwMklNTmxneU9uajhWbDJIQnFUWjFHWkF6eWtkdXh0U0wyb0s1UEVWRmRacFpYSXZ2Vy04enkyWVQ2LXFScHhSVGVsSVB2MHRfMGJIbC1scGhpOUkzVzhtUHB0QUZnaEVGdU1ZZE9oZTl6MTlqeERHblpsZ1pmbktzT2lGRjhJZk9tNnhXbnpyejl1NG9NUzczVU5hV2xSRkp4d1E?oc=5",
-      "medio": "ELHERALDO.CO",
-      "fecha": "2026-12-29T05:00:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Dónde se esperan lluvias este martes? Este es el pronóstico del Ideam",
-      "resumen": "El Ideam prevé tiempo seco en la región Caribe y parte de la Orinoquía, mientras que en el Pacífico, la Amazonia y gran parte de la región Andina se ...",
-      "link": "https://www.elespectador.com/ambiente/donde-se-esperan-lluvias-este-martes-este-es-el-pronostico-del-ideam/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-29T03:34:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.HD6bwOlO6k86_UHXPN2F4Q&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Gobierno anuncia línea de crédito para mecanizar 550.000 fincas ganaderas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS2xVVHM1QjE5azdjdkRNTUs4RUVqYmw0V3pBbkZrd2l1UnFuUjZudmpaNm94emxTWmJ2anlwM2VMT3JaVEV3emQzdjBvWEY1dDdhNXVHaTdxRTNXcmhiNFptTktIdXNuay15U1l1MW1waWtqV19UNUxCc0hKeXo2X2xubWdoclRaWFdPRGlxM2d6SmlLZm0xdXo4ZlZ4YVNuYWY5b2ZHcm03RG1xMFNzMUNIRzUzd3JzbThZRXU4a29mZw?oc=5",
-      "medio": "Eluniversal.com.co",
-      "fecha": "2026-12-29T00:30:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Así como trabajamos para abrir mercados en el exterior, trabajamos para fortalecer a quienes producen en Colombia: Ministro Mauricio Gómez tras reunión con sector lácteo y ganadero",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPYUp5YmVIdzd4aFVJNXBjQ0JUbTZzYnBNWFdCYXBYdU5HUWhVSkdFbjhJallGcVVaTHZwZTBjZXl2eUtSNnp2S1hOVHdiN0hReWlTRkhpb3VuTEhTVWZvRFlGQ29LS1BubWtsMTJYazFsZ1lvaUp4eE1TTHB2VjQ0NFZ3Y203cFBjTkl4andGWU1VdnVSREFiSlhiNmxhWC10RzZTTWFLSjB6NGE4S3VlNVdHMlRabVFiRkxpTjhXQ3dXc0ZXejhFLUtydGxLS19WQ0g2X2Q2cmNhRVBUS043QmhZaWVKaVBrcmNTajZTUlJ6WThjZllnWkF6MXBmU3VjNmhIVWJfVW53RE5hTlhySl9Va2xuTDNjMXVKczRPbnQzN1paYU9HWXZYUmVKNlpiQ19J?oc=5",
-      "medio": "Notas de Actualidad",
-      "fecha": "2026-12-29T00:25:07.000Z",
-      "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
-    },
-    {
-      "titulo": "Productores lecheros de Chiapas reportan pérdidas de ingresos superiores al 50% en algunas zonas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd05JVk5KS19FcG5iMlFFay01RmlsUURzdExSd0JZN2Nta2ZGczhzSVFIQWtJUi1NOFV5bVZqVTRyVF9pMFRoNDQ5NjdLWXVoTklQczhRZlVoQlUwZzJub0toRVFxOUtuVGl4blp5RXJDN1lfUHQ4NVBFaEZVYlFFbFBBRWprQlFQbFM3TXNpNmhUR2pJSGpSd05vSzl5TlljUDRMd01rOWFmQzByU1ctV25nVUlXT1RvUDIwOVpiam96U1ZL?oc=5",
-      "medio": "Dairynews.today",
-      "fecha": "2026-12-28T23:55:30.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Lecheros y ganaderos le contaron al Gobierno sus dudas por el acuerdo comercial con EE. UU.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVIwUDZycHNMNFRGRGlGM2p1QURneU1BczlZMEwtUFZQR3A5cFh5NG9hQ2RhRmhwZEpDeElMWVJfWUt6LWJ1Z01hYm00Y3FtM3ZxOVlOcU1HbnpHejZOdTkyR3piLV9hQlpZNGZNYUktMXRsczE0RDZPRUJLODZFTzBxSFd5cERCaTFtdUJsMmJQTkdwalBtcWhFLVFKSDU0bE9tQzROZWs3c0RhOVRuRWNEYVNuTzNxcjd3ZURJRl9hSktoSFI00gHbAUFVX3lxTE9QQ3pnLUVqS0xOQTRBRzdmRHFRbFlwOVYxeHZPeXJXaXBxQXRWOWJSa3Fqa2dhOE5XSjBMbVFOSjhRQ3ZJTjA4aU9SQVVoZktkQlBVSmlNSFQxVnZuNURDMXZCcmZyazloaXl3bi00WVJLckdRQTlEQmM2Nk5vWEZNekRELVhuYl9NdzU3dTdnYXBDVEcxTWI1aUxQNUxWX215ekZNY0taWmZrM3JCX0hDZDFDdVhmM0dKVHVQaG83OFFBa3IyQmVsZko1MGFBM1JCQjdENzdTRXFQWQ?oc=5",
-      "medio": "El Espectador",
-      "fecha": "2026-12-28T23:27:03.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1B0RkdXVEZFVk9LMDhKVy1LUWdZSU5pb2F6SzA3bXZYckxyMV83Z3JYVlN4SzU3VlQ3S1hwVW5HWDMtWndBTUk0LXVGU3JOV2NmN0F1NG5BRlhDaTNHb1AxZ1B0WUh5LWRRWHQtbEhLMTA0NmZaOGM5bW5ZSWN0OXBBc0hMN1ZEbEF1X2UwemRxNEFDd2lrTUs0R2s1c2MwRTZCV1AydDlpdVVBUWpiWg?oc=5",
-      "medio": "El Nuevo Dia (Colombia)",
-      "fecha": "2026-12-28T23:16:53.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
