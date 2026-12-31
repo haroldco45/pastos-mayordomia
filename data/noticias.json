@@ -1,7 +1,37 @@
 {
-  "actualizado": "2026-12-31T00:15:19.777Z",
+  "actualizado": "2026-12-31T06:59:28.939Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "¡Cuidado! Agrosavia alerta sobre uso no autorizado de su nombre y pide no hacer pagos",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0ZEcVlUc2hneWtSRVktdk9sZjlVbWsyS2k3MWhlM1lNdEgwNlBSS2dUTFZTNjBubjhpZ1d0bFg1QkVJMjZqdkZvTTZ5ckd3Z3VOaDU4Ym9oZUt0RTYxNTdXLVA5MlVGT0hadVQ2R0xJdGxhSU5USkRnUno3aHdIYzVuTXdCRXJpYWcyaWg1ejdfNmxiV1QySjBsTHVQSTBNbU9GTHB5RWYtdzFWS0FjS2s0dzZFdkF4MkFwYXR0Ny1TV3c?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-31T00:52:03.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Gobierno eleva al 11 % la mezcla de etanol en gasolina",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSkppTWh4SEdBQ3I2TnRkbGVUWTU2MGN4Sm9yNzFmcVNQZEVNN3NFbXptQXI0M0lDT2Y1c1dVLU53TlllWTFkOGNsNnlXZ3BzeUszeE11ZVhmelJRV3hhR1NVYmZzRDRtaEJodU1YaFhFb1lKRDRnUnFvYVpzcjc4NXFxcEYxUUdYVDRkZHVpd3JwRUlmQnMySi02MzlfMk9fLThtOWp2UExJZUl4UUh4UTFiUFM0Ty1yS1RGdGY5SnVRZ3QzbjlORk9Zd2tYY1E?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2026-12-31T00:52:03.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Cena de Fin de Año dispara 80% la venta de carne de cerdo y res en la zona de mercados",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGlhcVFWeXZuR1R6c3h4b3BVRFplR0hMMkFldlptTzNUamFXQ1R2QmRsMlhPRVJRci1QTkF4UnZLWmU0R21fUHRqbnR5V2xuOE8zOGM1YnV5dFlxZWcyNDN0N0diNk5SUk4ydFhkam12b0VnNDE4anM3eEdIeUF6VERBODR2RmZYMG8wS0JLN1Q1OUhsSUZHZHZraWJjdUNiQVd6cDd1RmVreVJ1bTNVbVpR?oc=5",
+      "medio": "El Dictamen",
+      "fecha": "2026-12-31T00:29:52.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Córdoba, Colombia: tierra de tradición ganadera, cultura sin",
       "resumen": "",
@@ -21,6 +51,15 @@
       "imagen": "",
       "tema": "Sanidad",
       "sinFoto": true
+    },
+    {
+      "titulo": "IDEAM advierte lluvias en varias regiones de Colombia para despedir el año",
+      "resumen": "El pronóstico meteorológico anticipa precipitaciones en departamentos de las regiones Andina, Pacífica y Amazonía durante el último día de 2026.",
+      "link": "https://www.diariodelsur.com.co/noticias/ideam-advierte-lluvias-en-varias-regiones-de-colombia-para-despedir-el-ano",
+      "medio": "Diario del Sur",
+      "fecha": "2026-12-30T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.bCIVsZXP_zWG4zFmoE-C1Q&pid=News",
+      "tema": "Clima"
     },
     {
       "titulo": "Gobierno y sector lácteo y ganadero acuerdan cinco frentes de acción para fortalecer producción y expandir mercados en Colombia",
@@ -63,6 +102,16 @@
       "sinFoto": true
     },
     {
+      "titulo": "Para la producción es imperioso que se recomponga el precio de la leche",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2JkQnNEZzlNOVpUSDlYanl3QVlPR19NVVcxbUU2b3BHTkJHWjRpUUNUU09pX0JKdkw0M0dSYW5KYXJpTUJzV0VXcDdVT3VHdEpRa21KclIxU1JqVmFXRC1SSTRNcDlSUWp4TDdHUzhYbWR1b2lTTnJ0RTlvTW5QR1k3a3VSTzIzb1lKMG85NlFDMm5tNEpTSWpRZkx4SjhXS2FZNnhtdw?oc=5",
+      "medio": "Todo Lechería",
+      "fecha": "2026-12-30T13:47:06.000Z",
+      "imagen": "",
+      "tema": "Leche",
+      "sinFoto": true
+    },
+    {
       "titulo": "Sonora exporta más de 100 mil cabezas de ganado a Estados Unidos tras reapertura de la frontera; Durazo destaca recuperación",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMWlpVjFkT0tNYXNjUkFLR3dBRTB6Q0Y0MlZVZTVBMHEwRnNodEZIcmJzb0kwSmNPX0NNZ1llQ3dZdkU0a2htbWt0TWFkQlNRWnk1bGU0YnBXUzZaWmg4dUlvOEpGYUtKWGs3ckVRZlBtZ1Rmcjk3djZaT25qYmZSX0ZKUFJTTEpibklCYXlzY0dWVVZtaWlycG1aNkhjYUxiVHVQMkJpOHRqc29VRXJLLTRKcVBONnVTMG1odWNmdDBHMXhTQWpjaWNmeDZRNDBldXljSlozSHhxcWJBQVNqWnM3TmhTTlQyY0Z4Q3pzVXZ3NE5zQml1T0JIdWRuVGlQTjJEStIBnwJBVV95cUxOZVVyR2JRUW40cFpFU2ptVE54amhCRzIzTUZKY3UxVFZOQTRtRFBGYzFJNGl3WEQxTEFCcE1FdEZvaUZnQng1ME9lRmFoUlB1NFp6cElxUWc0NlNzQXU1QXlzWDlyODNfdUpmUjBPcFlNN3B2dVVibWt1d3dRS29sSTdrTGJYamcycUVFMWNNcjJxN1VmY2RHUVJJc0JHcmMzZzdYS183VDdFa3BhTUJjd2Z5dGtnakVqZTVKbHJfbmRRMXMyZXZ3c1NOVUhGQ0lSc00yUDNxREFJT3JMX0d2alc2SHNIYzdydl9YblY3ampwVFZnOFloOVBubkxhTkZob3YybzExTHFUNkR6UWdOQWdTbkY4UzVjRl8wekljZw?oc=5",
@@ -81,6 +130,15 @@
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
+    },
+    {
+      "titulo": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
+      "resumen": "Hasta el momento, los principales choques del gobierno con gremios han culminado con cambios en las direcciones de dichas organizaciones.",
+      "link": "https://www.eltiempo.com/politica/gobierno/comentarios-de-ministro-indalecio-dangond-sobre-presidente-de-la-sac-despiertan-fantasmas-de-choques-con-la-andi-fedegan-y-otros-lideres-gremiales-3612811",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-30T11:57:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.7hk8cV7b9qhhlb3rrHJWxA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Se distribuyó la cuota de productos lácteos a Colombia",
@@ -158,15 +216,6 @@
       "fecha": "2026-12-30T08:19:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.T3Ssn8B9-97lkHsZEa6F8A&pid=News",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
-      "resumen": "Hasta el momento, los principales choques del gobierno con gremios han culminado con cambios en las direcciones de dichas organizaciones.",
-      "link": "https://www.eltiempo.com/politica/gobierno/comentarios-de-ministro-indalecio-dangond-sobre-presidente-de-la-sac-despiertan-fantasmas-de-choques-con-la-andi-fedegan-y-otros-lideres-gremiales-3612811",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-30T05:30:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7hk8cV7b9qhhlb3rrHJWxA&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Llovería en zonas del centro, sur y occidente del país este 30 de diciembre, según el Ideam",
@@ -303,8 +352,7 @@
       "medio": "El Norte",
       "fecha": "2026-12-29T18:16:31.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "El Niño en el horizonte: así blinda al ganado de enfermedades",
@@ -313,8 +361,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-29T18:14:28.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Plan para llevar la carne colombiana a mercados externos",
@@ -800,51 +847,6 @@
       "fecha": "2026-12-28T20:28:33.000Z",
       "imagen": "",
       "tema": "Ganadería"
-    },
-    {
-      "titulo": "China permitirá importar 2,74 millones de toneladas de carne en 2027",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREhXdTNFTUhOcUREa0pXQ2RldlZRcUpXaGpJUE9EZFJIRlA1OTFmUXdtXzA4YlR2bzM5UmJYMG0xTzFteWFBV0FJZU1kYzlsZ3lGd0RWYkNZT05CRDdGNDJlU2w2YjRuUU5td0FPMlpTb1JsMGlkeEVmbHd4ZHBELXhjSXFsaTlWS0YwNUlIeWxOcHhrNmh4Y2o2Sjl2YUVxSm1ENlcwVHY3QlhWUzJR?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T20:27:18.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "El año cierra con remisión de leche récord, mayores exportaciones, pero con menor precio",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXF0bEVOUktqZ0x5UlVZb3hnN19sN1FGWS1CNjJZeHJ3Q250eU9ueFpJSG9xMTJCZmdmLWZzcHhxcjJuMi1FZ0gzdV9aeThXT19fd2FDNTRmLTF0U0JsQ3JSbXhJM0toYzluSmJCNGotLVlQNk41NjR0MWotdlFYcDR1UlRPd2g5dDFMV242WGFZdDFhZmFZVUFsNTJuV1dXbVdSVDhDMnlvZU02V3BaZl92ZGQwSjdE?oc=5",
-      "medio": "Blasina y Asociados",
-      "fecha": "2026-12-28T20:11:33.000Z",
-      "imagen": "",
-      "tema": "Leche"
-    },
-    {
-      "titulo": "Australia acelera envíos de carne a China: lo que cambia para Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTU96aEFmNGtDbVAzN2tNamp5UnRFOXJIeVA0bHJGRWY0cWp6UklVbWVYS0gzX2R1YTJaVDdiWmhCSTMzbnlKQktZT25aSmxNU0ZRM3dlWkwxZ0huaVlXYU1UUGRQMFFIMFVMQmZzTnlYdldBZGY2Z1VNZnpxSUFsX2ppdDRWTURNTkZHLTNaLUNpVDZXUlhiakJFbjRrRC1CaG5WMHZiRkpUSmhRMnJoSA?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T20:11:31.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Importaciones de lácteos superan 100.000 toneladas en 2026",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSGVaMUhCNXZ6Zkd0WXlOS1BQOTd6VEwwenV1QlBzS1pDTTcwa3d0OVRXSV9jVnVWLXhsU19LZGx4RnVFTEs3bnFXYUJ6dWp1YjFIdE5zRWFmRHo5QTNmLTE2MDVoenBJdEwyTjQ4QnAxdHVIT1B5UkFKSkNPaEJ4TGFnYkRvRmNncTZnSDlRQldNVkc3Rm1RZ0xYMWZoVEJ5b0NQTTcwbWRMbUZBNTlzRTJ5RzQ0bE80?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T20:05:02.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¿Volverán las lluvias? Esperanzador panorama de cara al cierre del año en Colombia",
-      "resumen": "El IDEAM pronosticó lluvias en Antioquia, Cundinamarca, Valle del Cauca y otras regiones de Colombia para cerrar 2026 y comenzar 2027.",
-      "link": "https://www.pulzo.com/nacion/volveran-lluvias-varias-regiones-colombia-fin-ano-ideam-PP5389998",
-      "medio": "Pulzo",
-      "fecha": "2026-12-28T20:04:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.LBgKRpKv5oWB-4Q_DsQrOg&pid=News",
-      "tema": "Clima"
     }
   ]
 }
