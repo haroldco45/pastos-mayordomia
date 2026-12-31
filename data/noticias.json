@@ -1,13 +1,33 @@
 {
-  "actualizado": "2026-12-30T18:37:29.848Z",
+  "actualizado": "2026-12-31T00:15:19.777Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Córdoba, Colombia: tierra de tradición ganadera, cultura sin",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmFSaXVUQ00xQi1vQVJkUkNYTTE2Tko2VnQ3dW9obkVoWDctQ3haOXlyejdOd0c0S2F1MlFzR3hyZWhWY0thMHRRRGdyNnRZTHJGRmNvY3NZZy1lT3VfczJIal9YcVpPLWRzQ3BUODFXUTUwN202aC1aQW1ZZ2JnSGFTajV3dm81Si1mYzJCMFZydlI0blJmcEl5NU1SeVQzSm5XTWJrRTNwTGhUa0JQYmFCeWNXRXN6T3ltTQ?oc=5",
+      "medio": "www.diariodelsur.com.co",
+      "fecha": "2026-12-30T20:43:12.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Instituto Colombiano Agropecuario",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0ZGZ5VGRpZ3MzMTBJcHlPVzZhUUgzWnhPalNCLUNob2VKU1J0eDRERjA1VS1yY1lfcVhwN2k4MU9qQ0ZBUXZYTGNKZkhFekdkRGtlREFCbTdWUDN6OGZNWWpFazhmczZIQVVwU183Y040YmlPZGtXbA?oc=5",
+      "medio": "Instituto Colombiano Agropecuario - ICA",
+      "fecha": "2026-12-30T19:49:37.000Z",
+      "imagen": "",
+      "tema": "Sanidad",
+      "sinFoto": true
+    },
     {
       "titulo": "Gobierno y sector lácteo y ganadero acuerdan cinco frentes de acción para fortalecer producción y expandir mercados en Colombia",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQODVfbWJYS05KSnNvUU1VakFQelItdXZ3RkdFelB3dlBGUmJEajFFWFJFcUZhQ2Q0eXdNYUJCbVdESVZwbDU2NTFQMF9BZDdLdTZ2c1U2UmRJdHRSVTRHdDdNWGhNMEl4ZnhiOVI1anFxVS1lVlpNS2xWc0hCbU1TOVpSdEp2NzFCa25Mc0FNT0VqcGJIOXJha2RDNkJaSjRrMXJObjVhaC1sZ2l2cEt5ZGxVLTQtQmsyVFBMdGxjZmdiNDVsNFdnTkRWU3JNTG9TTUNXcElXYWFyM2xrZHp4aFA4V3c3TlpVZ3k2Yg?oc=5",
       "medio": "BusinessCol.com",
-      "fecha": "2026-12-30T15:22:03.000Z",
+      "fecha": "2026-12-30T15:21:22.000Z",
       "imagen": "",
       "tema": "Ganadería",
       "sinFoto": true
@@ -121,6 +141,16 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcU9nMGd5MmRqemEtdzFYb0c5RjFxTDI5ejBzNkdsT0xSVzN2dVRzWHRfSDVQc3JzZkY0T3lKVUVsS1ZoeV9WbkZUSXBockZhMGlESjVWb2s4Y1BIYVVSa1dKM0hSRnVwa2pkc3pKdFZESUNvMFF6blRMdHduU2w3MENCSG9OTWV0V0l6MnJRM2UxYmp0aEZKS2h0Q3F2Z3M3eHNHOWZiMWpzYUQzeTA2NV9Fci13RjVjUE5HM2RYRGVQMWFnbnNESl83U2hFS0JxSDZLbjdRbGdKQnMxY1Y3ZDkyZlQ5UlNCVnJvTU1IcnI0UDVr?oc=5",
+      "medio": "La Voz de Galicia",
+      "fecha": "2026-12-30T08:29:02.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
       "titulo": "¡Aliste el bolsillo! Estos alimentos subirían hasta 16% en Colombia durante 2027",
       "resumen": "Precio de los alimentos en Colombia: papa, carne, frutas y otros productos podrían subir hasta 16 % durante 2027.",
       "link": "https://portalnews.co/nacional/precio-alimentos-colombia-2027",
@@ -128,6 +158,15 @@
       "fecha": "2026-12-30T08:19:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.T3Ssn8B9-97lkHsZEa6F8A&pid=News",
       "tema": "Leche"
+    },
+    {
+      "titulo": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
+      "resumen": "Hasta el momento, los principales choques del gobierno con gremios han culminado con cambios en las direcciones de dichas organizaciones.",
+      "link": "https://www.eltiempo.com/politica/gobierno/comentarios-de-ministro-indalecio-dangond-sobre-presidente-de-la-sac-despiertan-fantasmas-de-choques-con-la-andi-fedegan-y-otros-lideres-gremiales-3612811",
+      "medio": "El Tiempo",
+      "fecha": "2026-12-30T05:30:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.7hk8cV7b9qhhlb3rrHJWxA&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Llovería en zonas del centro, sur y occidente del país este 30 de diciembre, según el Ideam",
@@ -149,16 +188,6 @@
       "sinFoto": true
     },
     {
-      "titulo": "Las granjas de Ferrolterra arrastran los efectos de la sequía: « Agora hai pasto, pero só nacen herbas malas",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcU9nMGd5MmRqemEtdzFYb0c5RjFxTDI5ejBzNkdsT0xSVzN2dVRzWHRfSDVQc3JzZkY0T3lKVUVsS1ZoeV9WbkZUSXBockZhMGlESjVWb2s4Y1BIYVVSa1dKM0hSRnVwa2pkc3pKdFZESUNvMFF6blRMdHduU2w3MENCSG9OTWV0V0l6MnJRM2UxYmp0aEZKS2h0Q3F2Z3M3eHNHOWZiMWpzYUQzeTA2NV9Fci13RjVjUE5HM2RYRGVQMWFnbnNESl83U2hFS0JxSDZLbjdRbGdKQnMxY1Y3ZDkyZlQ5UlNCVnJvTU1IcnI0UDVr?oc=5",
-      "medio": "La Voz de Galicia",
-      "fecha": "2026-12-30T04:00:49.000Z",
-      "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
-    },
-    {
       "titulo": "Inta prueba alternativas para enfrentar la escasez de forraje",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXEzRjNLTk5tNjZHVC1Wb2wxbEhybmlEV0Fqc01mWHlhZE9zT0Y1V0VLbEx4SUpsWlJjczJubFdLcW5BUklrV0RVemF3VXZUbG1TOWRnRFFYWHFZX0tVQjF4LVZyUG15eTR1Q3FIdV9sMVkxaVpEVThOU2R1dHpHd0RMRXBwNzlvMWdfM1pyZjlxb3hUNG9Xa3VrLU5fdW80SzFxUWo4YlM1RGhtQVVaVng4T0c0a043aEFKT9IBwgFBVV95cUxPNU05MklpTFVxUk9QVTJtTjB6T2trRGxuUW5TaXRPdjl5bWtxamdIclA4X0RrWm4wR19GcDY3NGNlOHZQaFI5MHFIaENxbjBEWXg4SDBvejcwYUl5RS1vQTR6UUhiVk5yaUJmaWd0QlNudnptZWwxWFR5eFktZG5IVVNCNWs0bHdYTk1aeDdtUDZJN2JGYlJvUGNEZDg1SXFkOTU2YU9VT1R3MzNHMTJqUWxzQl9tUVlmNk50ZEdGajlWZw?oc=5",
@@ -167,15 +196,6 @@
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
-    },
-    {
-      "titulo": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
-      "resumen": "Hasta el momento, los principales choques del gobierno con gremios han culminado con cambios en las direcciones de dichas organizaciones.",
-      "link": "https://www.eltiempo.com/politica/gobierno/comentarios-de-ministro-indalecio-dangond-sobre-presidente-de-la-sac-despiertan-fantasmas-de-choques-con-la-andi-fedegan-y-otros-lideres-gremiales-3612811",
-      "medio": "El Tiempo",
-      "fecha": "2026-12-30T02:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7hk8cV7b9qhhlb3rrHJWxA&pid=News",
-      "tema": "Fedegán"
     },
     {
       "titulo": "Sonora exportó 100 mil 956 cabezas de ganado a Estados Unidos con valor de 3 mil 700 mdp",
@@ -303,8 +323,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-29T18:08:14.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Créditos para mecanizar ganadería: rubros y fechas",
@@ -313,8 +332,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-29T18:08:02.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Mercado bovino de EU anticipa menor oferta en 2027; exportaciones mexicanas crecen 15%",
@@ -371,6 +389,15 @@
       "fecha": "2026-12-29T16:04:00.000Z",
       "imagen": "",
       "tema": "Leche"
+    },
+    {
+      "titulo": "Gerente general del ICA fortalece la presencia institucional en el Atlántico y reafirma su compromiso con el desarrollo del sector agropecuario",
+      "resumen": "Barranquilla, Atlántico, 30 de diciembre de 2026. Con el propósito de fortalecer la presencia del Instituto Colombiano Agropecuario (ICA) en las regiones, acercar los servicios institucionales a los p ...",
+      "link": "https://www.ica.gov.co/noticias/ica-presencia-institucional-atlantico",
+      "medio": "Instituto Colombiano Agropecuario - ICA",
+      "fecha": "2026-12-29T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.c4tGV-_qs3Ndy5HE60iLVQ&pid=News",
+      "tema": "Sanidad"
     },
     {
       "titulo": "Ganaderos colombianos fijaron cinco prioridades ante el acuerdo comercial con Estados Unidos: crédito, tecnología y exportaciones",
@@ -638,6 +665,24 @@
       "sinFoto": true
     },
     {
+      "titulo": "Productores lecheros de Chiapas reportan pérdidas de ingresos superiores al 50% en algunas zonas",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd05JVk5KS19FcG5iMlFFay01RmlsUURzdExSd0JZN2Nta2ZGczhzSVFIQWtJUi1NOFV5bVZqVTRyVF9pMFRoNDQ5NjdLWXVoTklQczhRZlVoQlUwZzJub0toRVFxOUtuVGl4blp5RXJDN1lfUHQ4NVBFaEZVYlFFbFBBRWprQlFQbFM3TXNpNmhUR2pJSGpSd05vSzl5TlljUDRMd01rOWFmQzByU1ctV25nVUlXT1RvUDIwOVpiam96U1ZL?oc=5",
+      "medio": "Dairynews.today",
+      "fecha": "2026-12-28T23:55:30.000Z",
+      "imagen": "",
+      "tema": "Leche"
+    },
+    {
+      "titulo": "Lecheros y ganaderos le contaron al Gobierno sus dudas por el acuerdo comercial con EE. UU.",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVIwUDZycHNMNFRGRGlGM2p1QURneU1BczlZMEwtUFZQR3A5cFh5NG9hQ2RhRmhwZEpDeElMWVJfWUt6LWJ1Z01hYm00Y3FtM3ZxOVlOcU1HbnpHejZOdTkyR3piLV9hQlpZNGZNYUktMXRsczE0RDZPRUJLODZFTzBxSFd5cERCaTFtdUJsMmJQTkdwalBtcWhFLVFKSDU0bE9tQzROZWs3c0RhOVRuRWNEYVNuTzNxcjd3ZURJRl9hSktoSFI00gHbAUFVX3lxTE9QQ3pnLUVqS0xOQTRBRzdmRHFRbFlwOVYxeHZPeXJXaXBxQXRWOWJSa3Fqa2dhOE5XSjBMbVFOSjhRQ3ZJTjA4aU9SQVVoZktkQlBVSmlNSFQxVnZuNURDMXZCcmZyazloaXl3bi00WVJLckdRQTlEQmM2Nk5vWEZNekRELVhuYl9NdzU3dTdnYXBDVEcxTWI1aUxQNUxWX215ekZNY0taWmZrM3JCX0hDZDFDdVhmM0dKVHVQaG83OFFBa3IyQmVsZko1MGFBM1JCQjdENzdTRXFQWQ?oc=5",
+      "medio": "El Espectador",
+      "fecha": "2026-12-28T23:27:03.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "¡Atención, ganaderos! Gobierno anunció importante línea de crédito",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1B0RkdXVEZFVk9LMDhKVy1LUWdZSU5pb2F6SzA3bXZYckxyMV83Z3JYVlN4SzU3VlQ3S1hwVW5HWDMtWndBTUk0LXVGU3JOV2NmN0F1NG5BRlhDaTNHb1AxZ1B0WUh5LWRRWHQtbEhLMTA0NmZaOGM5bW5ZSWN0OXBBc0hMN1ZEbEF1X2UwemRxNEFDd2lrTUs0R2s1c2MwRTZCV1AydDlpdVVBUWpiWg?oc=5",
@@ -718,8 +763,7 @@
       "medio": "Blu Radio",
       "fecha": "2026-12-28T21:40:16.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "El exdirigente afirmó que buscará acompañar las dos campañas sanitarias previstas contra fiebre aftosa, brucelosis y rabia de origen silvestre",
@@ -801,51 +845,6 @@
       "fecha": "2026-12-28T20:04:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.LBgKRpKv5oWB-4Q_DsQrOg&pid=News",
       "tema": "Clima"
-    },
-    {
-      "titulo": "Colombia impulsa la agroindustrialización para convertir la Orinoquía y La Mojana en regiones líderes en producción agrícola y ganadera",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWNtZmt6LVBvQ1gxUUl1X3p2dTBnQzJDTXR6ZTQzU2M4WUZwS3RWcVNBYUw4Rm8zVkhBeVZDY1p5YjN4cGI0dFpXM0Y2a3daSURMaWM4bWxlQ3NsUEt2ZDh1b1FtMXcxZ2w2R3BwQi1CSUZxLXdvblhZZzhZdkZROXIwSDhwc0FJZ1UtSTZZaWw1dVFnYVhUUzBtUTVwWVp5Nk02dEotbUg5WFpEZ2MxeEFaR2FSVUYxdWJuSDBKSElHNTA4ZU9zclpNTjlwSjBCMUI0b0hjZG9GaEtnN1NQYlNIVHhFanNiYkhBbkxvNEZnWEdSZ1E4?oc=5",
-      "medio": "Uruguay Al Día",
-      "fecha": "2026-12-28T20:02:00.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Así avanza proyecto que busca transformar mil fincas de Cundinamarca y Boyacá",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYl9OM2Z0YTZadjB4X0ZGSWpMbGthUWVfYVpOcngwSjlicDlSQVN4UXVZRnZpeUwtRW1FQjFnczVPOGFqWHk1WVJ4THBVNXhZUEc0eUNhdFdNY2RIUG91WW5SOTJDaW1WSlBkeVNtNDhnQ21DMmRtYkU3RXFwWWFxSXo0M2NkZkVPTlVEZThtNzBWQk56R3ZUQ2FmMFVhcGFwNlNPdDNoOWFIMnRHWXMtRnhHWnVrVHJma2QwTGR5Z2V5NEppaksteEFHcG1wN1RoOTduZQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T19:56:45.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Avanza transformación de 1.000 fincas en Cundinamarca y Boyacá",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYl9OM2Z0YTZadjB4X0ZGSWpMbGthUWVfYVpOcngwSjlicDlSQVN4UXVZRnZpeUwtRW1FQjFnczVPOGFqWHk1WVJ4THBVNXhZUEc0eUNhdFdNY2RIUG91WW5SOTJDaW1WSlBkeVNtNDhnQ21DMmRtYkU3RXFwWWFxSXo0M2NkZkVPTlVEZThtNzBWQk56R3ZUQ2FmMFVhcGFwNlNPdDNoOWFIMnRHWXMtRnhHWnVrVHJma2QwTGR5Z2V5NEppaksteEFHcG1wN1RoOTduZQ?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T19:56:45.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Fedegán-FNG impulsa clúster de proteína animal inteligente",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdU40cDJIZzV5WFFvcFdOYk9FYnZUWnFIaHlSSFRsRGp1aGxPbkdMcmlVYVRHQ2VEYXNtU0FiTW9fN0JDejJzMXVOZVVTNzdrN0lVSmVERHp2VlkxSmhIT0dheXJRN2VFTDZ2VGpHczhVS2FqVFBLQ2NtSENBdkMtYTgxVFIyUE1fOWdSY19lZ1lBWWswUE5Pc2gzQ3BWSi0tRUE?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-28T19:45:51.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "El mercado de ganado de Silleda hace historia: 63.629 reses y ventas por casi 68 millones de euros en un solo año",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEZ2QWVUS2dST3FhX2F6MFhUbHBFX094emtwVkFvbktwMl9IODBieW1DNGxfTVBLNXZQVzl5SEl3Sjd4U01aWFVpUlFVRVE3SlM3Q2hucVllSjBJaTBRMjZDQlN3Z1ZxdFRsem85ZDltZHdGbl9NOS1mMmU2ajZNRWtRTW43VWZ4T0p1WW4wMXRnY3RaY1Y5Rnp3SndOTHlrdnJLazVCREVkd1dwMFZWS1VTcVhISnhz0gG-AUFVX3lxTE1ZN2dYaUhUNkwta1NQUmxfRVNNNGJXSGIyajhhRkExbmdUZDl0aXRMeE5fSlpiRFdVdTA2Vi1ILVVqNUxNWjMtOEhBUzRVUUllUTJScUkwSDBkcjY5MFBBRGJ6QUZsYl9Qb2J6RVVhTjlqd0szQ1NLYVNXUjdfdmdVcUFQVzRDaENyOFplTTRhbE1yVzNmWThrMGQ3UklJa2NDYU9DU0JWVERVN0w4TTBPM2UwRUNJSS1MMU1jY1E?oc=5",
-      "medio": "El Correo Gallego",
-      "fecha": "2026-12-28T19:35:59.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
