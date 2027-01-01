@@ -1,7 +1,17 @@
 {
-  "actualizado": "2027-01-01T01:59:38.131Z",
+  "actualizado": "2027-01-01T09:30:42.960Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "EHNE Bizkaia advierte de un futuro ‘muy negro’ para el campo vasco sin un modelo resiliente",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ3RYUWpGaTBpNGxjYWtQRkIwZk9ma3BVR2NxWjJtTzhtcTdRdkU5elBGTjhsUUNEemtuU3lCajI3b252QUhBUHpVUHpSYzBiNW9WcFJtaWhNdmpYNEVXRUIxeTFOanZDSXF2VE14N2Y3MWdZc1VWR01JQmRXeDJWZ0FPNUJ5LURlNVJ0UlRGZFVnMnE0bjFWYWdMUWxkc3l1MmJ2UnlHdU1xMVhkUksxQldUVWh5ckR3YTR1MnNwRTRxZnB4LVFyZ3VBamNoRG5xN0NEQ3c5d9IB3AFBVV95cUxOTVhCX3pnQmtyUmJYTjFhSTNjdHFhWWhlNi1vYkVjYjJDVkNsQktFV0hSSXVranRoYk41dUZ1U2l0QzNaM29nUThsUi1LbzFFdXdzOEFYRmxOck42NjFwNk5TUW90dzJwbnpFS0I2cTE1UnpfNGI3MC1OdVF2bGhNQkhIRGZTS2laTTJ3SE1GMVRqc0Iwd2E4QnFnZHNhUmJaSHVKdHdjOU1pT3BTYW1JSGJBVVdEZW5BZi1vM0ptU1FxaXJyQTV2Z1p3dHZ5TG5hTnAtYlVvV2hVMGdS?oc=5",
+      "medio": "Demócrata",
+      "fecha": "2027-01-01T08:10:49.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
     {
       "titulo": "De ganadero a ganadero",
       "resumen": "",
@@ -42,7 +52,7 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Colombia tiene oportunidad de USD 244 millones en exportaciones de pollo a EE. UU., pero sigue sin acceso sanitario",
+      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
       "medio": "CONtexto ganadero",
@@ -72,10 +82,10 @@
       "sinFoto": true
     },
     {
-      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
+      "titulo": "Colombia tiene oportunidad de USD 244 millones en exportaciones de pollo a EE. UU., pero sigue sin acceso sanitario",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
-      "medio": "www.contextoganadero.com",
+      "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
       "tema": "Ganadería",
@@ -112,6 +122,15 @@
       "sinFoto": true
     },
     {
+      "titulo": "Lluvias y temperaturas de hasta 40 grados: así estará el clima en Colombia durante el fin de año y el comienzo de 2027",
+      "resumen": "Habrá precipitaciones en las regiones Andina, Pacífica, Amazonia y Orinoquia. En ciudades como Valledupar, las temperaturas llegarían a los 40 °C.",
+      "link": "https://www.msn.com/es-co/noticias/otras/lluvias-y-temperaturas-de-hasta-40-grados-as%C3%AD-estar%C3%A1-el-clima-en-colombia-durante-el-fin-de-a%C3%B1o-y-el-comienzo-de-2027/ar-AA2kFOz2",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-31T09:55:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ByJ3tT_CibKDWdlEeo_7FA&pid=News",
+      "tema": "Clima"
+    },
+    {
       "titulo": "El desempleo en Colombia aumenta a 8,2% en noviembre",
       "resumen": "Las mujeres concentran más de la mitad del alza de una tasa de desocupación que un año atrás era del 7% ...",
       "link": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html",
@@ -139,6 +158,15 @@
       "tema": "Ganadería"
     },
     {
+      "titulo": "El desempleo en Colombia subió a 8,2 % en noviembre: hubo 261.000 ocupados menos frente a 2025",
+      "resumen": "La desocupación aumentó 1,2 puntos porcentuales en un año. Agricultura, alojamiento y comunicaciones registraron caídas en el empleo.",
+      "link": "https://www.msn.com/es-co/noticias/otras/el-desempleo-en-colombia-subi%C3%B3-a-82-en-noviembre-hubo-261000-ocupados-menos-frente-a-2025/ar-AA2kHioD",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-31T07:30:20.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.O0M-Nqf2TTzV9VJlVJdBiw&pid=News",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Ideam prevé lluvias en varias regiones y temperaturas de 40 °C para el inicio de 2027",
       "resumen": "El pronóstico del instituto señala que las precipitaciones se concentrarán en sectores del Caribe, las regiones Andina y Pacífica, la Orinoquia y la Amazonia ...",
       "link": "https://www.msn.com/es-co/noticias/otras/ideam-prev%C3%A9-lluvias-en-varias-regiones-y-temperaturas-de-40-c-para-el-inicio-de-2027/ar-AA2kGDE4",
@@ -154,15 +182,6 @@
       "medio": "El Espectador",
       "fecha": "2026-12-31T06:03:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.JGuQRcoJni53FMSkPiTMhg&pid=News",
-      "tema": "Clima"
-    },
-    {
-      "titulo": "Lluvias y temperaturas de hasta 40 grados: así estará el clima en Colombia durante el fin de año y el comienzo de 2027",
-      "resumen": "Habrá precipitaciones en las regiones Andina, Pacífica, Amazonia y Orinoquia. En ciudades como Valledupar, las temperaturas llegarían a los 40 °C.",
-      "link": "https://www.msn.com/es-co/noticias/otras/lluvias-y-temperaturas-de-hasta-40-grados-as%C3%AD-estar%C3%A1-el-clima-en-colombia-durante-el-fin-de-a%C3%B1o-y-el-comienzo-de-2027/ar-AA2kFOz2",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-31T05:42:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ByJ3tT_CibKDWdlEeo_7FA&pid=News",
       "tema": "Clima"
     },
     {
@@ -435,8 +454,7 @@
       "medio": "El Tribuno de Jujuy",
       "fecha": "2026-12-30T03:23:43.000Z",
       "imagen": "",
-      "tema": "Pastos",
-      "sinFoto": true
+      "tema": "Pastos"
     },
     {
       "titulo": "Colombia busca abrir el mercado de EE. UU. a la carne y la leche",
@@ -829,24 +847,6 @@
       "medio": "CONtexto Ganadero",
       "fecha": "2026-12-29T07:49:00.000Z",
       "imagen": "https://www.contextoganadero.com/og-imagen?v=2&u=https%3A%2F%2Fcguzwzffmzxubfruulem.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fmedia%2F68354d44-2f25-4673-b444-031db523733b.webp",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán impulsa plan para modernizar la ganadería y fortalecer la competitividad del sector",
-      "resumen": "El presidente de Fedegán, Augusto Beltrán, destacó la puesta en marcha de una mesa de trabajo técnica permanente orientada al fortalecimiento de la ...",
-      "link": "https://emisoraatlantico.com.co/economia/fedegan-impulsa-plan-para-modernizar-la-ganaderia-y-fortalecer-la-competitividad-del-sector/",
-      "medio": "Emisora Atlántico",
-      "fecha": "2026-12-29T07:38:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.wUxJpDq5wZGhOeW2ggCo5Q&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Gobierno anunció nuevo acuerdo comercial con EE.UU y créditos para la ganadería",
-      "resumen": "La reunión fue liderada por los ministros de Comercio, Industria y Turismo, Mauricio Gómez Amín, y de Agricultura y Desarrollo Rural, Indalecio Dangond, ...",
-      "link": "https://hoydiariodelmagdalena.com.co/archivos/1318250/gobierno-anuncio-nuevo-acuerdo-comercial-con-eeuu-y-creditos-para-la-ganaderia/",
-      "medio": "HOY DIARIO DEL MAGDALENA",
-      "fecha": "2026-12-29T06:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.8Qu5gh_j8HOF9M4h64BvDQ&pid=News",
       "tema": "Fedegán"
     }
   ]
