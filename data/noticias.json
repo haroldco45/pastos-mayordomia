@@ -1,7 +1,27 @@
 {
-  "actualizado": "2026-12-31T21:28:19.614Z",
+  "actualizado": "2027-01-01T01:59:38.131Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "De ganadero a ganadero",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wQ0xxX19rZ3NScE02Vmhib1hCUWF5Vkc1a0p6RlFJWlNVYmZSX25Xc0k1ZzBzTW1oTGp4TU4xZkRIcVIzNnZPS2xEMWtSWUhpM1RZSWJSNndfcmlDTGs3QzdKZlFNRWxhYjQ1azlTdC1RQQ?oc=5",
+      "medio": "CONtexto ganadero",
+      "fecha": "2027-01-01T00:04:20.000Z",
+      "imagen": "",
+      "tema": "Ganadería",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Exportaciones agrícolas de México crecen en 2026",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUZmaXFwbDRuajh0YTJ6UlVKRThPUzEzeDNvUlZDM3FYNldNTFpGRURnSVZNc2d2bWo1bXBFdmluVlV4bC1tQ3AxbXlSSzRlRUNRYTE5elhwbkFhQ1ZtUmdnaWlhbFYzQmx1WnctamdCYld6ZnJBcGdzSDB0cExrMVNZWjl4Z29EbGdadGlvZjhUSm5QM1hqQ3BqakdJZWsxT2NvRVhvMVBVOUZybVVlZ21zYUVsY3dsNE9WY1FkendPWHNnd3BMWtIB3AFBVV95cUxPRXhWQXNUZm9GSGNFUHVjMlFCNUxhOVQyVXNPZ3lST0ZUZG9xWEJVT2NZMHBUcmg0OXprU1RLSnVuUkF1OE5IWnRHUTk2dkVmVUUydVQyb3VoajBLX3RjeFdBdHFjcHRGeUdFaERoNkdZSGJLcE1SQXB2T3JUR0lHQVlpVXY0Y3pUSHNjaHdTMWswNG5aRlZmTy16V3ZUU0M2R1VHNGhrOGMwcXd1aUo2QTQwNy1DYUJGUEtiODktQmh5bmd0NjJ1Q3k3UW83a0RMY3JRdTItSVJ1WVZK?oc=5",
+      "medio": "El Universal",
+      "fecha": "2026-12-31T22:38:08.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Asocebú busca acercar la genética a pequeños ganaderos",
       "resumen": "",
@@ -14,11 +34,11 @@
     },
     {
       "titulo": "Colombia vivió un déficit de lluvias en diciembre: en algunas regiones fue de hasta el 100 %",
-      "resumen": "Entre el 1 y el 31 de diciembre el déficit se mantuvo en gran parte del país, con lluvias que estuvieron por debajo de lo normal en el Caribe, la ...",
-      "link": "https://www.elespectador.com/ambiente/blog-el-rio/colombia-vivio-un-deficit-de-lluvias-en-diciembre-en-algunas-regiones-fue-de-hasta-el-100/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-31T13:12:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.o4l1yHPA5R3mnJk4gNru_Q&pid=News",
+      "resumen": "Entre el 1 y el 31 de diciembre el déficit se mantuvo en gran parte del país, con lluvias que estuvieron por debajo de lo normal en el Caribe, la Orinoquía y buena parte de la región Andina, señaló el ...",
+      "link": "https://www.msn.com/es-co/noticias/nacional/colombia-vivi%C3%B3-un-d%C3%A9ficit-de-lluvias-en-diciembre-en-algunas-regiones-fue-de-hasta-el-100/ar-AA2kHDIn",
+      "medio": "El Espectador on MSN",
+      "fecha": "2026-12-31T13:12:54.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.QawNSXEvfje19JShoQZndQ&pid=News",
       "tema": "Clima"
     },
     {
@@ -114,7 +134,7 @@
       "resumen": "La agricultura, ganadería, caza, silvicultura y pesca junto con el alojamiento jalonaron el indicador.",
       "link": "https://www.msn.com/es-co/noticias/otras/desempleo-en-colombia-en-noviembre-la-tasa-de-desocupaci%C3%B3n-aument%C3%B3-a-82-frente-al-mismo-mes-del-2025/ar-AA2kHiny",
       "medio": "Portafolio on MSN",
-      "fecha": "2026-12-31T07:19:05.000Z",
+      "fecha": "2026-12-31T07:32:00.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.35fb02f444e3581909186d8171a47684&pid=News",
       "tema": "Ganadería"
     },
@@ -141,7 +161,7 @@
       "resumen": "Habrá precipitaciones en las regiones Andina, Pacífica, Amazonia y Orinoquia. En ciudades como Valledupar, las temperaturas llegarían a los 40 °C.",
       "link": "https://www.msn.com/es-co/noticias/otras/lluvias-y-temperaturas-de-hasta-40-grados-as%C3%AD-estar%C3%A1-el-clima-en-colombia-durante-el-fin-de-a%C3%B1o-y-el-comienzo-de-2027/ar-AA2kFOz2",
       "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-31T05:25:20.000Z",
+      "fecha": "2026-12-31T05:42:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ByJ3tT_CibKDWdlEeo_7FA&pid=News",
       "tema": "Clima"
     },
@@ -419,14 +439,22 @@
       "sinFoto": true
     },
     {
+      "titulo": "Colombia busca abrir el mercado de EE. UU. a la carne y la leche",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVEtMTViY0U5ZE90U3dMX3lpbmxfUjFUX2dLU0hZdHhrMWdZR1FVV1NWZ3FXbXp4b2gxSVIzOUg0cWowclJleFI1cGJnWk9Lb0dxZERwSVdjSEQxNWd2RF8tX3VETzFmLXFweUljN2NWSnZCc3k0WTRpVm9mSzh4X3ZKRWxFQW1tc1YyRUR5c0FKX2xJZzNFMDlGWkl0ZmlWQ0VtSUl0TjQtUlJURG13SmE4T2d0eGxkTm5r?oc=5",
+      "medio": "Diario del Huila",
+      "fecha": "2026-12-30T02:06:31.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Sonora exportó 100 mil 956 cabezas de ganado a Estados Unidos con valor de 3 mil 700 mdp",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT3BvaUFjaGVoeF80T0VXNUpHeGZaY2VuSmF0Z1FGeHVtcTg1VXdyZnZjRzR1UklVMnZFcWpIeXZCem13UWVYNDVURWJfSDFFZ0s5bmlNQ3hJbFpBaEpIRFNFYlQwamZoY3k4aFdMRlhYNTBPTmxzYWdnUWJiWWdjdnVkWkJ0MHptV1BYTTdoMFFaS3RQaExNU0paRy1pRTF1dFhYR3VxUFpzcFdYWVZLNWxvVmVmb2NJczlIQzJoTk9PejVXWFZYemY5cF9ZbEtvWnE1bXNxMHV6dVd1bEI5Zw?oc=5",
       "medio": "La Tribuna (México)",
       "fecha": "2026-12-30T00:51:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Gobierno anunció línea de crédito para modernizar 550.000 predios ganaderos en Colombia",
@@ -820,33 +848,6 @@
       "fecha": "2026-12-29T06:35:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.8Qu5gh_j8HOF9M4h64BvDQ&pid=News",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "¿Por qué está tan cara la carne en Colombia? Habla Fedegán",
-      "resumen": "En entrevista con Mañanas Blu, el nuevo presidente de Fedegán, Augusto Beltrán, afirmó que la existencia de tres o cuatro intermediarios que “no agregan valor, pero sí agregan costos” encarece la carn ...",
-      "link": "https://www.bluradio.com/nacion/por-que-esta-tan-cara-la-carne-en-colombia-habla-fedegan-pr30",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-29T06:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.G7lpULtM-w9pxasHSiJyzQ&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "La IA puede transformar la conservación de la biodiversidad en Colombia",
-      "resumen": "El 54 por ciento de la deforestación de bosques y selvas a nivel mundial sucede en Latinoamérica. En Colombia se aplican nuevas tecnologías de monitoreo satelital y de “Bioacústica” para combatir la g ...",
-      "link": "https://caracol.com.co/2026/12/29/la-ia-puede-transformar-la-conservacion-de-la-biodiversidad-en-colombia/",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-29T05:52:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.d75ow7zVSoxz3Q9QLRk9BA&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "Mercado ganadero: suben los precios de los vacunos mientras los ovinos registran leves ajustes a la baja.",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0JiejJKcFNzek94Rnd3OThOM1ZGb201Rk1ZTG13YVVEcUhLQk13VkktWWh6QTVTTzBZenRFOFNNY3hDUE5PVEpCUFFKS0VVT1ZacDJvaFhZeERVZm50Q0E0LUNkMTlNWGg5RUp2ekVRaC1hMUg3Y2x0bGRoc3MzUFlSRXkySmg2LTQ2VU5PNjlWdHZIa1BhY2xRUmx1aE1YNmNQU19xVzFVem5zemVQNjAxMUNHUHlSdWMxOU5qZlM3TTViYmhZSW0waw?oc=5",
-      "medio": "Todo El Campo",
-      "fecha": "2026-12-29T05:02:52.000Z",
-      "imagen": "",
-      "tema": "Precios"
     }
   ]
 }
