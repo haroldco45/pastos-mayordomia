@@ -1,13 +1,43 @@
 {
-  "actualizado": "2027-01-01T17:52:11.921Z",
+  "actualizado": "2027-01-01T23:06:28.179Z",
   "total": 90,
   "noticias": [
     {
+      "titulo": "Acuerdo entre carniceros y Frigorífico BFC mantendrá precio y garantizará el abastecimiento de carne",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM3B1Mlp5aVBZQ1BBd1EwZ3hVbEViSDZQWFdJODJycmVrY0x0ZFFxeFp2ZFRJdmZBODZIMWJqV0x3NXNkbnhRcTl4bmJkRnBGVnkzYzdxVXRfMmV5aWpOaDZ1TC14c2lDQVVtRVVScFpZbjRuTDJrSUpOZURpcFE2NWItUktaNWhDOWhMMHRnN0lZalptVWExdW5DUkpDTG14V1dXbXBlM050SktHVjh6dmxOMGp2WlBTcEZTUXVaQi01cHktU0Z6ZDhB?oc=5",
+      "medio": "La Patria Bolivia",
+      "fecha": "2027-01-01T21:36:23.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Más carne y leche a menor costo: así funciona el forraje verde hidropónico en la ganadería",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaENfcTFUNzFMMHFoSVEyNDZEamdOTnVpSmJHMFdCbXlOcjRDaUoxektDdUEwZ1dfZ01HdlY1TDhxMDRHWVR5S2Y2dmJEeE5ReHZfclFHTm9McGNXdnY0YmRqQXlEWXpGVmstclAyaFFRRkNwQVkzSXRyMVlRRGhSVmlQcTVKa3NOSk9SSkN4ZGxfRWdWZFNUamV5aHBzWFk3YjZzOXB5bmVNb1lYb3p5Z0pPVndZaDM0UnVQWmFWTS1najUzWFI4Q0F1Y0czTUN0TVk2Wks4ejRYMTh4blRZY3Bn?oc=5",
+      "medio": "Notigram",
+      "fecha": "2027-01-01T18:19:03.000Z",
+      "imagen": "",
+      "tema": "Pastos",
+      "sinFoto": true
+    },
+    {
+      "titulo": "Trabajadores activos y jubilados protestan en las calles, de la Ciudad de México",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXpZcXZmdTZaUzRqSVpqWVFUa3pKZ1R3VHU1ZUtmcGVvb3pFVmdxUXN2TEtxMjRfVF8xT1FjblVyRGZYSlBvX0xscElya3ZPU0NRdHNZR1dKOEVXQ05lcWkycnRzOFRqVG5kWFZNWVJ5QUljWTVqa09CaUFfekxlVmEyaGYtMWpza3lnZWx6ZFpKcmJsakttR2Z0VnVCRjJOb2txTlFYMnNJNEtZTWtvNW81OHE?oc=5",
+      "medio": "Unomásuno",
+      "fecha": "2027-01-01T17:42:31.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
       "titulo": "INEI: Inflación en Lima Metropolitana subió 7.46% en 2026",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkx0d1Job2luZFZCQk55c19pT0tBeHJ5dExRYUJ4eEZSdzg5NHZmWXRNNnFrTldzY0dHMTNSNUp1aVE0emJRSlJDdGl0SkQtaXRDSDliajdrSWZ5V0owbzZFTlpVZmVIc3BMWjEwUWpGeFRQRFhUSUhuRjd5b3pJQVVmV0twa1RDSm5LVkp0Y212V3hUWk1YSkxCTlJ6ZWJsZ2VHT1hjNG80MVRrM1oyc1dOanhrcnRPNXc?oc=5",
-      "medio": "notiperú",
-      "fecha": "2027-01-01T13:43:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkkzd2FhbVBzR000d3FnWlg5RDBKb1VZaXR5NFMxZ1pucUJXU21uNUVNYnNaOXRqUklvQ0FXUEhTV0FzajJhNnBIMzdCRm03U3ZUM05Dalk4ajVzZlJVYVRJTWxadVY2ekpGTW4zWnhka0hlUjI4ajNYSVJIWjZlWHlLV1J5OVhmVHhWSQ?oc=5",
+      "medio": "Perú Informa",
+      "fecha": "2027-01-01T14:12:19.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -75,7 +105,7 @@
     {
       "titulo": "Colombia vivió un déficit de lluvias en diciembre: en algunas regiones fue de hasta el 100 %",
       "resumen": "Entre el 1 y el 31 de diciembre el déficit se mantuvo en gran parte del país, con lluvias que estuvieron por debajo de lo normal en el Caribe, la Orinoquía y buena parte de la región Andina, señaló el ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/colombia-vivi%C3%B3-un-d%C3%A9ficit-de-lluvias-en-diciembre-en-algunas-regiones-fue-de-hasta-el-100/ar-AA2kHDIn",
+      "link": "https://www.msn.com/es-co/el-tiempo/meteorolog%C3%ADa/colombia-vivi%C3%B3-un-d%C3%A9ficit-de-lluvias-en-diciembre-en-algunas-regiones-fue-de-hasta-el-100/ar-AA2kHDIn",
       "medio": "El Espectador on MSN",
       "fecha": "2026-12-31T13:12:54.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.QawNSXEvfje19JShoQZndQ&pid=News",
@@ -398,8 +428,7 @@
       "medio": "Argentina.gob.ar",
       "fecha": "2026-12-30T11:16:34.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Novillo gordo sube a $4.120 por kilo en el último remate de San Carlos",
@@ -408,8 +437,7 @@
       "medio": "SanCarlosOnline",
       "fecha": "2026-12-30T11:08:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Embriogán democratiza la genética élite en la ganadería colombiana",
@@ -418,8 +446,7 @@
       "medio": "Howl.Link",
       "fecha": "2026-12-30T10:56:45.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Diez empresas obtuvieron cupos para exportar lácteos argentinos a Colombia en 2027",
@@ -482,7 +509,7 @@
       "medio": "CRprensa.com",
       "fecha": "2026-12-30T05:08:16.000Z",
       "imagen": "",
-      "tema": "Fedegán"
+      "tema": "Ganadería"
     },
     {
       "titulo": "Inta prueba alternativas para enfrentar la escasez de forraje",
@@ -574,6 +601,15 @@
       "fecha": "2026-12-29T20:34:00.000Z",
       "imagen": "",
       "tema": "Precios"
+    },
+    {
+      "titulo": "Modernización del campo y expansión comercial: los ejes de la hoja de ruta entre Fedegán y el Gobierno",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3NLZ1RiY29ZOVRKcVNUZnJvUGNoVXRZeHZfTDI3UVRzNEdnbXV2MGRvZjV0cTB4bDNWd2wzU1NuaHd4UjNWT25KVjMzZWViZ0tLVFFSdzM2VWJ6WDhvaVp3RFI3bmllLXVteFpxTUNYSF9xSGlmaFZZcEV1NGh6RGV2MFdob0czdDNEX2JadmZkcGpNX0tMMGZUMUpfNmdiYW51c2toTVJESk42WWp0STlGQVZseXoySS14MmgzblZrMWI1bUtXWmFxMHQxRlpo?oc=5",
+      "medio": "IFM Noticias",
+      "fecha": "2026-12-29T19:50:29.000Z",
+      "imagen": "",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Ordeño, riego y tanques de frío: el crédito que llegará a los ganaderos de Colombia",
@@ -812,42 +848,6 @@
       "fecha": "2026-12-29T14:32:55.000Z",
       "imagen": "",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Fedegán identifica la intermediación excesiva como causa del alto precio de la carne en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbEstMUVhLUJ6UHRjeDZwaUJicXB4RXFkMVRGMkVhemJTSVlNSmZ4RU5sejd1TEJyTlR5Rmk3cVdWNkNleWFxWGJxRi00M0E3OFVhN21CVHZyY2treEZBMVJKT3hnUmRoSW1iaEViVlJmZ1JfelFQQjBXNWsxS3lsRnl1NVY3VjZLN1hOSU9haDBTemtub1VGcUVhbk1FVWF3emQ4ZzZzTzdLT0NVSXNaLXZKczZPdEwzTnRmVk1uSkFmbXF4UWVHTXQ1NHQ?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-29T14:16:33.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Gobierno y Fedegán pactan cinco medidas para enfrentar la apertura comercial con EE. UU.",
-      "resumen": "Fedegán y el Gobierno acordaron cinco medidas para la ganadería tras el anuncio del acuerdo comercial con Estados Unidos. Las importaciones de lácteos crecieron 63,7 %.",
-      "link": "https://www.minuto30.com/fedegan-gobierno-cinco-medidas-apertura-comercial/2467002/",
-      "medio": "Minuto30",
-      "fecha": "2026-12-29T13:28:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.iCM_ttCzD6jWRRrcHlCafw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "FEDEGÁN y Gobierno trazan hoja de ruta para modernizar la ganadería y abrir mercados a la carne y la leche colombianas",
-      "resumen": "- Comercio justo y reciprocidad sanitaria: avanzar en condiciones equilibradas de acceso a los mercados y en la admisibilidad efectiva de los productos ...",
-      "link": "https://diariolalibertad.com/2026/12/29/fedegan-y-gobierno-trazan-hoja-de-ruta-para-modernizar-la-ganaderia-y-abrir-mercados-a-la-carne-y-la-leche-colombianas/",
-      "medio": "Diario La Libertad",
-      "fecha": "2026-12-29T12:51:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ghRyV4GuX1eCFW7BEAJcPw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganaderos podrán acceder a créditos para modernizar sus fincas desde febrero en Colombia",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmVUZ3E3enFNdXRQdWdmWTlhYWQtcUtDeTRvXzFVMThjeUFfbWRaYVNkTXJzcWppeW1ULUlkYlBzUEE2N0RWT2RHZThhcC1oSUpscE8xQ2k5c2RGZUtMNFUzeFRZbkdsODF6NEd0MTY3eThMck5LSV9KYS16R3V0cW5Oak5xUFBRQWdKUlNPdVpra2ptekJhYnA2bk1sVkxab1ZOdDY4aHJQaTI5eDRxb1NDN0xhZGc?oc=5",
-      "medio": "La Opinión Cúcuta",
-      "fecha": "2026-12-29T12:14:09.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
     }
   ]
 }
