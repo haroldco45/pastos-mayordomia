@@ -1,13 +1,23 @@
 {
-  "actualizado": "2027-01-02T03:35:27.118Z",
+  "actualizado": "2027-01-02T11:00:31.411Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "Cien años atrás, la suerte económica de Bariloche se decidía en Santiago (Chile)",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeVd4dDBtOW10eGdsTGN1MkctcmpuQXVhUTlpU1BPd2tDa0FJNEYtNG1fNzM1TjAzLTRyMHRzeTY1MGJ6ZDFwTTNiYUpwcTZLdVBTWE0zQ2oySS16TjlNQndOXzBBRWxDMEtrZWRNNjRIOE5RSVgtYWt0T2w4Rm9sTTNRWUhLR3NGd1ZhVlhOX0FpMGs1SnQxdTRMeDBQczFUV0FaaU1KMHZIT2dQbmVVeVo2c3pIVW5o0gG-AUFVX3lxTE92bjF5Z2hiRUtwbzd4TWFGWWhUMlV1Qzd4TVRtdUNGVXFISTAtQjlKZklHM0hxNnZUNFVCUGRZZGpTZGk5enlwSF9nQ3daX1lzWU9pSi1kejRxd1lMSVZISUpDMEV3b1lHYnFlYzF5TnMyVS1mS2RtV2pHbC1CSXAxN21YVGJ1UW1GMTFZeGx6Ty1lWi1SVlFSQlJNRlhfWU13aDJ6bHVvcXZ4Q2d4RjctODA4Xzl1Z004aTJJNEE?oc=5",
+      "medio": "Noticias de Bariloche",
+      "fecha": "2027-01-02T08:29:19.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
     {
       "titulo": "Viene época de vacas gordas para ganaderos",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xejJXRVJfci12NEFhdjZMd1JOWm1pVWtneUkyUmExYW1EanlEQ3FVc3FpMGxuVTFwRFk5Y2lTcy1DbEJTTkM4R0VWQlB4VnhocVk1RkRIOURSYWM2dFlSbm9mVkNOZ2xaaFktT09mM0c3V0VJYkY5Tm1FVkgtY3M?oc=5",
-      "medio": "massinformacion.com.mx",
-      "fecha": "2027-01-01T23:45:39.000Z",
+      "medio": "Periodismo digital",
+      "fecha": "2027-01-02T00:00:05.000Z",
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
@@ -51,6 +61,15 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "El desempleo en Colombia subió a 8,2 % en noviembre: hubo 261.000 ocupados menos frente a 2025",
+      "resumen": "La desocupación aumentó 1,2 puntos porcentuales en un año. Agricultura, alojamiento y comunicaciones registraron caídas en el empleo.",
+      "link": "https://www.msn.com/es-co/noticias/otras/el-desempleo-en-colombia-subi%C3%B3-a-82-en-noviembre-hubo-261000-ocupados-menos-frente-a-2025/ar-AA2kHioD",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2027-01-01T16:49:54.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.O0M-Nqf2TTzV9VJlVJdBiw&pid=News",
+      "tema": "Ganadería"
     },
     {
       "titulo": "INEI: Inflación en Lima Metropolitana subió 7.46% en 2026",
@@ -254,15 +273,6 @@
       "medio": "Portafolio on MSN",
       "fecha": "2026-12-31T07:32:00.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.35fb02f444e3581909186d8171a47684&pid=News",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "El desempleo en Colombia subió a 8,2 % en noviembre: hubo 261.000 ocupados menos frente a 2025",
-      "resumen": "La desocupación aumentó 1,2 puntos porcentuales en un año. Agricultura, alojamiento y comunicaciones registraron caídas en el empleo.",
-      "link": "https://www.msn.com/es-co/noticias/otras/el-desempleo-en-colombia-subi%C3%B3-a-82-en-noviembre-hubo-261000-ocupados-menos-frente-a-2025/ar-AA2kHioD",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-31T07:30:20.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.O0M-Nqf2TTzV9VJlVJdBiw&pid=News",
       "tema": "Ganadería"
     },
     {
@@ -486,8 +496,7 @@
       "medio": "SanCarlosOnline",
       "fecha": "2026-12-30T11:08:00.000Z",
       "imagen": "",
-      "tema": "Precios",
-      "sinFoto": true
+      "tema": "Precios"
     },
     {
       "titulo": "Embriogán democratiza la genética élite en la ganadería colombiana",
@@ -496,8 +505,7 @@
       "medio": "Howl.Link",
       "fecha": "2026-12-30T10:56:45.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Diez empresas obtuvieron cupos para exportar lácteos argentinos a Colombia en 2027",
@@ -709,6 +717,15 @@
       "tema": "Clima"
     },
     {
+      "titulo": "Ganaderos colombianos acuerdan cinco medidas con el Gobierno De La Espriella para enfrentar la apertura comercial",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTHloQWxHOURVaUpia1RmZ3ZLZGF0UWVXOHFWaFJpVXI5N3laUTR6S0NORjg2dUlsSkl4UFFMdHFWZjlQNGxhV2MzSnpFQmtUM1BoT3dxLUlfb3Z5SDZkQ0hSRTlyemNhWEVlUUNlOWdOaUE0UUt6cEQtWndob3pQa201Q0tudzVOSlR2eXZ5VnVXZTVHSVVxU1NCSG1DYTJ6ck1XT2tnVHlVMl95M080TW43S2x6X3pRU2c4U1JnZUxiLWsxcWVBMHVPWmYyN29zRkZiVmJn0gHbAUFVX3lxTE1LRmtCdWZpbDNMc1BsUzV4VjloSVBSLVFGYUhCeWlaQmZDWWxtNVVuclFQY3A5bzB5ZnRJWmJza2t0UXZydmhFMWlkZjRHenIwdVprbnRTUHktR05TSFBZcDAxTWp5WW9vQkpONDhIeUtLVkFwR0M3eERnenJJdXF3ZkRiYl9wMVh3VG9QMEFEREhiUDAtcGE1NnpkZHM4RWVVakxienZUUklQcmU4dkNxXzJGNURtV3ZYRERERXFwWU5LUzFIOXNjM0JyOFAxd3U0UUtDYnlybVVQMA?oc=5",
+      "medio": "Portafolio.co",
+      "fecha": "2026-12-29T18:33:27.000Z",
+      "imagen": "",
+      "tema": "Ganadería"
+    },
+    {
       "titulo": "Precios de carne de res se disparan en Colombia: aumentan hasta 14 % y golpean el bolsillo de los consumidores",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFp2N1hMMmdOLUZKc2YxVEx0YU12WjVvNnFUZ1RkZG1hZm95bS1UYWNwczlnQjEySFVSakRXbnVyNzJ4OVJ6VnFzQ3RuVEI2U05lQkRMX1dURzNUWHF3YXgxaWlOR2lrUExOeVBaanZHRU1yOWZ5ZWQxMENkYTBON1d0eFhNX09MY3kyRkl1cUpfMlY1ZEV2YXF4Qm40SnZlQWtzQmZjeXZpZERYOS1sdk8tTnBtams2SExKRUNLM0hHM0JJT2wtbDBKUQ?oc=5",
@@ -834,24 +851,6 @@
       "fecha": "2026-12-29T15:02:14.000Z",
       "imagen": "",
       "tema": "Fedegán"
-    },
-    {
-      "titulo": "Ganadería en Ingeniero Juárez: claves para sumar pasto",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHRtUS1XaFhPMU9oWTREMlFiNTBRWjAyQjU3QjRGUXItd0dMNDdfMW1IY0VHLU44WjV1M18tTDlGbXpsaUpsWEN5WVF0a09NaGZNeDZ0eFBtbFQyTjdZOUM1OFdkVnFPaWprNU9SdXlUNkFYbDg4UGdIM0RBMEVGM1hOSkVLcDVMeUhqVXlhRE9zQ2k5V0NLTXVGWHdoSUltVnc?oc=5",
-      "medio": "Agroempresario",
-      "fecha": "2026-12-29T15:00:00.000Z",
-      "imagen": "",
-      "tema": "Pastos"
-    },
-    {
-      "titulo": "Lecheros de Nariño, Boyacá y Cundinamarca apuestan por sistemas silvopastoriles",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbE13ZmVqbUhkM2xOYmVOZDRYbExtNFNwSE9BbWJNa2RTRnp0bVVSbFFmVHRQZ3JfMk9qd3lrbzh2QzFrenAxbTg4Z1Zmc3RFZW91OTBvODhvbndMRVMzNGswM2Z3VGoxTUlkTk5UTFQ2Z3JqOUJ4LXZ4NXhiUTJsTUlUWmRGWWN2c2tHSGZ0OFZKWnFVYjVadUZncDdwc3IzZGFhZU1JMFI?oc=5",
-      "medio": "Food News Latam",
-      "fecha": "2026-12-29T14:58:43.000Z",
-      "imagen": "",
-      "tema": "Leche"
     }
   ]
 }
