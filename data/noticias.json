@@ -1,7 +1,27 @@
 {
-  "actualizado": "2027-01-02T11:00:31.411Z",
+  "actualizado": "2027-01-02T17:29:05.161Z",
   "total": 90,
   "noticias": [
+    {
+      "titulo": "“Quien termina pagando los platos rotos es el productor”",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUZ5WlozOTBSaE4zMUxDbnk1SXdkSGZ6WlpiM054a2lxQVllUkxnbW9EVlVHVjFZQjdYc3c3UlRtdmRudzIwZDBpNmVXYkcwVFUwdFFvMlNWMHJqYnhkdGFQelQ1NTd3ZHRpN1RjVmFrXzkxTjkxZlhRQnRZX0M0ZGR3SGUxM2hWZ1Q3ZHR4cDY0Wi00SzZIblZPS0JxXzlHcmZJeXpfSmxEWWxIWHJidk44TUNsMFhjbFFnYi1NLVBiaEdSX0w3NXJ3VEhMd0ktVUE?oc=5",
+      "medio": "laprensa.com.uy",
+      "fecha": "2027-01-02T16:30:16.000Z",
+      "imagen": "",
+      "tema": "Precios",
+      "sinFoto": true
+    },
+    {
+      "titulo": "autonomía gremial Fedegán Lafaurie",
+      "resumen": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GYjNneWF6VXlDMXNIX3g0QWZEdmthbEI3S2g3ak8tTVNnYjdUS2lVYTI0Y0NyMDVFQXhwZmVEWnBqeDlFTUhhQWRWZFBRMXpCQVlaY05yV2doMWlSdlhPYWhlZ0pvRUhhSXkwN3VQdVBId2N6X2c?oc=5",
+      "medio": "Q´hubo Bogotá",
+      "fecha": "2027-01-02T14:17:36.000Z",
+      "imagen": "",
+      "tema": "Fedegán",
+      "sinFoto": true
+    },
     {
       "titulo": "Cien años atrás, la suerte económica de Bariloche se decidía en Santiago (Chile)",
       "resumen": "",
@@ -11,6 +31,24 @@
       "imagen": "",
       "tema": "Precios",
       "sinFoto": true
+    },
+    {
+      "titulo": "MASTELLONE HNOS. ENTRE LAS 10 EMPRESAS QUE PODRÁN EXPORTAR PRODUCTOS LÁCTEOS A COLOMBIA CON ARANCEL PREFERENCIAL",
+      "resumen": "La Secretaría de Agricultura, Ganadería y Pesca distribuyó 1889,4 toneladas de lácteos con preferencia arancelaria para exportar a Colombia en 2027 entre diez empresas. Lo dispuso la Resolución 276/ ...",
+      "link": "https://datatrenque.com.ar/mastellone-hnos-entre-las-10-empresas-que-podran-exportar-productos-lacteos-a-colombia-con-arancel-preferencial/",
+      "medio": "datatrenque",
+      "fecha": "2027-01-02T06:14:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HoiXIJECnnbRz6FhAxWC4g&pid=News",
+      "tema": "Ganadería"
+    },
+    {
+      "titulo": "Augusto Beltrán Segrera asume la presidencia de Fedegán con una hoja de ruta enfocada en la rentabilidad y la sostenibilidad",
+      "resumen": "Augusto Beltrán Segrera inicia su gestión en Fedegán con una agenda centrada en la modernización productiva, la apertura de mercados internacionales y ...",
+      "link": "https://ifmnoticias.com/colombia/augusto-beltran-segrera-asume-la-presidencia-de-fedegan-con-una-hoja-de-ruta-enfocada-en-la-rentabilidad-y-la-sostenibilidad/",
+      "medio": "ifmnoticias",
+      "fecha": "2027-01-02T04:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.AQm6vUeAVzaNIwmpAo47hw&pid=News",
+      "tema": "Fedegán"
     },
     {
       "titulo": "Viene época de vacas gordas para ganaderos",
@@ -113,9 +151,9 @@
     {
       "titulo": "EHNE ve un futuro \"muy negro\" en el sector primario si no avanza a un modelo más resiliente a fenómenos como la sequía",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZUlGQXlVRUJxUDNjQ3dKTW1aTkRIeXBRdWNTMFpaZ2dJVnptRG9qYzdYdlE3SzFjdkdvd3MyYno4T092Sy1ZV09KZ2luMENrcFQzNnBsRjNwSEliTXNadFBVajVkSFk1UGxHMFhtNVUwQ0VKdWZHQmpqNVZUVmRwSzVmVFBGOUdJVVdRTkxFVTZ1TldzTW02RUk3djQyUFdtekJnVTF6aHczVUZRd3llOWxBZW54Q25Qb3l3VHd2aFRSdERTTHM4NTBubmpSbTVvcmtwd3lrWFF1cWIyMlhr?oc=5",
-      "medio": "Tapas Magazine",
-      "fecha": "2027-01-01T08:08:31.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQjNrMjlDTVNYbjZYQ21hTG5saG0ycnNnVDNzeEVocTgydmNOR3o3MFR1RTJJQlJkb2piYnJzbllSQUlPeXZLdFFiZjFUb0VCZ3pkQ09TRERqZGJVV0QxTEFUZjlTWXhubmJJek01bXNwZEpZTFVLYWFPeVJGUk5ZRV9tdzJGMjE2OEc5b3UxX0M2bE5EeVFnUHF5c1Q2ZTM4Y0JfZmJCbm5sUGc5d01VRTVucnJWTWVDaUN4ODhTTFVrR3d0cWJPSFJWTGJDWUU1N0puQ205WDRYclRUN05NWEs2clFId1NaT1Rn?oc=5",
+      "medio": "Europa Press",
+      "fecha": "2027-01-01T08:08:28.000Z",
       "imagen": "",
       "tema": "Pastos",
       "sinFoto": true
@@ -160,7 +198,7 @@
       "tema": "Clima"
     },
     {
-      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
+      "titulo": "Colombia tiene oportunidad de USD 244 millones en exportaciones de pollo a EE. UU., pero sigue sin acceso sanitario",
       "resumen": "",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
       "medio": "CONtexto ganadero",
@@ -180,9 +218,9 @@
       "sinFoto": true
     },
     {
-      "titulo": "Fosforo de rocas: la apuesta para dejar de importar fertilizantes",
+      "titulo": "Colombia busca aval sanitario para exportar pollo a EE. UU.",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWm4zemtsZUpGdEFZR19pbGZwZWJuVjdiR1JJRzFCSUNOVGdSQWo3TWh6dmtmbVhFbUtrekFYblgyeVpRekpmUEVmNnBWOFhiM0FkbVBYbDh1Vjg1SmdJbEVRUXVtdHRfX2VINWpQa1M2LTQ3MFZGSWp3dHRxWjFXYUxBbHFjNEdRV3FaVk5xc2JaZ3A4Z0F2bkw0LUVwdEZPeVotR2lIN3ZtZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
@@ -190,9 +228,9 @@
       "sinFoto": true
     },
     {
-      "titulo": "Colombia tiene oportunidad de USD 244 millones en exportaciones de pollo a EE. UU., pero sigue sin acceso sanitario",
+      "titulo": "Fosforo de rocas: la apuesta para dejar de importar fertilizantes",
       "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2swSzcxdkk0SklfMmp0a1ZqSnBRSjJQbV9PSU54ZHFMTlppbzlNZGM1M3VmUFJ5LTRRQjFkSEF6d25MclpOdmhuZnc5LVoxeDh6NHdDYmhvOGp3Qmd3ME44QXItZTV3N1RHV0NRRHdTOVhIRTBLR2JwYkJXZ2Rxa3hLVHJGd09QVVRmYXdnWlczdVVzNF9KdEFLM2kyT3hRYVBxZERvdHd5Rm9CY194T3Qwa2hUNG4zRGRjWGJQazlBNk9FNDQ3ZzgtZmtxMlZ2WVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWm4zemtsZUpGdEFZR19pbGZwZWJuVjdiR1JJRzFCSUNOVGdSQWo3TWh6dmtmbVhFbUtrekFYblgyeVpRekpmUEVmNnBWOFhiM0FkbVBYbDh1Vjg1SmdJbEVRUXVtdHRfX2VINWpQa1M2LTQ3MFZGSWp3dHRxWjFXYUxBbHFjNEdRV3FaVk5xc2JaZ3A4Z0F2bkw0LUVwdEZPeVotR2lIN3ZtZw?oc=5",
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-31T13:00:00.000Z",
       "imagen": "",
@@ -467,8 +505,7 @@
       "medio": "CONtexto ganadero",
       "fecha": "2026-12-30T12:00:00.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
@@ -486,8 +523,7 @@
       "medio": "Argentina.gob.ar",
       "fecha": "2026-12-30T11:16:34.000Z",
       "imagen": "",
-      "tema": "Ganadería",
-      "sinFoto": true
+      "tema": "Ganadería"
     },
     {
       "titulo": "Novillo gordo sube a $4.120 por kilo en el último remate de San Carlos",
@@ -815,42 +851,6 @@
       "fecha": "2026-12-29T16:04:00.000Z",
       "imagen": "",
       "tema": "Leche"
-    },
-    {
-      "titulo": "Gerente general del ICA fortalece la presencia institucional en el Atlántico y reafirma su compromiso con el desarrollo del sector agropecuario",
-      "resumen": "Barranquilla, Atlántico, 30 de diciembre de 2026. Con el propósito de fortalecer la presencia del Instituto Colombiano Agropecuario (ICA) en las regiones, acercar los servicios institucionales a los p ...",
-      "link": "https://www.ica.gov.co/noticias/ica-presencia-institucional-atlantico",
-      "medio": "Instituto Colombiano Agropecuario - ICA",
-      "fecha": "2026-12-29T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.c4tGV-_qs3Ndy5HE60iLVQ&pid=News",
-      "tema": "Sanidad"
-    },
-    {
-      "titulo": "Ganaderos colombianos fijaron cinco prioridades ante el acuerdo comercial con Estados Unidos: crédito, tecnología y exportaciones",
-      "resumen": "Fedegán y los ministerios de Agricultura y Comercio definieron una hoja de ruta para mejorar las condiciones de competencia, impulsar la producción nacional y facilitar el acceso de la carne y los lác ...",
-      "link": "https://www.infobae.com/colombia/2026/12/30/ganaderos-colombianos-fijaron-cinco-prioridades-ante-el-acuerdo-comercial-con-estados-unidos-credito-tecnologia-y-exportaciones/",
-      "medio": "Infobae",
-      "fecha": "2026-12-29T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.D7PKWTSt8q3vyoRP3FuYHw&pid=News",
-      "tema": "Fedegán"
-    },
-    {
-      "titulo": "FAO apuesta por una ganadería sostenible",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1FoU2tPMG1pRlI3ZWhQWkNPelRsVjNKZGRfdkVTMGE3QjBrNzZod2VRVkVZUExHM3ZfRllIQ3V2T1pabzFOYU1RWkp6ZW81RVFNSUQ0SkpvT0g1cDZlMFNSdmVuajVqLWNjX3RsbldZdGg5cEpfRWVjSFBsc0RMM2RGZC1HN0dqR3c?oc=5",
-      "medio": "CONtexto ganadero",
-      "fecha": "2026-12-29T15:57:55.000Z",
-      "imagen": "",
-      "tema": "Ganadería"
-    },
-    {
-      "titulo": "¡La carne por las nubes! Fedegán señala a los intermediarios",
-      "resumen": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN01hQmFOM3U0Wm5COW9RMVpvNWFZZnpLdElqUEZGYmJPTlRSdy1rSl85TVBWMmdubWlxYmFOSTdPMk5xVFhDcU11VGNOM2lybzZRS0Vid0JxZzlOLWEybExPb1d3bkU2dFNBUUM2TlcxUkNPZ3FndEJoRFpGcENHcGd1R2d4cEk3YWtQQml1U0pIZ1E?oc=5",
-      "medio": "Opanoticias",
-      "fecha": "2026-12-29T15:02:14.000Z",
-      "imagen": "",
-      "tema": "Fedegán"
     }
   ]
 }
